@@ -1,0 +1,1275 @@
+{
+  "@@locale": "zh",
+  "appTitle": "Ember",
+  "navLibrary": "媒体库",
+  "tabMusic": "音乐",
+  "tabRssFeeds": "RSS 订阅",
+  "navSearch": "搜索",
+  "navPlaylists": "播放列表",
+  "navRemote": "远程",
+  "navSettings": "设置",
+  "nowPlaying": "正在播放",
+  "play": "播放",
+  "pause": "暂停",
+  "skipNext": "下一首",
+  "skipPrevious": "上一首",
+  "shuffle": "随机播放",
+  "repeat": "循环播放",
+  "queue": "播放队列",
+  "emptyLibrary": "暂无曲目。请导入媒体或从远程服务器下载。",
+  "importMedia": "导入媒体",
+  "scanLibrary": "扫描媒体库",
+  "unknownArtist": "未知艺术家",
+  "unknownAlbum": "未知专辑",
+  "unknownTitle": "未知曲目",
+  "artists": "艺术家",
+  "appearsOn": "参与作品",
+  "albums": "专辑",
+  "songs": "歌曲",
+  "artistCount": "{count, plural, other{{count} 位艺术家}}",
+  "@artistCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "albumCount": "{count, plural, other{{count} 张专辑}}",
+  "@albumCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "songCount": "{count, plural, other{{count} 首歌曲}}",
+  "@songCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "createPlaylist": "创建播放列表",
+  "generateMoodPlaylist": "生成基于心情的播放列表",
+  "importRemotePlaylist": "从服务器导入",
+  "selectServer": "选择服务器",
+  "noRemotePlaylistsFound": "在此服务器上未找到播放列表。",
+  "noRemoteServersConfigured": "未配置远程服务器。",
+  "configureServerInRemote": "请在“远程”标签页中添加服务器以导入播放列表。",
+  "importPlaylist": "导入播放列表",
+  "importingPlaylist": "正在导入播放列表...",
+  "importedPlaylistSuccess": "已导入播放列表“{name}”（{count, plural, other{{count} 首曲目}}）",
+  "@importedPlaylistSuccess": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "selectMood": "选择心情",
+  "regeneratePlaylist": "重新生成播放列表",
+  "renamePlaylist": "重命名播放列表",
+  "deletePlaylist": "删除播放列表",
+  "playlistName": "播放列表名称",
+  "addToPlaylist": "添加到播放列表",
+  "removeFromPlaylist": "从播放列表中移除",
+  "emptyPlaylist": "此播放列表为空。",
+  "remoteServers": "远程服务器",
+  "addServer": "添加服务器",
+  "serverType": "服务器类型",
+  "token": "令牌 (Token)",
+  "editServer": "编辑服务器",
+  "host": "主机",
+  "port": "端口",
+  "username": "用户名",
+  "password": "密码",
+  "remoteRoot": "远程根目录",
+  "testConnection": "测试连接",
+  "connectionSuccess": "连接成功",
+  "connectionFailed": "连接失败",
+  "browse": "浏览",
+  "download": "下载",
+  "downloads": "下载列表",
+  "cancel": "取消",
+  "save": "保存",
+  "delete": "删除",
+  "retry": "重试",
+  "visualizer": "音乐律动/可视化",
+  "visualizerBars": "柱状图",
+  "visualizerWaveform": "波形图",
+  "visualizerCircular": "环形",
+  "visualizerAlbumArtBars": "专辑封面柱状图",
+  "themeLight": "浅色",
+  "themeDark": "深色",
+  "themeSystem": "跟随系统",
+  "language": "语言",
+  "appearance": "外观",
+  "colorScheme": "配色方案",
+  "playback": "播放设置",
+  "streamingQuality": "流媒体质量",
+  "downloadQuality": "下载质量",
+  "audioQualityLow": "低 (96 kbps)",
+  "audioQualityMedium": "中 (160 kbps)",
+  "audioQualityHigh": "高 (320 kbps)",
+  "audioQualityLossless": "无损",
+  "errorGeneric": "出错了",
+  "confirmDelete": "确定要删除此项吗？",
+  "noServers": "未配置服务器。",
+  "downloadQueued": "已加入下载队列",
+  "downloadComplete": "下载完成",
+  "downloadFailed": "下载失败",
+  "search": "搜索",
+  "tracks": "曲目",
+  "settings": "设置",
+  "resumePlayback": "恢复播放",
+  "crossfade": "淡入淡出",
+  "normalizeVolume": "音量平滑/标准化",
+  "normalizeVolumeSubtitle": "为所有曲目设置相同的音量级别",
+  "volumeLevel": "音量级别",
+  "volumeLevelQuiet": "柔和 (-19 LUFS)",
+  "volumeLevelQuietDesc": "最大动态范围；适合安静环境",
+  "volumeLevelNormal": "标准 (-14 LUFS)",
+  "volumeLevelNormalDesc": "标准；动态范围与音量均衡",
+  "volumeLevelLoud": "高亢 (-11 LUFS)",
+  "volumeLevelLoudDesc": "较高音量配以峰值限制器；适合嘈杂环境",
+  "autoRegenerateMoodPlaylists": "自动重新生成心情播放列表",
+  "downloadOverWifiOnly": "仅限 Wi-Fi 下载",
+  "downloadOverWifiOnlyDesc": "仅在连接 Wi-Fi 时执行后台下载与更新检查",
+  "maxConcurrentDownloads": "最大同时下载数",
+  "hideIncompatibleFiles": "隐藏不兼容的文件",
+  "hideIncompatibleFilesSubtitle": "在远程浏览器中过滤掉应用无法播放的文件",
+  "incompatibleFile": "不兼容的文件",
+  "libraryAndPerformance": "媒体库与性能",
+  "regenerateArtworkThumbnails": "重新生成封面缩略图",
+  "regenerateThumbnailsSubtitle": "为所有曲目生成优化后的小 (128x128)、中 (512x512) 和大 (2048x2048) 缩略图",
+  "regeneratingThumbnails": "正在后台重新生成封面缩略图...",
+  "regeneratedThumbnailsCount": "{count, plural, other{已为 {count} 首曲目重新生成缩略图}}",
+  "@regeneratedThumbnailsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "downloadingTab": "下载中 ({count})",
+  "@downloadingTab": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "queuedTab": "等待中 ({count})",
+  "@queuedTab": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "completedTab": "已完成 ({count})",
+  "@completedTab": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "clearDownloadCache": "清除下载缓存",
+  "clearDownloadCacheSubtitle": "从数据库中删除所有已完成的下载记录",
+  "downloadCacheCleared": "下载缓存已清除",
+  "queuedTracksCount": "{count, plural, other{已将 {count} 首曲目加入队列}}",
+  "@queuedTracksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deleteTracks": "删除曲目",
+  "confirmDeleteTracksCount": "{count, plural, other{确定要从磁盘中永久删除这 {count} 首曲目吗？}}",
+  "@confirmDeleteTracksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "editTags": "编辑标签",
+  "musicBrainzInfo": "MusicBrainz 信息",
+  "toggleFilter": "切换过滤器",
+  "searchSongHint": "搜索歌曲...",
+  "genres": "流派",
+  "noTracksMatchFilter": "没有符合条件的曲目",
+  "discNumber": "光盘 {number}",
+  "@discNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "options": "选项",
+  "trackInfo": "曲目信息",
+  "musicBrainzEnterArtistAlbum": "请输入艺术家和专辑名称，以便从 MusicBrainz 自动填充。",
+  "musicBrainzNoReleaseFound": "在 MusicBrainz 上未找到 “{artist} - {album}” 的发行信息。",
+  "@musicBrainzNoReleaseFound": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      },
+      "album": {
+        "type": "String"
+      }
+    }
+  },
+  "selectRelease": "选择发行版本",
+  "tracksCount": "{count, plural, other{{count} 首曲目}}",
+  "@tracksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "musicBrainzNoTracksFound": "在 MusicBrainz 上未找到 “{artist} - {album}” 的曲目信息。",
+  "@musicBrainzNoTracksFound": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      },
+      "album": {
+        "type": "String"
+      }
+    }
+  },
+  "musicBrainzAutoFilledCount": "{count, plural, other{已从 MusicBrainz 自动填充元数据（匹配到 {count} 首曲目）}}",
+  "@musicBrainzAutoFilledCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "musicBrainzConnectionError": "无法连接到 MusicBrainz，请检查您的网络连接。",
+  "musicBrainzFetchFailed": "获取 MusicBrainz 数据失败：{error}",
+  "@musicBrainzFetchFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "editTrackTags": "编辑曲目标签",
+  "editTagsCount": "{count, plural, other{编辑标签（{count} 首曲目）}}",
+  "@editTagsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "autoFill": "自动填充",
+  "title": "标题",
+  "titleCannotBeEditedMulti": "无法同时编辑多首曲目的标题",
+  "artist": "艺术家",
+  "album": "专辑",
+  "trackNumberLabel": "音轨号",
+  "notApplicableMultiSelect": "多选时不适用",
+  "discNumberLabel": "碟号",
+  "genre": "流派",
+  "explicitContent": "含敏感/露骨内容 (Explicit)",
+  "updatedTagsCount": "{count, plural, other{已更新 {count} 首曲目的标签}}",
+  "@updatedTagsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "addToQueue": "添加到队列",
+  "addedToQueue": "已将 “{title}” 添加到队列",
+  "@addedToQueue": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "hide": "隐藏",
+  "trackHidden": "已隐藏 “{title}”",
+  "@trackHidden": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "reorder": "重新排序",
+  "goToAlbum": "转到专辑",
+  "goToArtist": "转到艺术家",
+  "saveToLibrary": "保存到媒体库",
+  "close": "关闭",
+  "countryLabel": "国家/地区：{country}",
+  "@countryLabel": {
+    "placeholders": {
+      "country": {
+        "type": "String"
+      }
+    }
+  },
+  "noMusicBrainzData": "未找到 MusicBrainz 数据。",
+  "artistInfo": "艺术家信息",
+  "albumInfo": "专辑信息",
+  "lengthLabel": "时长：{length}",
+  "@lengthLabel": {
+    "placeholders": {
+      "length": {
+        "type": "String"
+      }
+    }
+  },
+  "releasedLabel": "发行日期：{date}",
+  "@releasedLabel": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "enqueuedFilesCount": "{count, plural, other{已将 {count} 个文件加入下载队列}}",
+  "@enqueuedFilesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "disconnect": "断开连接",
+  "confirmDisconnectServer": "确定要断开与此远程服务器的连接吗？",
+  "filePickerTimeout": "文件选择超时或无法访问文件。请确保文件存储在设备的本地路径中。",
+  "filePickerInaccessible": "无法访问选定的文件。请确保文件存储在设备的本地路径中。",
+  "importingFilesSkipped": "{count, plural, other{正在导入 {count} 个文件（已跳过 {skipped} 个无法访问的文件）}}",
+  "@importingFilesSkipped": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "skipped": {
+        "type": "int"
+      }
+    }
+  },
+  "importingFiles": "{count, plural, other{正在导入 {count} 个文件...}}",
+  "@importingFiles": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "filePickerError": "文件选择器错误：{error}",
+  "@filePickerError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "importingMusic": "正在导入音乐",
+  "selectedCount": "已选择 {count} 项",
+  "@selectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deselectAll": "取消全选",
+  "selectAll": "全选",
+  "trash": "回收站",
+  "queueIsEmpty": "播放队列为空",
+  "playNext": "下一首播放",
+  "playingNextTrack": "下一首播放：{title}",
+  "@playingNextTrack": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "uploadImage": "上传图片",
+  "removeImage": "移除图片",
+  "playlistImageUploaded": "播放列表图片上传成功",
+  "failedToUploadImage": "上传图片失败：{error}",
+  "@failedToUploadImage": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "playlistImageRemoved": "已移除播放列表图片",
+  "failedToRemoveImage": "移除图片失败：{error}",
+  "@failedToRemoveImage": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "coverImage": "封面图片",
+  "remove": "移除",
+  "containerBgImage": "容器背景图片",
+  "reorderPlaylist": "调整播放列表顺序",
+  "noTracksInPlaylist": "播放列表中暂无曲目",
+  "addedTracksToPlaylist": "已将 {count} 首曲目添加到 “{name}”",
+  "@addedTracksToPlaylist": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "noActiveDownloads": "暂无正在进行的下载",
+  "noQueuedDownloads": "下载队列为空",
+  "waitingInQueue": "正在队列中等待...",
+  "noCompletedDownloads": "暂无已完成的下载",
+  "completedTapToPlay": "已完成 · 点击播放",
+  "playingFile": "正在播放 {fileName}",
+  "@playingFile": {
+    "placeholders": {
+      "fileName": {
+        "type": "String"
+      }
+    }
+  },
+  "songFileNotFound": "媒体库中未找到音频文件",
+  "importingMedia": "正在导入媒体...",
+  "importFiles": "导入文件",
+  "queuedTracks": "已将 {count} 首曲目加入队列",
+  "@queuedTracks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trashedTracks": "已将 {count} 首曲目移至回收站",
+  "@trashedTracks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deletedTracksFromDisk": "已从磁盘删除 {count} 首曲目",
+  "@deletedTracksFromDisk": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchArtistHint": "搜索艺术家...",
+  "noArtistsMatchFilter": "没有符合条件的艺术家",
+  "noAlbumsMatchFilter": "没有符合条件的专辑",
+  "editArtistInfo": "编辑艺术家信息",
+  "biography": "个人简介",
+  "profilePicture": "头像/个人照片",
+  "change": "更改",
+  "setCover": "设置封面",
+  "setBackground": "设置背景",
+  "suggestedBandcampSquare": "推荐的 Bandcamp 照片（方形优先）",
+  "suggestedBandcampRect": "推荐的 Bandcamp 照片（矩形优先）",
+  "artistImageUploaded": "已成功为 {artist} 上传图片",
+  "@artistImageUploaded": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      }
+    }
+  },
+  "artistImageRemoved": "已移除 {artist} 的图片",
+  "@artistImageRemoved": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      }
+    }
+  },
+  "queueArtist": "将艺术家的所有曲目加入队列",
+  "uploadArtistImage": "上传艺术家图片",
+  "removeArtistImage": "移除艺术家图片",
+  "changeLinkedWebsite": "更改关联网站",
+  "linkArtistWebsite": "关联艺术家网站",
+  "refreshArtistInfo": "刷新艺术家信息",
+  "select": "选择",
+  "trashTracks": "将曲目移至回收站",
+  "linkArtistTitle": "关联 {artist}",
+  "@linkArtistTitle": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      }
+    }
+  },
+  "linkArtistPrompt": "请输入 MusicBrainz URL/MBID 或 Bandcamp URL 以与此艺术家关联：",
+  "urlOrMbidLabel": "URL 或 MBID",
+  "urlOrMbidHint": "https://musicbrainz.org/artist/... 或 MBID 或 Bandcamp URL",
+  "linkingArtistInfo": "正在关联并抓取艺术家信息...",
+  "errorLinkingArtist": "关联艺术家时出错：{error}",
+  "@errorLinkingArtist": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "successfullyLinkedArtist": "成功关联艺术家",
+  "link": "关联",
+  "refreshingArtistInfo": "正在刷新艺术家信息...",
+  "errorRefreshingArtist": "刷新艺术家信息时出错：{error}",
+  "@errorRefreshingArtist": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "successfullyRefreshedArtist": "成功刷新艺术家信息",
+  "importCompleted": "导入成功完成",
+  "tracksWithDuration": "{count, plural, other{{count} 首曲目}}{hasDuration, select, true{ • {duration}} other{}}",
+  "@tracksWithDuration": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "hasDuration": {
+        "type": "String"
+      },
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "downloadProgressPercent": "{percent}% · 下载中",
+  "@downloadProgressPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "newestAdded": "按最新添加排序",
+  "oldestAdded": "按最早添加排序",
+  "sortPlaylist": "播放列表排序",
+  "votes": "{count, plural, other{{count} 票}}",
+  "@votes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "musicBrainzReturnedMultipleGenres": "MusicBrainz 返回了多个流派。请为曲目标签选择一个主要流派：",
+  "apply": "应用",
+  "multipleArtworksCount": "{count, plural, other{{count} 张封面图}}",
+  "@multipleArtworksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "allTags": "所有标签",
+  "addTag": "添加标签",
+  "tagName": "标签名称",
+  "tagHint": "例如：COMMENT",
+  "value": "值",
+  "savedLocally": "已保存到设备",
+  "remoteLocation": "存储在远程服务器",
+  "addToLibrary": "添加到媒体库",
+  "addedToLibrary": "已添加到媒体库",
+  "queued": "排队中",
+  "noDownloads": "暂无下载",
+  "currentDirectory": "当前目录",
+  "crashReporting": "崩溃报告",
+  "crashReportingSubtitle": "发送匿名崩溃报告以帮助修复应用问题。不会记录用户身份。",
+  "crashReportingDialogMessage": "出现问题时通过分享匿名崩溃报告帮助我们改进 Ember Audio。不会记录个人数据。",
+  "decline": "拒绝",
+  "accept": "接受",
+  "cropPositionProfilePicture": "调整头像位置",
+  "cropPositionImage": "调整图片位置",
+  "cropPositionContainerBackground": "调整背景位置",
+  "customTag": "自定义标签",
+  "removeTag": "移除标签",
+  "playlistDescription": "描述",
+  "statusRunning": "运行中",
+  "statusQueued": "已排队",
+  "statusFailed": "失败",
+  "statusCompleted": "已完成",
+  "serverTypeSftp": "SFTP",
+  "serverTypeSubsonic": "Subsonic / Navidrome",
+  "serverTypePlex": "Plex Media Server",
+  "plexTokenHint": "X-Plex-Token",
+  "colorMode": "色彩模式",
+  "layoutMode": "布局模式",
+  "layoutList": "列表布局",
+  "layoutTile": "平铺布局",
+  "density": "显示密度",
+  "densitySpacious": "宽松",
+  "densitySpaciousSubtitle": "元素间距较大。适合大屏幕。",
+  "densityNormal": "标准",
+  "densityNormalSubtitle": "标准间距，清晰易读。适合中等屏幕。",
+  "densityCompact": "紧凑",
+  "densityCompactSubtitle": "元素间距极小，列表中不显示封面。适合小屏幕。",
+  "privacyAndDiagnostics": "隐私与诊断",
+  "welcomeBack": "欢迎回来。",
+  "splashWarmingUp": "正在加载，请稍候...",
+  "highQualityAudio": "高质量音频",
+  "errorUnexpected": "意外错误",
+  "errorDatabase": "数据库错误",
+  "errorFile": "文件错误",
+  "errorNetwork": "网络错误",
+  "errorRemote": "远程错误",
+  "errorPlayback": "播放错误",
+  "errorValidation": "验证错误",
+  "errorNotFound": "未找到",
+  "sort": "排序",
+  "failedToRecognizeFileFormat": "无法识别文件格式",
+  "privacyPolicyTitle": "隐私政策与数据权利",
+  "privacyPolicySubtitle": "查看 GDPR、CCPA 说明及离线数据权利",
+  "privacyPolicyOfflineTitle": "您的隐私与离线优先设计",
+  "privacyPolicyOfflineBody": "Ember Audio 是一款离线优先的音乐播放器。您的媒体库、播放次数、播放列表和设置均保存在本地设备的加密 SQLite 数据库中。",
+  "privacyPolicyGdprTitle": "GDPR 与 CCPA 合规性",
+  "privacyPolicyGdprBody": "• 数据所有权：我们不会出售、出租或变现任何用户数据。\n• 遥测与崩溃日志：通过 Firebase Crashlytics 发送崩溃报告完全遵循自愿原则。您可随时在“设置 > 隐私与诊断”中更改此选项。\n• 删除权：清除本地应用数据会立即从您的设备中删除存储的媒体文件和缓存数据，而在设置中使用“清除下载缓存”会从数据库中删除已下载的文件记录。",
+  "privacyPolicySafeHarborTitle": "版权安全港与远程同步条款",
+  "privacyPolicySafeHarborBody": "Ember Audio 是一款客户端媒体播放器工具。远程连接功能（SFTP、Subsonic、Plex）仅专为串流和管理您的个人家庭服务器（NAS）及合法获取的媒体库而设计。Ember Audio 不托管、索引或分发受版权保护的内容。",
+  "privacyPolicyThirdPartyTitle": "第三方服务与元数据",
+  "privacyPolicyThirdPartyBody": "艺术家和专辑元数据查询通过授权的公共 REST API（MusicBrainz 和 Cover Art Archive）处理。MetaBrainz Foundation 商标和开放元数据均在 CC0 / Creative Commons 许可下予以署名。",
+  "aboutAndLegalTitle": "关于 Ember 与商标",
+  "aboutAndLegalSubtitle": "数据来源署名、商标声明及开源许可证",
+  "aboutMetadataCreditsTitle": "音乐元数据与数据来源",
+  "aboutMetadataCreditsBody": "艺术家、专辑和曲目元数据由 MusicBrainz / MetaBrainz Foundation 根据 Creative Commons CC0 许可证提供。",
+  "aboutTrademarkNoticesTitle": "商标声明",
+  "aboutTrademarkNoticesBody": "• Apple CarPlay 是 Apple Inc. 在美国和其他国家/地区注册的商标。\n• Android Auto 是 Google LLC 的商标。\n• MusicBrainz 和 MetaBrainz 是 MetaBrainz Foundation Inc. 的注册商标。\n• FFmpeg 是 FFmpeg 项目创始人 Fabrice Bellard 的商标。",
+  "openSourceLicenses": "开源许可证",
+  "remoteServerNotice": "注意：远程连接（SFTP、Subsonic、Plex）仅适用于从您的个人家庭服务器（NAS）及授权媒体库串流播放。",
+  "importTracksPromptTitle": "将曲目导入媒体库？",
+  "importTracksPromptBody": "是否将在此远程服务器上找到的所有曲目导入到您的媒体库中？",
+  "importTracksButton": "导入曲目",
+  "importTracksNotNow": "暂不",
+  "importFoundTracks": "导入找到的曲目",
+  "tracksImportedSuccess": "已成功导入 {count} 首曲目",
+  "@tracksImportedSuccess": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "remoteImports": "导入",
+  "noImports": "暂无导入记录",
+  "clearImportHistory": "清除已完成的导入",
+  "importProgress": "已导入 {processed} / {total} 首曲目",
+  "@importProgress": {
+    "placeholders": {
+      "processed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "importingServer": "正在建立服务器索引...",
+  "importErrors": "{count} 个错误",
+  "@importErrors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "viewImportProgress": "查看进度",
+  "importStarted": "已开始导入 {serverName}",
+  "@importStarted": {
+    "placeholders": {
+      "serverName": {
+        "type": "String"
+      }
+    }
+  },
+  "resumeImport": "恢复导入",
+  "importCancelled": "导入已取消",
+  "skippingExistingTracks": "正在跳过已导入的曲目...",
+  "unsubscribePodcast": "取消订阅播客",
+  "confirmUnsubscribePodcast": "确定要取消订阅“{title}”吗？",
+  "unsubscribe": "取消订阅",
+  "deleteDownload": "删除下载",
+  "markAsPlayed": "标记为已播放",
+  "unhide": "取消隐藏",
+  "unsubscribeRssFeed": "取消订阅RSS源",
+  "sortEpisodes": "排序剧集",
+  "sortNewestFirst": "最新优先",
+  "sortOldestFirst": "最早优先",
+  "noEpisodesInFeed": "在此RSS源中未找到任何剧集。",
+  "addRssPodcastFeed": "添加RSS播客源",
+  "enterRssFeedUrlDescription": "输入RSS源URL以订阅播客频道：",
+  "feedUrl": "源URL",
+  "orPickPopularFeed": "或选择热门源：",
+  "subscribe": "订阅",
+  "playLatestEpisode": "播放最新单集",
+  "addRssFeed": "添加RSS源",
+  "noRssFeedsSubscribed": "未订阅任何RSS源",
+  "subscribeRssFeedsDescription": "订阅播客RSS源以直接在Ember Audio中流式播放剧集。",
+  "subscribedPodcasts": "已订阅播客",
+  "subscribedPodcastsCount": "已订阅播客 ({count})",
+  "refreshAllFeeds": "刷新所有源",
+  "podcast": "播客",
+  "episodeCount": "{count} 集",
+  "episodes": "剧集",
+  "rssCheckNewEpisodes": "在后台检查新剧集",
+  "rssCheckNewEpisodesDesc": "在后台定期检查已订阅源的新剧集",
+  "rssCheckFrequency": "检查频率",
+  "rssCheckFrequencyDesc": "在后台检查新剧集的频率",
+  "rssInterval15Min": "15分钟",
+  "rssInterval30Min": "30分钟",
+  "rssInterval1Hour": "1小时",
+  "rssInterval4Hours": "4小时",
+  "rssInterval6Hours": "6小时",
+  "rssInterval12Hours": "12小时",
+  "rssIntervalOncePerDay": "每天一次",
+  "rssShowNotification": "显示新剧集通知",
+  "rssShowNotificationDesc": "在已订阅源发布新剧集时发送通知",
+  "rssAutoDownload": "自动下载新剧集",
+  "rssAutoDownloadDesc": "在已订阅源发现新剧集时下载音频文件",
+  "deleteCompletedPodcastDownloads": "删除已播放完毕的播客剧集",
+  "deleteCompletedPodcastDownloadsSubtitle": "播放完毕后从设备中删除本地音频文件；剧集仍保留在源中以供流式播放。",
+  "lyrics": "歌词",
+  "lyricsSynced": "同步",
+  "lyricsUnsynced": "未同步",
+  "noLyricsFound": "未找到歌词",
+  "selectLrcFile": "选择 .lrc 文件",
+  "backToPlayer": "返回播放器",
+  "setLyricsManually": "手动设置歌词",
+  "setLyricsFile": "设置歌词文件（同步/未同步 *.lrc）",
+  "lyricsFileLoadedSuccess": "歌词文件加载成功",
+  "failedToLoadLyrics": "加载歌词失败：{error}",
+  "assignLyricsToTrack": "为曲目分配歌词",
+  "searchTracksHint": "搜索曲目...",
+  "lyricsAssignedToTrack": "歌词已分配至“{title}”",
+  "failedToAssignLyrics": "分配歌词失败：{error}",
+  "failedToLoadTracks": "加载曲目失败：{error}",
+  "unexpectedErrorOccurred": "发生意外错误",
+  "lyricsSavedSuccess": "歌词保存成功",
+  "failedToSaveLyrics": "保存歌词失败：{error}",
+  "editLyricsTitle": "编辑歌词 - {title}",
+  "addLyricLine": "添加歌词行",
+  "saveLyrics": "保存歌词",
+  "setCurrentScrubberTime": "设置当前播放进度时间",
+  "lyricLineTextHint": "歌词行文本...",
+  "deleteLine": "删除行",
+  "notAvailableOffline": "离线不可用",
+  "trackCount": "{count} 首曲目",
+  "selectTrackToAssignLyrics": "选择要分配此歌词的曲目",
+  "justNow": "刚刚",
+  "minutesAgo": "{count}分钟前",
+  "hoursAgo": "{count}小时前",
+  "yesterday": "昨天",
+  "offloadUnusedDownloads": "卸载未使用的下载内容",
+  "offloadUnusedDownloadsSubtitle": "如果长时间未收听，自动卸载已下载的曲目和播客",
+  "offloadNever": "从不",
+  "offload1Week": "1 周",
+  "offload1Month": "1 个月",
+  "offload6Months": "6 个月",
+  "offload1Year": "1 年以上",
+  "viewTrash": "查看回收站",
+  "viewTrashSubtitle": "查看并管理已标记删除的曲目",
+  "restore": "恢复",
+  "restoreTracks": "恢复曲目",
+  "restoredTracks": "已恢复 {count} 首曲目",
+  "deletePermanently": "永久删除",
+  "trashEmpty": "回收站为空",
+  "trashEmptySubtitle": "移至回收站的曲目将在此保留7天，之后将被永久删除",
+  "trashDaysRemaining": "剩余 {count} 天后永久删除",
+  "trashHoursRemaining": "剩余 {count} 小时后永久删除",
+  "trashMinutesRemaining": "剩余 {count} 分钟后永久删除",
+  "trashDeletingSoon": "即将删除",
+  "showcaseSkip": "跳过",
+  "showcaseNext": "下一步",
+  "showcaseLibraryTabsDesc": "在曲目、专辑、艺术家和流派视图之间切换。",
+  "showcaseFilterDesc": "按专辑名称、艺术家或标签筛选媒体库。",
+  "showcaseImportMediaDesc": "扫描设备文件夹或远程服务器以添加音频曲目。",
+  "showcaseSearchDesc": "在整个音乐收藏中搜索曲目、专辑和艺术家。",
+  "showcaseArtistHeaderDesc": "播放所有艺术家曲目、随机播放全部作品或编辑艺术家信息。",
+  "showcaseArtistAlbumsFilterDesc": "快速筛选该艺术家的专辑列表。",
+  "showcaseAlbumHeaderDesc": "播放专辑内所有曲目、随机播放或编辑元数据标签。",
+  "showcaseAlbumTracksFilterDesc": "快速筛选此专辑内的曲目。",
+  "showcaseTrashDesc": "选择回收站中的曲目以恢复到媒体库或永久删除。",
+  "showcasePlaylistsAddDesc": "创建标准歌单或由AI生成的智能情绪歌单。",
+  "showcasePlaylistHeaderDesc": "播放、随机播放、重命名或导出歌单。",
+  "showcasePlaylistFilterDesc": "在此歌单中搜索曲目并调整播放顺序。",
+  "showcaseNowPlayingScrubberDesc": "拖动进度条跳转播放位置并查看时长进度。",
+  "showcaseNowPlayingControlsDesc": "控制播放、暂停、切歌以及切换随机或循环播放模式。",
+  "showcaseNowPlayingQueueDesc": "打开播放队列查看、调整和管理待播曲目。",
+  "showcaseLrcTrackPickerDesc": "搜索媒体库曲目以关联此 LRC 歌词文件。",
+  "showcaseLyricsSaveDesc": "将同步的 LRC 时间戳保存到音频标签或独立文件。",
+  "showcaseLyricsWaveformDesc": "拖动音频波形以精确调整时间戳位置。",
+  "showcaseLyricsLinesDesc": "轻点歌词行即可随音频实时同步歌词。",
+  "showcaseRemoteAddServerDesc": "添加新的 WebDAV、Subsonic 或 Plex 远程流媒体服务器。",
+  "showcaseRemoteServersDesc": "浏览远程音乐库、在线串流音频或下载曲目以供离线收听。",
+  "showcaseRemoteServerTypeDesc": "选择服务器协议：用于 SSH 直接文件访问的 SFTP、Subsonic 或 Plex。",
+  "showcaseRemoteBrowsePathDesc": "当前远程目录路径和服务器名称。",
+  "showcaseRemoteBrowseActionsDesc": "将远程音频文件导入媒体库或查看进行中的下载。",
+  "showcaseRemoteDownloadsDesc": "监控进行中、等待中、失败及已完成的下载任务。",
+  "showcaseRemoteImportsDesc": "跟踪后台媒体库同步、元数据提取和远程曲目索引进度。",
+  "showcaseRssFeedHeaderDesc": "查看播客详情、播放最新一期单集或刷新订阅源信息。",
+  "showcaseRssFeedSearchDesc": "搜索单集标题并按发布日期排序。",
+  "showcaseAppearanceThemeDesc": "在跟随系统、浅色模式和深色模式之间选择。",
+  "showcaseAppearanceLayoutDesc": "在紧凑列表视图和丰富媒体卡片网格之间切换。",
+  "showcaseColorSchemeDesc": "选择 Ember Audio 全局按钮、滑块和高亮强调的主题色调。",
+  "showcaseVisualizerStyleDesc": "选择音频可视化效果样式：频谱柱、波形图、环形频谱或封面柱状图。",
+  "showcasePlaybackQualityDesc": "设置远程流式播放的默认音频码率与质量。",
+  "showcasePlaybackBehaviorDesc": "启用断点续播与曲目间淡入淡出无缝过渡效果。",
+  "showcaseDownloadsQualityDesc": "选择用于离线存储的音频格式与下载音质。",
+  "showcaseDownloadsConcurrencyDesc": "限制并发下载任务数以平衡网络带宽与电池消耗。",
+  "showcaseRssAutoCheckDesc": "在后台自动检查已订阅播客频道的最新单集。",
+  "showcaseRssAutoDownloadDesc": "新单集发布时自动下载到本地存储。",
+  "showcaseOffloadDownloadsDesc": "自动卸载长期未收听的下载内容以释放设备存储空间。",
+  "showcaseTrashBinDesc": "管理已删除曲目、恢复歌曲或永久清空回收站。",
+  "showcaseCrashReportingDesc": "开启或关闭匿名错误遥测与崩溃诊断报告。",
+  "resetFeatureTours": "重置功能引导",
+  "resetFeatureToursSubtitle": "在所有页面重新启用新功能新手引导",
+  "featureToursResetSuccess": "功能引导已重置，将在各个页面重新展示。",
+  "pauseEpisode": "暂停单集",
+  "noEpisodesMatching": "未找到匹配 \"{query}\" 的单集",
+  "podcastEpisodeCount": "{count} 个单集",
+  "pullDownToRefreshFeed": "下拉刷新订阅源",
+  "suggestedPhotos": "推荐照片",
+  "episodeDescription": "剧集简介",
+  "noDescriptionAvailable": "此剧集暂无简介。",
+  "enableNotifications": "开启通知",
+  "disableNotifications": "关闭通知",
+  "enableAutoDownload": "开启自动下载",
+  "disableAutoDownload": "关闭自动下载",
+  "viewDescription": "查看描述",
+  "viewDownloaded": "查看已下载",
+  "viewAll": "查看全部",
+  "downloaded": "已下载",
+  "noDownloadedEpisodes": "没有已下载的剧集",
+  "proUnlockedTitle": "🔥 欢迎使用 Ember Pro！Cloud Mixtapes 已解锁。",
+  "emberPro": "EMBER PRO",
+  "emberProActivated": "所有高级功能现已解锁。通过云中继与好友一起即兴合奏吧！",
+  "proPaywallHeadline": "随时随地\n发起 Cloud Mixtapes",
+  "proPaywallSubheadline": "跨 Wi-Fi 与蜂窝移动网络与好友一起听歌，零配置秒连。",
+  "proFeatureCrossNetworkRelayTitle": "跨网络中继",
+  "proFeatureCrossNetworkRelayDesc": "访客只需输入 6 位房间代码，即可从任意网络快速加入。",
+  "proFeatureSyncPlaybackTitle": "低于 50ms 极速同步播放",
+  "proFeatureSyncPlaybackDesc": "由 Cloudflare Durable Objects 驱动，点歌排队与投票零延迟。",
+  "proFeatureArtworkStreamingTitle": "实时专辑封面串流",
+  "proFeatureArtworkStreamingDesc": "自动编码并向访客高速分发高清专辑缩略图。",
+  "proFeatureUnlimitedFriendsTitle": "不限好友人数",
+  "proFeatureUnlimitedFriendsDesc": "只需房主开通 Pro，所有受邀好友均可免费加入。",
+  "proPlanAnnual": "按年订阅",
+  "proPlanAnnualBadge": "超值推荐 • 立省 68%",
+  "proPlanMonthly": "按月订阅",
+  "proPlanMonthlyBadge": "立省 30%",
+  "proPlanWeekly": "按周订阅",
+  "proPlanWeeklySubtitle": "随时取消，灵活自由",
+  "proConnectingToStore": "正在连接应用商店... (请在 App Store Connect 中配置 StoreKit IAP)",
+  "proContinueButton": "开通 Ember Pro",
+  "restorePurchases": "恢复购买",
+  "notNow": "暂不需要",
+  "proSubscriptionDisclaimer": "订阅将自动续订。您可以随时在 Apple App Store 或 Google Play 设置中取消。",
+  "termsOfUseEula": "使用条款 (EULA)",
+  "cloudRelayServer": "云端中继服务器",
+  "cloudRelayServerNotice": "官方中继服务器 (api.emberaud.io) 需要 Ember Pro 订阅。如果您克隆了代码库并在 Cloudflare 或 VPS 上自建了服务，可在此填写您的自建域名免费使用。",
+  "customServerDomain": "自定义服务器域名",
+  "customServerDomainHint": "例如 mixtape.yourdomain.com",
+  "resetToDefault": "恢复默认",
+  "mixtapeSessions": "Mixtape 派对",
+  "collaborativeListening": "协作共享听歌",
+  "collaborativeListeningSubtitle": "无需注册账号，通过云端或局域网 Wi-Fi 一起畅听音乐。",
+  "startMixtape": "发起 Mixtape",
+  "startMixtapeSubtitle": "作为房主主持播放，让好友一起点歌和点赞投票",
+  "hostDisplayName": "房主昵称",
+  "hostDisplayNameHint": "例如 Alex",
+  "cloud": "云端",
+  "selfHostedBadge": "自建服务器",
+  "localWiFi": "局域网 Wi-Fi",
+  "startMixtapeButton": "开启 Mixtape",
+  "joinMixtape": "加入 Mixtape",
+  "joinMixtapeSubtitle": "连接附近的派对或输入 PIN 码",
+  "findAndJoinSessions": "查找并加入派对",
+  "addedToMixtapeTrack": "已添加到 Mixtape: {title}",
+  "typeAboveToSearchHost": "在上方输入即可搜索房主的音乐库",
+  "noTracksFoundMatching": "未找到与 \"{query}\" 匹配的歌曲",
+  "changeYourNickname": "修改昵称",
+  "nickname": "昵称",
+  "enterYourNickname": "输入您的昵称",
+  "mixtapeSession": "Mixtape 派对",
+  "notConnectedToMixtape": "尚未加入任何 Mixtape 派对",
+  "hostMixtapeTitle": "{nickname} 的 Mixtape",
+  "searchHostLibraryAndAdd": "搜索房主曲库并点歌",
+  "nowPlayingOnHost": "房主正在播放",
+  "noTrackPlaying": "暂无播放曲目",
+  "waitingForHostMusic": "等待房主播放音乐...",
+  "yourIdentity": "您的身份",
+  "nameLockedByHost": "昵称已被房主锁定",
+  "locked": "已锁定",
+  "rename": "改名",
+  "lockedByHost": "已被房主锁定",
+  "participantsHeaderCount": "参与者 ({count})",
+  "youBadge": "你",
+  "hostBadge": "房主",
+  "renameYourself": "修改自己的昵称",
+  "leaveMixtape": "退出 Mixtape",
+  "manageGuest": "管理访客",
+  "guestNickname": "访客昵称",
+  "enterNewNickname": "输入新昵称",
+  "lockName": "锁定昵称",
+  "preventGuestRenaming": "禁止该访客自行修改昵称",
+  "mixtapeHost": "Mixtape 房主",
+  "noActiveHostSession": "暂无活跃的房主派对",
+  "cloudHostingBadge": "云端托管",
+  "hostingBadge": "正在主持",
+  "roomCodeHeader": "房间代码",
+  "roomPinHeader": "房间 PIN",
+  "copyCode": "复制代码",
+  "copyPin": "复制 PIN",
+  "roomCodeCopied": "房间代码已复制到剪贴板",
+  "roomPinCopied": "房间 PIN 已复制到剪贴板",
+  "scanToJoinCloud": "在任何地方扫描或打开链接加入",
+  "scanToJoinLocal": "使用 Ember Audio 扫描即可加入",
+  "directJoinLink": "直接加入链接",
+  "webCompanion": "网页端伴侣",
+  "copyLink": "复制链接",
+  "joinLinkCopied": "加入链接已复制",
+  "sessionPermissions": "派对权限",
+  "guestPlaybackControls": "访客播放控制",
+  "allowGuestsToControlPlayback": "允许访客暂停、播放与切歌",
+  "queueReordering": "播放队列重排",
+  "allowGuestsToReorderQueue": "允许访客调整待播顺序",
+  "guestTrackSubmissions": "访客点歌提交",
+  "allowGuestsToSubmitTracks": "允许访客搜索曲库并点歌",
+  "nameLocked": "昵称已锁定",
+  "unlockGuestName": "解锁访客昵称",
+  "lockGuestName": "锁定访客昵称",
+  "renameGuest": "重命名访客",
+  "removeParticipant": "移出参与者",
+  "endMixtapeSession": "结束 Mixtape 派对",
+  "invalidMixtapeQrCode": "无效的 Mixtape 二维码",
+  "cloudCodeTab": "云端代码",
+  "nearbyWifiTab": "附近 Wi-Fi",
+  "manualIpTab": "手动 IP",
+  "yourNicknameOptional": "您的昵称 (选填)",
+  "nicknameNatoHint": "默认使用北约字母 (如 Alfa)",
+  "scanQrCodeToJoin": "扫描二维码加入",
+  "cloudRoomCodeHeader": "云端房间代码",
+  "enterRoomCodePrompt": "输入房主提供的 6 位房间代码。",
+  "sixLetterRoomCode": "6 位房间代码",
+  "pleaseEnterValidRoomCode": "请输入有效的 6 位房间代码",
+  "joinCloudMixtape": "加入云端 Mixtape",
+  "scanningLocalWifiForMixtapes": "正在扫描局域网 Wi-Fi 中的 Mixtape...",
+  "foundSessionsHeader": "发现的派对",
+  "directWifiHeader": "局域网 Wi-Fi 直连",
+  "hostIpAddress": "房主 IP 地址",
+  "hostIpHint": "例如 192.168.1.45",
+  "fourDigitRoomPin": "4 位房间 PIN 码",
+  "roomPinHint": "例如 7842",
+  "pleaseEnterHostIpAndPin": "请输入房主 IP 地址与 PIN 码",
+  "connectToSession": "连接派对",
+  "mixtapeLive": "Mixtape 现场",
+  "mixtapeActive": "Mixtape 活跃中",
+  "mixtape": "Mixtape",
+  "addedByParticipant": "由 {nickname} 添加",
+  "replay10s": "快退 10 秒",
+  "forward10s": "快进 10 秒",
+  "noTracksInLibrary": "曲库中暂无歌曲",
+  "importSomeMusicFirst": "请先导入音乐",
+  "noTracksMatchingQuery": "没有找到匹配 \"{query}\" 的歌曲",
+  "cannotPlayWithoutInternet": "未连接互联网，无法播放 \"{title}\"。",
+  "viewTracks": "查看曲目",
+  "inLibrary": "已在曲库",
+  "statusPlayed": "已播放",
+  "versionWithBuild": "版本 {version} ({build})",
+  "versionWithoutBuild": "版本 {version}",
+  "madeWithLove": "由人类用心 ❤️ 制作。",
+  "searchSongsArtistsAlbumsHint": "搜索歌曲、艺人、专辑...",
+  "join": "加入",
+  "privacyPolicy": "隐私政策",
+  "mixtapeConnectedSelfHostedRelay": "已连接到您位于 {host} 的自托管中继。",
+  "mixtapeCloudGuestsInfo": "受邀者可使用 6 位房间代码通过蜂窝网络或任意 Wi-Fi 加入。",
+  "mixtapeLocalWifiGuestsInfo": "受邀者必须连接到同一个本地 Wi-Fi 网络。",
+  "mixtapeCustomRelayStatus": "中继：{host}（自定义免费）",
+  "mixtapeOfficialRelayStatus": "中继：api.emberaud.io（官方）",
+  "sleepTimer": "睡眠定时器",
+  "sleepTimerTurnOff": "关闭定时器",
+  "sleepTimerEndOfTrack": "当前曲目播放结束时",
+  "sleepTimerEndOfEpisode": "当前单集播放结束时",
+  "sleepTimerFadeOut": "音频淡出",
+  "sleepTimerFadeOutDesc": "在最后30秒内逐渐降低音量",
+  "sleepTimerCustom": "自定义时间",
+  "sleepTimerAdd5Min": "+5分钟",
+  "sleepTimerAdd15Min": "+15分钟",
+  "sleepTimerCancelled": "睡眠定时器已关闭",
+  "sleepTimerSetFor": "已设置睡眠定时器：{time}",
+  "sleepTimerActive": "睡眠定时器：{time}",
+  "sleepTimerMinutes": "{count, plural, other{{count}分钟}}",
+  "equalizer": "均衡器",
+  "equalizerEnable": "启用均衡器",
+  "equalizerDescription": "调节10段频率响应与音调控制",
+  "equalizerPresets": "预设",
+  "equalizerPreset": "预设",
+  "equalizerReset": "重置",
+  "equalizerSavePreset": "保存预设",
+  "equalizerPresetName": "预设名称",
+  "equalizerDeletePreset": "删除预设",
+  "equalizerCustom": "自定义",
+  "equalizerBassBoost": "低音增强",
+  "equalizerTrebleBoost": "高音",
+  "equalizerPresetFlat": "平直",
+  "equalizerPresetAcoustic": "原声",
+  "equalizerPresetBassBooster": "低音增强器",
+  "equalizerPresetBassReducer": "低音减弱",
+  "equalizerPresetClassical": "古典",
+  "equalizerPresetElectronic": "电子",
+  "equalizerPresetHipHop": "嘻哈",
+  "equalizerPresetPop": "流行",
+  "equalizerPresetRock": "摇滚",
+  "equalizerPresetVocalBoost": "人声增强",
+  "equalizerPresetSaved": "预设“{name}”已保存",
+  "equalizerPresetDeleted": "预设“{name}”已删除",
+  "favorites": "收藏",
+  "favorite": "收藏",
+  "addToFavorites": "添加到收藏",
+  "removeFromFavorites": "从收藏中移除",
+  "addedToFavorites": "已添加到收藏",
+  "removedFromFavorites": "已从收藏中移除",
+  "favoritesDescription": "你喜爱的曲目",
+  "noFavoritesYet": "暂无收藏内容",
+  "noFavoritesYetDesc": "点击歌曲上的爱心图标即可将其添加到收藏",
+  "audioOutput": "音频输出",
+  "wirelessAudio": "无线音频",
+  "standardAudioOutput": "内置 / 有线输出",
+  "speaker": "扬声器",
+  "headphones": "耳机",
+  "bluetooth": "蓝牙",
+  "airPlay": "隔空播放 (AirPlay)",
+  "castAudio": "投播 / 无线音频",
+  "connectedTo": "已连接至 {device}",
+  "airPlayOrBluetooth": "隔空播放与蓝牙",
+  "switchAudioDevice": "切换音频设备",
+  "activeRoute": "使用中",
+  "offlineOnlyWhenNoWifi": "无 Wi-Fi / 飞行模式时仅播放已下载内容",
+  "offlineOnlyWhenNoWifiDesc": "在飞行模式或断开 Wi-Fi 时防止在线流式传输远程文件。",
+  "trackNotDownloadedForOfflinePlayback": "该曲目未下载，无法离线播放。",
+  "scrobbling": "记录播放历史 (Scrobble)",
+  "enableLastFm": "启用 Last.fm",
+  "enableListenBrainz": "启用 ListenBrainz",
+  "lastFm": "Last.fm",
+  "lastFmAccount": "Last.fm 账户",
+  "lastFmCredentialsNotice": "您的凭据仅与 Last.fm 共享，绝不会与任何其他人共享。",
+  "listenBrainz": "ListenBrainz",
+  "listenBrainzAccount": "ListenBrainz 账户",
+  "listenBrainzCredentialsNotice": "您的令牌仅与 ListenBrainz 共享，绝不会与任何其他人共享。",
+  "logInToScrobble": "登录以同步您的音乐播放记录",
+  "enterUserToken": "输入 ListenBrainz 个人资料中的用户令牌",
+  "authenticatedAs": "已连接为 {username}",
+  "notConnected": "未连接",
+  "connect": "连接",
+  "userToken": "用户令牌",
+  "scrobblePodcasts": "记录播客历史",
+  "scrobblePodcastsDesc": "提交播客单集的播放记录",
+  "scrobbleWifiOnly": "仅在 Wi-Fi 下记录",
+  "scrobbleWifiOnlyDesc": "蜂窝网络下将记录加入队列，连入 Wi-Fi 后提交",
+  "pendingScrobbles": "待提交记录",
+  "pendingScrobblesCount": "{count, plural, other{{count} 条待提交记录}}",
+  "offlineQueueSyncDesc": "重新连接后将自动同步离线记录",
+  "flushScrobblesNow": "立即同步",
+  "scrobblesFlushed": "{count, plural, other{已同步 {count} 条记录}}",
+  "exportDiagnosticReport": "导出诊断报告",
+  "exportDiagnosticReportSubtitle": "生成并分享用于问题排查的匿名化报告",
+  "termsOfUseSubtitle": "Apple 标准 EULA（App Store 分发；源代码采用 AGPL-3.0）",
+  "viewOnline": "在线查看",
+  "offload": "卸载",
+  "trackOffloaded": "已卸载“{title}”",
+  "offloadedTracksCount": "已卸载 {count} 首曲目",
+  "offloadingTracksCount": "正在卸载 {count} 首曲目...",
+  "downloadNotifications": "下载通知",
+  "downloadNotificationsDesc": "在应用外显示下载进度",
+  "downloadNotificationStyle": "下载进度显示方式",
+  "downloadNotificationStyleDesc": "选择在应用外显示下载进度的方式",
+  "downloadNotificationStyleNotifications": "通知",
+  "downloadNotificationStyleLiveActivities": "实时活动",
+  "libraryGrouping": "音乐库分组",
+  "libraryGroupingSubtitle": "在音乐库中按曲目艺术家或专辑艺术家对艺术家进行分组",
+  "libraryGroupArtist": "艺术家",
+  "libraryGroupAlbumArtist": "专辑艺术家",
+  "tracksRemainingSubtitle": "剩余 {count} 首（剩余 {duration}）",
+  "showcaseLibraryMixtapeDesc": "发起或加入协作磁带会话，与好友同步收听音乐。",
+  "showcaseNowPlayingLyricsDesc": "切换歌曲实时同步歌词显示或查看播客单集说明。",
+  "showcaseNowPlayingSleepTimerDesc": "设置睡眠定时器，在指定时长后或单曲结束时自动暂停播放。",
+  "showcaseMixtapeHostDesc": "发起协作收听会话，向好友广播音乐并同步播放进度。",
+  "showcaseMixtapeJoinDesc": "通过6位PIN码或扫描二维码加入活跃的磁带会话，实时共同收听。",
+  "showcaseEqualizerEnableDesc": "启用或停用自定义音频均衡器与DSP声音处理。",
+  "showcaseEqualizerPresetsDesc": "从低音增强、人声或摇滚等调音预设中选择，或保存专属自定义预设。",
+  "showcaseEqualizerBandsDesc": "微调各个频段滑块，量身打造符合个人喜好的声音表现。",
+  "showcaseScrobblingLastFmDesc": "关联您的Last.fm账号，自动记录播放曲目并同步收听历史。",
+  "showcaseScrobblingListenBrainzDesc": "输入ListenBrainz用户令牌，提交开放收听数据并探索音乐统计。",
+  "showcaseNowPlayingSpeedDesc": "在0.5倍至2.0倍之间自由调节音频播放速度。",
+  "showcaseAppearanceDensityDesc": "配置列表和控件的信息密度与视觉间距。",
+  "showcasePlaybackCrossfadeDesc": "开启淡入淡出叠播，实现连续歌曲之间的丝滑过渡。",
+  "showcasePlaybackNormalizeDesc": "自动均衡音量大小，防止不同专辑之间音量忽大忽小。",
+  "showcasePlaybackMoodPlaylistDesc": "随着收听偏好的演进，自动刷新动态心情歌单。",
+  "showcasePlaybackOfflineOnlyDesc": "未连接Wi-Fi时，限制仅播放本地已下载的曲目。",
+  "showcasePlaybackEqualizerDesc": "打开图形均衡器，细致调节各频段、声音预设及低音增强。",
+  "showcaseDownloadsWifiOnlyDesc": "仅允许在Wi-Fi网络下进行下载和更新检查，节省移动数据流量。",
+  "showcaseDownloadsNotificationsDesc": "通过系统通知或实时活动随时掌握下载进度。",
+  "showcaseDownloadsIncompatibleDesc": "浏览服务器时自动隐藏播放器不支持的媒体文件。",
+  "showcaseDownloadsDeleteCompletedDesc": "播客单集播放完毕后自动清理已下载的音频文件。",
+  "showcaseDownloadsClearCacheDesc": "清理缓存和已完成的音频下载，释放设备存储空间。",
+  "showcaseRssFrequencyDesc": "设置应用检查播客源新单集的轮询频率。",
+  "showcaseRssNotificationDesc": "在新播客单集发布时接收系统推送通知。",
+  "showcaseLibraryGroupingDesc": "选择主要按单曲艺术家还是专辑艺术家对音乐库进行分类。",
+  "showcaseRegenerateThumbnailsDesc": "重新生成所有缓存的专辑封面缩略图，提升音乐库载入性能。",
+  "showcasePrivacyPolicyDesc": "查阅透明的隐私政策以及关于您数据安全的相关说明。",
+  "showcaseTermsOfUseDesc": "查看Apple标准最终用户许可协议（EULA）及法律条款。",
+  "showcaseAboutLegalDesc": "查看应用版本详情、开源库许可协议以及项目法律声明。",
+  "showcaseExportDiagnosticsDesc": "生成并导出诊断日志与设备状态，以便协助排查问题。",
+  "showcaseResetToursDesc": "重置所有新手引导，重新体验功能介绍向导。",
+  "showcaseScrobblePrefsDesc": "管理播客记录偏好，并将记录同步限制在Wi-Fi网络下。",
+  "showcaseScrobbleQueueDesc": "查看等待同步的离线记录队列，并立即手动同步。",
+  "equalizerToneControls": "音调控制",
+  "showcaseEqualizerToneDesc": "使用专属滑块增强低音饱满度或提升高音清晰度。",
+  "playbackSpeed": "播放速度",
+  "showcaseMiniPlayerFavoriteDesc": "点击爱心图标，快速将当前曲目添加至收藏或从中移除。",
+  "showcaseAlbumFavoriteDesc": "点击爱心图标，快速将此专辑添加至收藏或从中移除。",
+  "libraryGroupAlbum": "专辑",
+  "offlineOnlyDuration": "保持开启时长",
+  "offlineOnlyDurationUntilTurnedOff": "直到手动关闭",
+  "offlineOnlyDurationUntilTurnedOffDesc": "将一直保持开启，直到您手动关闭此设置。",
+  "offlineOnlyDuration30Min": "30 分钟",
+  "offlineOnlyDuration1Hour": "1 小时",
+  "offlineOnlyDuration2Hours": "2 小时",
+  "offlineOnlyDuration4Hours": "4 小时",
+  "offlineOnlyDuration8Hours": "8 小时",
+  "offlineOnlyDuration12Hours": "12 小时",
+  "offlineOnlyDuration24Hours": "24 小时",
+  "offlineOnlyTurnsOffAt": "将在 {time} 自动关闭。",
+  "offlineOnlyTurnsOffTomorrowAt": "将在明天 {time} 自动关闭。",
+  "downloadAllTracks": "下载所有曲目",
+  "mixtapeQueueDialogTitle": "Mixtape 播放队列",
+  "mixtapeQueueDialogMessage": "当前队列中有 {count, plural, other{{count} 首待播曲目}}。您想为此次 Mixtape 会话新建队列，还是继续使用当前队列？",
+  "startNewQueue": "新建队列",
+  "useCurrentQueue": "使用当前队列",
+  "enterRoomPinPrompt": "请输入主机设备上显示的 4 位 PIN 码以加入 {sessionName}。",
+  "confirmExternalHostTitle": "连接到主机？",
+  "confirmExternalHostMessage": "此二维码指向 {host}。请仅加入您信任的人托管的 Mixtape 会话。",
+  "hideFromMixtapeSearch": "在 Mixtape 搜索中隐藏",
+  "unhideFromMixtapeSearch": "在 Mixtape 搜索中取消隐藏",
+  "hiddenFromMixtapeSearch": "已从 Mixtape 搜索中隐藏",
+  "unhiddenFromMixtapeSearch": "已在 Mixtape 搜索中显示",
+  "mixtapeLocalIdleKeepOpenHint": "请保持 Ember 打开或开始播放曲目，以便 Wi-Fi 上的访客保持连接并搜索曲库。",
+  "keepScreenOn": "保持屏幕常亮",
+  "keepScreenOnWhileHostingSubtitle": "在此 Mixtape 会话期间防止屏幕自动锁定",
+  "keepScreenOnDefaultSubtitle": "主持 Mixtape 时自动保持屏幕常亮",
+  "mixtapeSectionGuestSearch": "访客搜索与内容",
+  "mixtapeSectionHostingDefaults": "默认主持设置",
+  "mixtapeSectionDefaultPermissions": "默认会话权限",
+  "mixtapeSectionSessionLimits": "会话限制",
+  "mixtapeSectionNetworkRelay": "网络与中继",
+  "mixtapeHiddenItemsTitle": "已从 Mixtape 搜索隐藏",
+  "mixtapeHiddenItemsCount": "已隐藏 {count} 项",
+  "mixtapeHiddenItemsNone": "无",
+  "mixtapeHiddenItemsEmpty": "没有从 Mixtape 访客搜索中隐藏的曲目、专辑或艺人。",
+  "mixtapeUnhideAll": "全部取消隐藏",
+  "mixtapeUnhideAllConfirm": "要让所有已隐藏的曲目、专辑和艺人重新在访客 Mixtape 搜索中显示吗？",
+  "mixtapeHideExplicit": "隐藏儿童不宜曲目",
+  "mixtapeHideExplicitSubtitle": "在访客 Mixtape 搜索与点歌请求中排除 Explicit 曲目",
+  "mixtapeDefaultHostNickname": "默认主持人昵称",
+  "mixtapeDefaultHostingMode": "默认主持模式",
+  "mixtapeQueueStartBehavior": "启动时的队列行为",
+  "mixtapeQueueBehaviorAsk": "每次询问",
+  "mixtapeQueueBehaviorStartNew": "始终开始新队列",
+  "mixtapeQueueBehaviorUseCurrent": "始终使用当前队列",
+  "guestTrackRemoval": "访客移除曲目",
+  "allowGuestsToRemoveTracks": "允许访客从队列中移除任意曲目",
+  "lockGuestNicknamesByDefault": "默认锁定访客昵称",
+  "lockGuestNicknamesByDefaultSubtitle": "除非主持人解锁，否则保持分配的访客昵称锁定",
+  "mixtapeMaxGuests": "最大访客数",
+  "mixtapeMaxQueueLength": "最大队列长度",
+  "mixtapeLocalServerPort": "本地 Wi-Fi 服务器端口",
+  "mixtapeLocalServerPortHint": "1024 – 65535（默认 8080）",
+  "mixtapeInvalidPortRange": "请输入 1024 到 65535 之间的端口。",
+  "screenOrientation": "屏幕方向",
+  "orientationSystem": "自动",
+  "orientationSystemSubtitle": "跟随设备旋转。",
+  "orientationPortrait": "竖屏",
+  "orientationPortraitSubtitle": "将应用锁定为竖屏方向。",
+  "orientationLandscape": "横屏",
+  "orientationLandscapeSubtitle": "将应用锁定为横屏方向。",
+  "showcaseAppearanceOrientationDesc": "选择应用是自动旋转，还是锁定在竖屏或横屏模式。",
+  "sourceCodeAndLicenseTitle": "源代码与许可证 (AGPL-3.0)",
+  "sourceCodeAndLicenseSubtitle": "GNU AGPL-3.0 自由软件 · 在 GitHub 查看源码",
+  "showcaseSourceCodeDesc": "查看 Ember Audio 的公开源代码仓库及 GNU AGPL-3.0 许可证。",
+  "aboutLicenseTitle": "许可证与源代码",
+  "aboutLicenseBody": "Copyright © 2026 Morning Light Development LLC。\nEmber Audio 是基于 GNU Affero General Public License v3.0 或更高版本 (AGPL-3.0-or-later) 发布的自由软件，并包含针对应用商店分发和平台 SDK 的第 7 条附加许可。您可以按照 AGPL-3.0 条款分发或修改本软件。本程序不提供任何形式的担保。",
+  "aboutMediaEngineCreditsBody": "音频播放通过 media_kit_libs_audio 动态链接 FFmpeg (GNU LGPL-3.0+) 与 libmpv (GNU LGPL-2.1+)。请点击下方“开源许可证”查看完整的 AGPL-3.0、LGPL-3.0、LGPL-2.1 及第三方声明。",
+  "sourceCodeGithub": "源代码 (GitHub)",
+  "licenseAgplLabel": "许可证 (AGPL-3.0)",
+  "downloadStorageLimit": "下载存储空间上限",
+  "downloadStorageLimitDesc": "已下载音频的最大存储空间。设备始终至少保留 500 MB 可用空间。",
+  "downloadStorageLimitUnlimited": "无限制",
+  "downloadStorageLimitGb": "{gb} GB",
+  "downloadStorageUsage": "已使用 {used}",
+  "downloadStorageUsageOfLimit": "已使用 {used} / {limit}",
+  "showcaseDownloadsStorageLimitDesc": "限制已下载曲目和播客可占用的本地存储空间。设备始终至少保留 500 MB 可用空间。",
+  "collapsePlayer": "收起播放器",
+  "buffering": "正在缓冲",
+  "playbackPosition": "播放进度",
+  "clear": "清除",
+  "done": "完成",
+  "edit": "编辑",
+  "zoomIn": "放大",
+  "zoomOut": "缩小",
+  "switchToVisualizer": "切换到可视化效果",
+  "switchToArtwork": "切换到专辑封面",
+  "shuffleOn": "随机播放：开",
+  "shuffleOff": "随机播放：关",
+  "repeatOff": "循环播放：关",
+  "repeatAll": "循环播放：全部",
+  "repeatOne": "循环播放：单曲",
+  "playbackStatusPlaying": "正在播放",
+  "playbackStatusPaused": "已暂停",
+  "serverName": "服务器名称",
+  "fieldRequired": "必须填写{field}",
+  "invalidPortRange": "请输入有效端口 (1–65535)",
+  "invalidServerUrlScheme": "URL 必须以 http:// 或 https:// 开头",
+  "showPassword": "显示密码",
+  "hidePassword": "隐藏密码",
+  "showFrontCover": "显示正面封面",
+  "showBackCover": "显示背面封面",
+  "importProcessingFilesProgress": "正在处理第 {current}/{total} 个文件 ({percent}%)",
+  "importProcessingLibraryFiles": "正在处理媒体库文件...",
+  "getStarted": "开始使用",
+  "proPlansLoadFailed": "无法从商店加载订阅方案，请重试。",
+  "proRateWeekly": "周 {price}",
+  "proRateMonthly": "月 {price}",
+  "proRateAnnual": "年 {price}",
+  "proAutoRenewalTermsApple": "确认购买后，费用将从您的 App Store 账户扣除。除非您在当前订阅期结束前至少 24 小时在 App Store 账户设置中取消，否则订阅将按每{rate}自动续订。您可以随时在 Apple ID 账户设置中管理或取消订阅。点击继续即表示您同意此自动续订、我们的使用条款 (EULA) 和隐私政策。",
+  "proAutoRenewalTermsGoogle": "确认购买后，费用将从您的 Google Play 账户扣除。除非您在当前订阅期结束前在 Google Play 订阅中取消，否则订阅将按每{rate}自动续订。Ember Audio 源代码采用 GNU AGPL-3.0 许可证；您的订阅可解锁托管云端 Mixtape 中继服务。",
+  "loading": "正在加载",
+  "rssPreferSkipRewindControls": "优先使用快进/快退 10 秒控制",
+  "rssPreferSkipRewindControlsDesc": "在锁屏和媒体中心显示快进和快退 10 秒按钮，而不是上一曲和下一曲按钮",
+  "showcaseRssPreferSkipRewindDesc": "播放播客单集时，在锁屏和媒体中心显示快退和快进 10 秒控制按钮，替代上一曲和下一曲。"
+}

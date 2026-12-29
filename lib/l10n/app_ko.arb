@@ -1,0 +1,1275 @@
+{
+  "@@locale": "ko",
+  "appTitle": "Ember",
+  "navLibrary": "보관함",
+  "tabMusic": "음악",
+  "tabRssFeeds": "RSS 피드",
+  "navSearch": "검색",
+  "navPlaylists": "재생목록",
+  "navRemote": "원격",
+  "navSettings": "설정",
+  "nowPlaying": "지금 재생 중",
+  "play": "재생",
+  "pause": "일시정지",
+  "skipNext": "다음",
+  "skipPrevious": "이전",
+  "shuffle": "셔플",
+  "repeat": "반복",
+  "queue": "대기열",
+  "emptyLibrary": "트랙이 없습니다. 미디어를 가져오거나 원격 서버에서 다운로드하세요.",
+  "importMedia": "미디어 가져오기",
+  "scanLibrary": "보관함 검사",
+  "unknownArtist": "알 수 없는 아티스트",
+  "unknownAlbum": "알 수 없는 앨범",
+  "unknownTitle": "알 수 없는 곡",
+  "artists": "아티스트",
+  "appearsOn": "참여 앨범",
+  "albums": "앨범",
+  "songs": "곡",
+  "artistCount": "{count, plural, other{아티스트 {count}명}}",
+  "@artistCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "albumCount": "{count, plural, other{앨범 {count}개}}",
+  "@albumCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "songCount": "{count, plural, other{곡 {count}개}}",
+  "@songCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "createPlaylist": "재생목록 만들기",
+  "generateMoodPlaylist": "기분 기반 재생목록 생성",
+  "importRemotePlaylist": "서버에서 가져오기",
+  "selectServer": "서버 선택",
+  "noRemotePlaylistsFound": "이 서버에서 재생목록을 찾을 수 없습니다.",
+  "noRemoteServersConfigured": "설정된 원격 서버가 없습니다.",
+  "configureServerInRemote": "재생목록을 가져오려면 원격 탭에서 서버를 추가하세요.",
+  "importPlaylist": "재생목록 가져오기",
+  "importingPlaylist": "재생목록 가져오는 중...",
+  "importedPlaylistSuccess": "재생목록 \"{name}\" 가져옴 ({count, plural, other{트랙 {count}개}})",
+  "@importedPlaylistSuccess": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "selectMood": "기분 선택",
+  "regeneratePlaylist": "재생목록 다시 생성",
+  "renamePlaylist": "재생목록 이름 변경",
+  "deletePlaylist": "재생목록 삭제",
+  "playlistName": "재생목록 이름",
+  "addToPlaylist": "재생목록에 추가",
+  "removeFromPlaylist": "재생목록에서 제거",
+  "emptyPlaylist": "재생목록이 비어 있습니다.",
+  "remoteServers": "원격 서버",
+  "addServer": "서버 추가",
+  "serverType": "서버 유형",
+  "token": "토큰",
+  "editServer": "서버 편집",
+  "host": "호스트",
+  "port": "포트",
+  "username": "사용자 이름",
+  "password": "비밀번호",
+  "remoteRoot": "원격 루트 디렉터리",
+  "testConnection": "연결 테스트",
+  "connectionSuccess": "연결 성공",
+  "connectionFailed": "연결 실패",
+  "browse": "탐색",
+  "download": "다운로드",
+  "downloads": "다운로드 항목",
+  "cancel": "취소",
+  "save": "저장",
+  "delete": "삭제",
+  "retry": "재시도",
+  "visualizer": "비주얼라이저",
+  "visualizerBars": "막대",
+  "visualizerWaveform": "파형",
+  "visualizerCircular": "원형",
+  "visualizerAlbumArtBars": "앨범 아트 막대",
+  "themeLight": "라이트 모드",
+  "themeDark": "다크 모드",
+  "themeSystem": "시스템 설정",
+  "language": "언어",
+  "appearance": "화면 스타일",
+  "colorScheme": "색상 테마",
+  "playback": "재생 설정",
+  "streamingQuality": "스트리밍 품질",
+  "downloadQuality": "다운로드 품질",
+  "audioQualityLow": "낮음 (96 kbps)",
+  "audioQualityMedium": "보통 (160 kbps)",
+  "audioQualityHigh": "높음 (320 kbps)",
+  "audioQualityLossless": "무손실",
+  "errorGeneric": "오류가 발생했습니다",
+  "confirmDelete": "정말 삭제하시겠습니까?",
+  "noServers": "설정된 서버가 없습니다.",
+  "downloadQueued": "다운로드 대기열에 추가됨",
+  "downloadComplete": "다운로드 완료",
+  "downloadFailed": "다운로드 실패",
+  "search": "검색",
+  "tracks": "트랙",
+  "settings": "설정",
+  "resumePlayback": "이어서 재생",
+  "crossfade": "크로스페이드",
+  "normalizeVolume": "음량 정규화",
+  "normalizeVolumeSubtitle": "모든 트랙에 동일한 음량 수준 설정",
+  "volumeLevel": "음량 수준",
+  "volumeLevelQuiet": "조용함 (-19 LUFS)",
+  "volumeLevelQuietDesc": "최대 다이내믹 레인지. 조용한 환경에 적합",
+  "volumeLevelNormal": "보통 (-14 LUFS)",
+  "volumeLevelNormalDesc": "표준. 균형 잡힌 다이내믹 레인지 및 음량",
+  "volumeLevelLoud": "시끄러움 (-11 LUFS)",
+  "volumeLevelLoudDesc": "피크 리미터가 적용된 높은 음량. 시끄러운 환경에 적합",
+  "autoRegenerateMoodPlaylists": "기분 재생목록 자동 재생성",
+  "downloadOverWifiOnly": "Wi-Fi 연결 시에만 다운로드",
+  "downloadOverWifiOnlyDesc": "백그라운드 다운로드 및 업데이트 확인을 Wi-Fi 연결로 제한합니다",
+  "maxConcurrentDownloads": "동시 다운로드 제한",
+  "hideIncompatibleFiles": "호환되지 않는 파일 숨기기",
+  "hideIncompatibleFilesSubtitle": "원격 탐색기에서 앱이 재생할 수 없는 파일을 필터링합니다.",
+  "incompatibleFile": "호환되지 않는 파일",
+  "libraryAndPerformance": "보관함 및 성능",
+  "regenerateArtworkThumbnails": "앨범 아트 썸네일 재생성",
+  "regenerateThumbnailsSubtitle": "모든 트랙에 대해 최적화된 소형(128x128), 중형(512x512), 대형(2048x2048) 썸네일을 재생성합니다.",
+  "regeneratingThumbnails": "백그라운드에서 앨범 아트 썸네일을 재생성하는 중...",
+  "regeneratedThumbnailsCount": "{count, plural, other{트랙 {count}개의 썸네일을 재생성했습니다.}}",
+  "@regeneratedThumbnailsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "downloadingTab": "다운로드 중 ({count})",
+  "@downloadingTab": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "queuedTab": "대기 중 ({count})",
+  "@queuedTab": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "completedTab": "완료됨 ({count})",
+  "@completedTab": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "clearDownloadCache": "다운로드 캐시 삭제",
+  "clearDownloadCacheSubtitle": "데이터베이스에서 완료된 모든 다운로드 기록을 삭제합니다.",
+  "downloadCacheCleared": "다운로드 캐시가 삭제되었습니다.",
+  "queuedTracksCount": "{count, plural, other{트랙 {count}개를 대기열에 추가했습니다.}}",
+  "@queuedTracksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deleteTracks": "트랙 삭제",
+  "confirmDeleteTracksCount": "{count, plural, other{이 트랙 {count}개를 디스크에서 영구적으로 삭제하시겠습니까?}}",
+  "@confirmDeleteTracksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "editTags": "태그 편집",
+  "musicBrainzInfo": "MusicBrainz 정보",
+  "toggleFilter": "필터 토글",
+  "searchSongHint": "곡 검색...",
+  "genres": "장르",
+  "noTracksMatchFilter": "필터와 일치하는 트랙이 없습니다.",
+  "discNumber": "디스크 {number}",
+  "@discNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "options": "옵션",
+  "trackInfo": "트랙 정보",
+  "musicBrainzEnterArtistAlbum": "MusicBrainz에서 자동으로 채우려면 아티스트와 앨범 이름을 입력하세요.",
+  "musicBrainzNoReleaseFound": "MusicBrainz에서 \"{artist} - {album}\"에 대한 발매 정보를 찾을 수 없습니다.",
+  "@musicBrainzNoReleaseFound": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      },
+      "album": {
+        "type": "String"
+      }
+    }
+  },
+  "selectRelease": "발매 정보 선택",
+  "tracksCount": "{count, plural, other{트랙 {count}개}}",
+  "@tracksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "musicBrainzNoTracksFound": "MusicBrainz에서 \"{artist} - {album}\"에 대한 트랙 정보를 찾을 수 없습니다.",
+  "@musicBrainzNoTracksFound": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      },
+      "album": {
+        "type": "String"
+      }
+    }
+  },
+  "musicBrainzAutoFilledCount": "{count, plural, other{MusicBrainz에서 메타데이터를 자동 입력을 완료했습니다 (트랙 {count}개 일치).}}",
+  "@musicBrainzAutoFilledCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "musicBrainzConnectionError": "MusicBrainz에 연결할 수 없습니다. 인터넷 연결을 확인해 주세요.",
+  "musicBrainzFetchFailed": "MusicBrainz 데이터를 가져오지 못했습니다: {error}",
+  "@musicBrainzFetchFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "editTrackTags": "트랙 태그 편집",
+  "editTagsCount": "{count, plural, other{태그 편집 (트랙 {count}개)}}",
+  "@editTagsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "autoFill": "자동 채우기",
+  "title": "제목",
+  "titleCannotBeEditedMulti": "여러 트랙의 제목은 동시에 편집할 수 없습니다.",
+  "artist": "아티스트",
+  "album": "앨범",
+  "trackNumberLabel": "트랙 번호",
+  "notApplicableMultiSelect": "다중 선택 시 해당 없음",
+  "discNumberLabel": "디스크 번호",
+  "genre": "장르",
+  "explicitContent": "성인용 콘텐츠 (Explicit)",
+  "updatedTagsCount": "{count, plural, other{트랙 {count}개의 태그를 업데이트했습니다.}}",
+  "@updatedTagsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "addToQueue": "대기열에 추가",
+  "addedToQueue": "대기열에 \"{title}\"을(를) 추가했습니다.",
+  "@addedToQueue": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "hide": "숨기기",
+  "trackHidden": "\"{title}\" 트랙을 숨겼습니다.",
+  "@trackHidden": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "reorder": "순서 변경",
+  "goToAlbum": "앨범으로 이동",
+  "goToArtist": "아티스트로 이동",
+  "saveToLibrary": "보관함에 저장",
+  "close": "닫기",
+  "countryLabel": "국가: {country}",
+  "@countryLabel": {
+    "placeholders": {
+      "country": {
+        "type": "String"
+      }
+    }
+  },
+  "noMusicBrainzData": "MusicBrainz 데이터를 찾을 수 없습니다.",
+  "artistInfo": "아티스트 정보",
+  "albumInfo": "앨범 정보",
+  "lengthLabel": "재생 시간: {length}",
+  "@lengthLabel": {
+    "placeholders": {
+      "length": {
+        "type": "String"
+      }
+    }
+  },
+  "releasedLabel": "발매일: {date}",
+  "@releasedLabel": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "enqueuedFilesCount": "{count, plural, other{다운로드를 위해 파일 {count}개를 대기열에 추가했습니다.}}",
+  "@enqueuedFilesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "disconnect": "연결 해제",
+  "confirmDisconnectServer": "이 원격 서버와 연결을 해제하시겠습니까?",
+  "filePickerTimeout": "파일 선택 시간이 초과되었거나 파일에 접근할 수 없습니다. 파일이 기기의 로컬 저장소에 있는지 확인해 주세요.",
+  "filePickerInaccessible": "선택한 파일에 접근할 수 없습니다. 파일이 기기의 로컬 저장소에 있는지 확인해 주세요.",
+  "importingFilesSkipped": "{count, plural, other{파일 {count}개 가져오는 중 (접근할 수 없는 파일 {skipped}개 건너뜀)}}",
+  "@importingFilesSkipped": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "skipped": {
+        "type": "int"
+      }
+    }
+  },
+  "importingFiles": "{count, plural, other{파일 {count}개 가져오는 중...}}",
+  "@importingFiles": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "filePickerError": "파일 선택 오류: {error}",
+  "@filePickerError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "importingMusic": "음악 가져오는 중",
+  "selectedCount": "{count}개 선택됨",
+  "@selectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deselectAll": "선택 해제",
+  "selectAll": "전체 선택",
+  "trash": "휴지통",
+  "queueIsEmpty": "대기열이 비어 있습니다",
+  "playNext": "다음 항목으로 재생",
+  "playingNextTrack": "다음 재생: {title}",
+  "@playingNextTrack": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "uploadImage": "이미지 업로드",
+  "removeImage": "이미지 제거",
+  "playlistImageUploaded": "재생목록 이미지를 성공적으로 업로드했습니다.",
+  "failedToUploadImage": "이미지 업로드 실패: {error}",
+  "@failedToUploadImage": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "playlistImageRemoved": "재생목록 이미지가 제거되었습니다.",
+  "failedToRemoveImage": "이미지 제거 실패: {error}",
+  "@failedToRemoveImage": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "coverImage": "커버 이미지",
+  "remove": "제거",
+  "containerBgImage": "컨테이너 배경 이미지",
+  "reorderPlaylist": "재생목록 순서 변경",
+  "noTracksInPlaylist": "재생목록에 트랙이 없습니다",
+  "addedTracksToPlaylist": "\"{name}\"에 트랙 {count}개를 추가했습니다.",
+  "@addedTracksToPlaylist": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "noActiveDownloads": "진행 중인 다운로드가 없습니다",
+  "noQueuedDownloads": "대기 중인 다운로드가 없습니다",
+  "waitingInQueue": "대기열에서 기다리는 중...",
+  "noCompletedDownloads": "완료된 다운로드가 없습니다",
+  "completedTapToPlay": "완료됨 · 탭하여 재생",
+  "playingFile": "{fileName} 재생 중",
+  "@playingFile": {
+    "placeholders": {
+      "fileName": {
+        "type": "String"
+      }
+    }
+  },
+  "songFileNotFound": "보관함에서 곡 파일을 찾을 수 없습니다",
+  "importingMedia": "미디어 가져오는 중...",
+  "importFiles": "파일 가져오기",
+  "queuedTracks": "트랙 {count}개를 대기열에 추가했습니다.",
+  "@queuedTracks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trashedTracks": "트랙 {count}개를 휴지통으로 이동했습니다.",
+  "@trashedTracks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deletedTracksFromDisk": "디스크에서 트랙 {count}개를 삭제했습니다.",
+  "@deletedTracksFromDisk": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchArtistHint": "아티스트 검색...",
+  "noArtistsMatchFilter": "필터와 일치하는 아티스트가 없습니다.",
+  "noAlbumsMatchFilter": "필터와 일치하는 앨범이 없습니다.",
+  "editArtistInfo": "아티스트 정보 편집",
+  "biography": "약력 / 소개",
+  "profilePicture": "프로필 사진",
+  "change": "변경",
+  "setCover": "커버 설정",
+  "setBackground": "배경 설정",
+  "suggestedBandcampSquare": "추천 Bandcamp 사진 (정사각형 우선)",
+  "suggestedBandcampRect": "추천 Bandcamp 사진 (직사각형 우선)",
+  "artistImageUploaded": "{artist}의 아티스트 이미지를 업로드했습니다.",
+  "@artistImageUploaded": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      }
+    }
+  },
+  "artistImageRemoved": "{artist}의 아티스트 이미지를 제거했습니다.",
+  "@artistImageRemoved": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      }
+    }
+  },
+  "queueArtist": "아티스트 전체 곡 대기열 추가",
+  "uploadArtistImage": "아티스트 이미지 업로드",
+  "removeArtistImage": "아티스트 이미지 제거",
+  "changeLinkedWebsite": "연결된 웹사이트 변경",
+  "linkArtistWebsite": "아티스트 웹사이트 연결",
+  "refreshArtistInfo": "아티스트 정보 새로고침",
+  "select": "선택",
+  "trashTracks": "트랙을 휴지통으로 이동",
+  "linkArtistTitle": "{artist} 연결",
+  "@linkArtistTitle": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      }
+    }
+  },
+  "linkArtistPrompt": "이 아티스트와 연결할 MusicBrainz URL/MBID 또는 Bandcamp URL을 입력하세요:",
+  "urlOrMbidLabel": "URL 또는 MBID",
+  "urlOrMbidHint": "https://musicbrainz.org/artist/... 또는 MBID 또는 Bandcamp URL",
+  "linkingArtistInfo": "아티스트 정보 연결 및 데이터 가져오는 중...",
+  "errorLinkingArtist": "아티스트 연결 중 오류 발생: {error}",
+  "@errorLinkingArtist": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "successfullyLinkedArtist": "아티스트 연결 성공",
+  "link": "연결",
+  "refreshingArtistInfo": "아티스트 정보 새로고침 중...",
+  "errorRefreshingArtist": "아티스트 정보 새로고침 중 오류 발생: {error}",
+  "@errorRefreshingArtist": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "successfullyRefreshedArtist": "아티스트 정보를 새로고쳤습니다.",
+  "importCompleted": "가져오기 완료",
+  "tracksWithDuration": "{count, plural, other{트랙 {count}개}}{hasDuration, select, true{ • {duration}} other{}}",
+  "@tracksWithDuration": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "hasDuration": {
+        "type": "String"
+      },
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "downloadProgressPercent": "{percent}% · 다운로드 중",
+  "@downloadProgressPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "newestAdded": "최신 추가순",
+  "oldestAdded": "오래된 추가순",
+  "sortPlaylist": "재생목록 정렬",
+  "votes": "{count, plural, other{{count}표}}",
+  "@votes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "musicBrainzReturnedMultipleGenres": "MusicBrainz에서 여러 장르를 반환했습니다. 트랙 태그에 사용할 기본 장르를 선택하세요:",
+  "apply": "적용",
+  "multipleArtworksCount": "{count, plural, other{앨범 아트 {count}개}}",
+  "@multipleArtworksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "allTags": "모든 태그",
+  "addTag": "태그 추가",
+  "tagName": "태그 이름",
+  "tagHint": "예: COMMENT",
+  "value": "값",
+  "savedLocally": "기기에 저장됨",
+  "remoteLocation": "원격 서버에 저장됨",
+  "addToLibrary": "라이브러리에 추가",
+  "addedToLibrary": "라이브러리에 추가됨",
+  "queued": "대기 중",
+  "noDownloads": "다운로드 없음",
+  "currentDirectory": "현재 디렉터리",
+  "crashReporting": "크래시 리포팅",
+  "crashReportingSubtitle": "앱 오류 문제 해결을 위해 익명 오류 보고서를 전송합니다.",
+  "crashReportingDialogMessage": "오류 발생 시 익명 오류 보고서를 공유하여 Ember Audio 개선에 참여해주세요. 개인 정보는 수집되지 않습니다.",
+  "decline": "거절",
+  "accept": "동의",
+  "cropPositionProfilePicture": "프로필 사진 위치 조정",
+  "cropPositionImage": "이미지 위치 조정",
+  "cropPositionContainerBackground": "배경 위치 조정",
+  "customTag": "사용자 지정 태그",
+  "removeTag": "태그 제거",
+  "playlistDescription": "설명",
+  "statusRunning": "실행 중",
+  "statusQueued": "대기 중",
+  "statusFailed": "실패",
+  "statusCompleted": "완료",
+  "serverTypeSftp": "SFTP",
+  "serverTypeSubsonic": "Subsonic / Navidrome",
+  "serverTypePlex": "Plex Media Server",
+  "plexTokenHint": "X-Plex-Token",
+  "colorMode": "색상 모드",
+  "layoutMode": "레이아웃 모드",
+  "layoutList": "목록 레이아웃",
+  "layoutTile": "타일 레이아웃",
+  "density": "밀도",
+  "densitySpacious": "넓게",
+  "densitySpaciousSubtitle": "항목 간 간격이 넓습니다. 대형 화면에 적합합니다.",
+  "densityNormal": "보통",
+  "densityNormalSubtitle": "표준 간격입니다. 중간 화면에 적합합니다.",
+  "densityCompact": "조밀하게",
+  "densityCompactSubtitle": "간격을 최소화합니다. 목록에 앨범 아트를 표시하지 않습니다. 작은 화면에 적합합니다.",
+  "privacyAndDiagnostics": "개인정보 보호 및 진단",
+  "welcomeBack": "환영합니다.",
+  "splashWarmingUp": "앱을 준비하는 중입니다...",
+  "highQualityAudio": "고품질 오디오",
+  "errorUnexpected": "예상치 못한 오류",
+  "errorDatabase": "데이터베이스 오류",
+  "errorFile": "파일 오류",
+  "errorNetwork": "네트워크 오류",
+  "errorRemote": "원격 오류",
+  "errorPlayback": "재생 오류",
+  "errorValidation": "유효성 검사 오류",
+  "errorNotFound": "찾을 수 없음",
+  "sort": "정렬",
+  "failedToRecognizeFileFormat": "파일 형식을 인식하지 못했습니다",
+  "privacyPolicyTitle": "개인정보 처리방침 및 데이터 권리",
+  "privacyPolicySubtitle": "GDPR, CCPA 공지 및 오프라인 데이터 권리 보기",
+  "privacyPolicyOfflineTitle": "개인정보 보호 및 오프라인 우선 설계",
+  "privacyPolicyOfflineBody": "Ember Audio는 오프라인 우선 음악 플레이어로 설계되었습니다. 미디어 라이브러리, 재생 횟수, 재생목록 및 설정은 기기의 암호화된 SQLite 데이터베이스에 로컬로 저장됩니다.",
+  "privacyPolicyGdprTitle": "GDPR 및 CCPA 준수",
+  "privacyPolicyGdprBody": "• 데이터 소유권: 사용자 데이터를 판매, 대여 또는 수익화하지 않습니다.\n• 원격 측정 및 크래시 로그: Firebase Crashlytics를 통한 크래시 보고는 전적으로 선택 사항입니다. 설정 > 개인정보 및 진단에서 언제든지 변경할 수 있습니다.\n• 삭제할 권리: 로컬 앱 데이터를 삭제하면 기기에서 저장된 미디어 파일과 캐시 데이터가 즉시 삭제되며, 설정에서 \"다운로드 캐시 지우기\"를 사용하면 데이터베이스에서 다운로드 파일 기록이 삭제됩니다.",
+  "privacyPolicySafeHarborTitle": "저작권 세이프 하버 및 원격 동기화 약관",
+  "privacyPolicySafeHarborBody": "Ember Audio는 클라이언트 미디어 플레이어 유틸리티입니다. 원격 연결 기능(SFTP, Subsonic, Plex)은 개인 홈 서버(NAS) 및 합법적으로 취득한 미디어 라이브러리를 스트리밍하고 관리하기 위해서만 제공됩니다. Ember Audio는 저작권 보호 콘텐츠를 호스팅, 색인 생성 또는 배포하지 않습니다.",
+  "privacyPolicyThirdPartyTitle": "제3자 서비스 및 메타데이터",
+  "privacyPolicyThirdPartyBody": "아티스트 및 앨범 메타데이터 조회의 경우 공인된 공개 REST API(MusicBrainz 및 Cover Art Archive)를 통해 처리됩니다. MetaBrainz Foundation 상표 및 오픈 메타데이터는 CC0 / Creative Commons 라이선스에 따라 크레딧이 부여됩니다.",
+  "aboutAndLegalTitle": "Ember 정보 및 상표",
+  "aboutAndLegalSubtitle": "데이터 크레딧, 상표 고지 및 오픈 소스 라이선스",
+  "aboutMetadataCreditsTitle": "음악 메타데이터 및 데이터 크레딧",
+  "aboutMetadataCreditsBody": "MusicBrainz / MetaBrainz Foundation에서 Creative Commons CC0 라이선스로 제공하는 아티스트, 앨범 및 트랙 메타데이터입니다.",
+  "aboutTrademarkNoticesTitle": "상표 고지",
+  "aboutTrademarkNoticesBody": "• Apple CarPlay는 미국 및 기타 국가에 등록된 Apple Inc.의 상표입니다.\n• Android Auto는 Google LLC의 상표입니다.\n• MusicBrainz 및 MetaBrainz는 MetaBrainz Foundation Inc.의 등록 상표입니다.\n• FFmpeg는 FFmpeg 프로젝트 창시자인 Fabrice Bellard의 상표입니다.",
+  "openSourceLicenses": "오픈 소스 라이선스",
+  "remoteServerNotice": "참고: 원격 연결(SFTP, Subsonic, Plex)은 개인 홈 서버(NAS) 및 허가된 미디어 라이브러리에서의 스트리밍 전용입니다.",
+  "importTracksPromptTitle": "트랙을 라이브러리에 가져오시겠습니까?",
+  "importTracksPromptBody": "이 원격 서버에서 검색된 모든 트랙을 라이브러리에 가져오시겠습니까?",
+  "importTracksButton": "트랙 가져오기",
+  "importTracksNotNow": "나중에",
+  "importFoundTracks": "검색된 트랙 가져오기",
+  "tracksImportedSuccess": "{count}개의 트랙을 성공적으로 가져왔습니다",
+  "@tracksImportedSuccess": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "remoteImports": "가져오기",
+  "noImports": "가져오기 기록이 없습니다",
+  "clearImportHistory": "완료된 가져오기 기록 지우기",
+  "importProgress": "{total}개 중 {processed}개 트랙 가져옴",
+  "@importProgress": {
+    "placeholders": {
+      "processed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "importingServer": "서버 색인 생성 중...",
+  "importErrors": "{count}개의 오류",
+  "@importErrors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "viewImportProgress": "진행 상황 보기",
+  "importStarted": "{serverName} 가져오기가 시작되었습니다",
+  "@importStarted": {
+    "placeholders": {
+      "serverName": {
+        "type": "String"
+      }
+    }
+  },
+  "resumeImport": "가져오기 재개",
+  "importCancelled": "가져오기가 취소되었습니다",
+  "skippingExistingTracks": "이미 가져온 트랙 건너뛰는 중...",
+  "unsubscribePodcast": "팟캐스트 구독 취소",
+  "confirmUnsubscribePodcast": "\"{title}\" 구독을 취소하시겠습니까?",
+  "unsubscribe": "구독 취소",
+  "deleteDownload": "다운로드 삭제",
+  "markAsPlayed": "재생 완료로 표시",
+  "unhide": "숨기기 취소",
+  "unsubscribeRssFeed": "RSS 피드 구독 취소",
+  "sortEpisodes": "에피소드 정렬",
+  "sortNewestFirst": "최신순",
+  "sortOldestFirst": "오래된순",
+  "noEpisodesInFeed": "이 RSS 피드에 에피소드가 없습니다.",
+  "addRssPodcastFeed": "RSS 팟캐스트 피드 추가",
+  "enterRssFeedUrlDescription": "팟캐스트 채널을 구독하려면 RSS 피드 URL을 입력하세요:",
+  "feedUrl": "피드 URL",
+  "orPickPopularFeed": "또는 추천 피드 선택:",
+  "subscribe": "구독",
+  "playLatestEpisode": "최신 에피소드 재생",
+  "addRssFeed": "RSS 피드 추가",
+  "noRssFeedsSubscribed": "구독 중인 RSS 피드 없음",
+  "subscribeRssFeedsDescription": "팟캐스트 RSS 피드를 구독하여 Ember Audio에서 에피소드를 바로 스트리밍하세요.",
+  "subscribedPodcasts": "구독한 팟캐스트",
+  "subscribedPodcastsCount": "구독한 팟캐스트 ({count})",
+  "refreshAllFeeds": "모든 피드 새로고침",
+  "podcast": "팟캐스트",
+  "episodeCount": "에피소드 {count}개",
+  "episodes": "에피소드",
+  "rssCheckNewEpisodes": "백그라운드에서 새 에피소드 확인",
+  "rssCheckNewEpisodesDesc": "백그라운드에서 구독한 피드의 새 에피소드를 정기적으로 확인합니다",
+  "rssCheckFrequency": "확인 주기",
+  "rssCheckFrequencyDesc": "백그라운드에서 새 에피소드를 확인할 주기",
+  "rssInterval15Min": "15분",
+  "rssInterval30Min": "30분",
+  "rssInterval1Hour": "1시간",
+  "rssInterval4Hours": "4시간",
+  "rssInterval6Hours": "6시간",
+  "rssInterval12Hours": "12시간",
+  "rssIntervalOncePerDay": "하루에 한 번",
+  "rssShowNotification": "새 에피소드 알림 표시",
+  "rssShowNotificationDesc": "구독한 피드에 새 에피소드가 게시되면 알립니다",
+  "rssAutoDownload": "새 에피소드 자동 다운로드",
+  "rssAutoDownloadDesc": "구독한 피드에서 새 에피소드가 발견되면 오디오 파일을 다운로드합니다",
+  "deleteCompletedPodcastDownloads": "재생 완료된 팟캐스트 에피소드 삭제",
+  "deleteCompletedPodcastDownloadsSubtitle": "재생 후 기기에서 로컬 오디오 파일을 삭제합니다. 피드에는 스트리밍용으로 유지됩니다.",
+  "lyrics": "가사",
+  "lyricsSynced": "동기화됨",
+  "lyricsUnsynced": "미동기화",
+  "noLyricsFound": "가사를 찾을 수 없습니다",
+  "selectLrcFile": ".lrc 파일 선택",
+  "backToPlayer": "플레이어로 돌아가기",
+  "setLyricsManually": "가사 수동 설정",
+  "setLyricsFile": "가사 파일 설정 (미동기화/동기화 *.lrc)",
+  "lyricsFileLoadedSuccess": "가사 파일을 성공적으로 불러왔습니다",
+  "failedToLoadLyrics": "가사 로드 실패: {error}",
+  "assignLyricsToTrack": "트랙에 가사 할당",
+  "searchTracksHint": "트랙 검색...",
+  "lyricsAssignedToTrack": "\"{title}\"에 가사가 할당되었습니다",
+  "failedToAssignLyrics": "가사 할당 실패: {error}",
+  "failedToLoadTracks": "트랙 로드 실패: {error}",
+  "unexpectedErrorOccurred": "예기치 않은 오류가 발생했습니다",
+  "lyricsSavedSuccess": "가사가 성공적으로 저장되었습니다",
+  "failedToSaveLyrics": "가사 저장 실패: {error}",
+  "editLyricsTitle": "가사 편집 - {title}",
+  "addLyricLine": "가사 줄 추가",
+  "saveLyrics": "가사 저장",
+  "setCurrentScrubberTime": "현재 탐색 시간 설정",
+  "lyricLineTextHint": "가사 줄 텍스트...",
+  "deleteLine": "줄 삭제",
+  "notAvailableOffline": "오프라인에서 사용할 수 없음",
+  "trackCount": "트랙 {count}개",
+  "selectTrackToAssignLyrics": "이 가사를 할당할 트랙을 선택하세요",
+  "justNow": "방금 전",
+  "minutesAgo": "{count}분 전",
+  "hoursAgo": "{count}시간 전",
+  "yesterday": "어제",
+  "offloadUnusedDownloads": "미사용 다운로드 오프로드",
+  "offloadUnusedDownloadsSubtitle": "오랫동안 듣지 않은 다운로드된 트랙 및 팟캐스트를 자동으로 오프로드합니다",
+  "offloadNever": "안 함",
+  "offload1Week": "1주일",
+  "offload1Month": "1개월",
+  "offload6Months": "6개월",
+  "offload1Year": "1년 이상",
+  "viewTrash": "휴지통 보기",
+  "viewTrashSubtitle": "삭제 표시된 트랙 보기 및 관리",
+  "restore": "복원",
+  "restoreTracks": "트랙 복원",
+  "restoredTracks": "{count}개 트랙 복원됨",
+  "deletePermanently": "영구 삭제",
+  "trashEmpty": "휴지통이 비어 있습니다",
+  "trashEmptySubtitle": "휴지통으로 이동한 트랙은 영구 삭제되기 전 7일 동안 여기에 보관됩니다",
+  "trashDaysRemaining": "영구 삭제까지 {count}일 남음",
+  "trashHoursRemaining": "영구 삭제까지 {count}시간 남음",
+  "trashMinutesRemaining": "영구 삭제까지 {count}분 남음",
+  "trashDeletingSoon": "곧 삭제됨",
+  "showcaseSkip": "건너뛰기",
+  "showcaseNext": "다음",
+  "showcaseLibraryTabsDesc": "트랙, 앨범, 아티스트, 장르 보기 간을 전환합니다.",
+  "showcaseFilterDesc": "앨범 제목, 아티스트 또는 태그로 라이브러리를 필터링합니다.",
+  "showcaseImportMediaDesc": "기기 폴더나 원격 서버를 스캔하여 오디오 트랙을 추가합니다.",
+  "showcaseSearchDesc": "음악 컬렉션 전체에서 트랙, 앨범, 아티스트를 검색합니다.",
+  "showcaseArtistHeaderDesc": "아티스트 곡 재생, 디스코그래피 셔플 또는 아티스트 세부 정보를 수정합니다.",
+  "showcaseArtistAlbumsFilterDesc": "아티스트 앨범 목록을 빠르게 필터링합니다.",
+  "showcaseAlbumHeaderDesc": "앨범 곡 전체 재생, 셔플 또는 메타데이터 태그를 수정합니다.",
+  "showcaseAlbumTracksFilterDesc": "이 앨범 내 트랙을 빠르게 필터링합니다.",
+  "showcaseTrashDesc": "휴지통의 트랙을 선택하여 라이브러리로 복원하거나 영구 삭제합니다.",
+  "showcasePlaylistsAddDesc": "일반 재생목록 또는 AI 기반 분위기 맞춤 스마트 재생목록을 생성합니다.",
+  "showcasePlaylistHeaderDesc": "재생목록 재생, 셔플, 이름 변경 또는 내보내기를 수행합니다.",
+  "showcasePlaylistFilterDesc": "재생목록 내의 트랙을 검색하고 순서를 재배치합니다.",
+  "showcaseNowPlayingScrubberDesc": "재생 위치를 이동하고 트랙 진행 시간을 확인합니다.",
+  "showcaseNowPlayingControlsDesc": "재생, 일시정지, 곡 넘기기 및 셔플/반복 모드를 제어합니다.",
+  "showcaseNowPlayingQueueDesc": "재생 대기열을 열어 다음 트랙을 확인하고 순서를 관리합니다.",
+  "showcaseLrcTrackPickerDesc": "이 LRC 가사 파일을 연결할 라이브러리 트랙을 검색합니다.",
+  "showcaseLyricsSaveDesc": "동기화된 LRC 타임스탬프를 오디오 태그나 파일에 저장합니다.",
+  "showcaseLyricsWaveformDesc": "오디오 파형을 탐색하여 타임스탬프 타이밍을 정밀하게 조정합니다.",
+  "showcaseLyricsLinesDesc": "줄을 탭하여 실시간 재생에 맞춰 가사를 동기화합니다.",
+  "showcaseRemoteAddServerDesc": "새로운 WebDAV, Subsonic, Plex 원격 스트리밍 서버를 추가합니다.",
+  "showcaseRemoteServersDesc": "원격 음악 라이브러리를 탐색하고 오디오를 스트리밍하거나 오프라인으로 다운로드합니다.",
+  "showcaseRemoteServerTypeDesc": "서버 프로토콜 선택: 직접 SSH 접속용 SFTP, Subsonic 또는 Plex.",
+  "showcaseRemoteBrowsePathDesc": "현재 원격 디렉터리 경로 및 서버 이름.",
+  "showcaseRemoteBrowseActionsDesc": "원격 오디오 파일을 라이브러리에 가져오거나 진행 중인 다운로드를 확인합니다.",
+  "showcaseRemoteDownloadsDesc": "다운로드 진행 중, 대기, 실패, 완료 상태를 관리합니다.",
+  "showcaseRemoteImportsDesc": "백그라운드 동기화, 메타데이터 추출 및 원격 트랙 색인 진행률을 확인합니다.",
+  "showcaseRssFeedHeaderDesc": "팟캐스트 상세 정보를 확인하고 최신 에피소드를 재생하거나 피드를 새로고침합니다.",
+  "showcaseRssFeedSearchDesc": "에피소드 제목을 검색하고 발행일순으로 정렬합니다.",
+  "showcaseAppearanceThemeDesc": "시스템 테마 연동, 라이트 모드, 다크 모드 중 선택합니다.",
+  "showcaseAppearanceLayoutDesc": "컴팩트한 목록 보기와 풍부한 미디어 타일 그리드 보기 간을 전환합니다.",
+  "showcaseColorSchemeDesc": "Ember Audio 전체의 강조 색상 테마를 선택합니다.",
+  "showcaseVisualizerStyleDesc": "바, 파형, 원형 스펙트럼, 앨범 아트 바 등 비주얼라이저 스타일을 선택합니다.",
+  "showcasePlaybackQualityDesc": "원격 재생 시 기본 스트리밍 품질을 설정합니다.",
+  "showcasePlaybackBehaviorDesc": "재생 위치 복원 및 곡 간 크로스페이드 전환을 활성화합니다.",
+  "showcaseDownloadsQualityDesc": "오프라인 저장용 오디오 포맷 및 비트레이트를 선택합니다.",
+  "showcaseDownloadsConcurrencyDesc": "동시 다운로드 수를 제한하여 대역폭과 배터리를 절약합니다.",
+  "showcaseRssAutoCheckDesc": "구독한 팟캐스트 피드의 새 에피소드를 백그라운드에서 자동으로 확인합니다.",
+  "showcaseRssAutoDownloadDesc": "새 에피소드가 발행되면 기기에 자동으로 다운로드합니다.",
+  "showcaseOffloadDownloadsDesc": "오랫동안 듣지 않은 다운로드 항목을 자동으로 제거하여 저장 공간을 확보합니다.",
+  "showcaseTrashBinDesc": "삭제된 곡을 관리하고 복원하거나 휴지통을 영구적으로 비웁니다.",
+  "showcaseCrashReportingDesc": "익명 오류 보고 및 진단 텔레메트리 전송을 설정합니다.",
+  "resetFeatureTours": "기능 투어 초기화",
+  "resetFeatureToursSubtitle": "모든 화면에서 앱 기능 안내 가이드를 다시 활성화합니다",
+  "featureToursResetSuccess": "기능 투어가 초기화되었습니다. 각 화면에서 다시 표시됩니다.",
+  "pauseEpisode": "에피소드 일시정지",
+  "noEpisodesMatching": "\"{query}\"와 일치하는 에피소드가 없습니다",
+  "podcastEpisodeCount": "에피소드 {count}개",
+  "pullDownToRefreshFeed": "아래로 당겨 피드 새로고침",
+  "suggestedPhotos": "추천 사진",
+  "episodeDescription": "에피소드 설명",
+  "noDescriptionAvailable": "이 에피소드에 대한 설명이 없습니다.",
+  "enableNotifications": "알림 활성화",
+  "disableNotifications": "알림 비활성화",
+  "enableAutoDownload": "자동 다운로드 활성화",
+  "disableAutoDownload": "자동 다운로드 비활성화",
+  "viewDescription": "설명 보기",
+  "viewDownloaded": "다운로드된 항목 보기",
+  "viewAll": "모두 보기",
+  "downloaded": "다운로드됨",
+  "noDownloadedEpisodes": "다운로드된 에피소드가 없습니다",
+  "proUnlockedTitle": "🔥 Ember Pro에 오신 것을 환영합니다! Cloud Mixtapes가 잠금 해제되었습니다.",
+  "emberPro": "EMBER PRO",
+  "emberProActivated": "이제 모든 프리미엄 기능이 잠금 해제되었습니다. 클라우드 릴레이를 통해 친구들과 함께 연주를 즐겨보세요!",
+  "proPaywallHeadline": "어디서나\nCloud Mixtapes 호스팅",
+  "proPaywallSubheadline": "Wi-Fi나 셀룰러 네트워크에 관계없이 설정 없이 친구들과 함께 음악을 즐기세요.",
+  "proFeatureCrossNetworkRelayTitle": "크로스 네트워크 릴레이",
+  "proFeatureCrossNetworkRelayDesc": "게스트는 어떤 네트워크에서든 6자리 방 코드로 즉시 참여할 수 있습니다.",
+  "proFeatureSyncPlaybackTitle": "50ms 미만 초저지연 동기화 재생",
+  "proFeatureSyncPlaybackDesc": "Cloudflare Durable Objects 기반으로 지연 없는 대기열 및 투표 지원.",
+  "proFeatureArtworkStreamingTitle": "실시간 앨범 아트워크 스트리밍",
+  "proFeatureArtworkStreamingDesc": "고해상도 앨범 썸네일을 자동으로 인코딩하여 게스트에게 전송합니다.",
+  "proFeatureUnlimitedFriendsTitle": "무제한 친구 초대",
+  "proFeatureUnlimitedFriendsDesc": "호스트만 Pro가 필요하며, 모든 친구들은 무료로 참여할 수 있습니다.",
+  "proPlanAnnual": "연간 요금제",
+  "proPlanAnnualBadge": "최고 인기 • 68% 절약",
+  "proPlanMonthly": "월간 요금제",
+  "proPlanMonthlyBadge": "30% 절약",
+  "proPlanWeekly": "주간 요금제",
+  "proPlanWeeklySubtitle": "언제든 취소 가능",
+  "proConnectingToStore": "스토어 연결 중... (App Store Connect에서 StoreKit IAP를 구성하세요)",
+  "proContinueButton": "Ember Pro로 계속하기",
+  "restorePurchases": "구매 내역 복원",
+  "notNow": "나중에",
+  "proSubscriptionDisclaimer": "구독은 자동으로 갱신됩니다. Apple App Store 또는 Google Play 설정에서 언제든지 취소할 수 있습니다.",
+  "termsOfUseEula": "이용약관 (EULA)",
+  "cloudRelayServer": "클라우드 릴레이 서버",
+  "cloudRelayServerNotice": "공식 릴레이(api.emberaud.io)는 Ember Pro 구독이 필요합니다. 저장소를 복제하고 Cloudflare나 VPS에 자체 서버를 배포한 경우 도메인을 입력하여 무료로 호스팅하세요.",
+  "customServerDomain": "사용자 지정 서버 도메인",
+  "customServerDomainHint": "예: mixtape.yourdomain.com",
+  "resetToDefault": "기본값으로 초기화",
+  "mixtapeSessions": "Mixtape 세션",
+  "collaborativeListening": "함께 듣기",
+  "collaborativeListeningSubtitle": "계정 없이 클라우드나 로컬 Wi-Fi로 다 함께 음악을 감상하세요.",
+  "startMixtape": "Mixtape 시작",
+  "startMixtapeSubtitle": "재생을 호스팅하고 친구들이 곡을 추가하고 투표하도록 허용합니다",
+  "hostDisplayName": "호스트 표시 이름",
+  "hostDisplayNameHint": "예: Alex",
+  "cloud": "클라우드",
+  "selfHostedBadge": "자체 호스팅",
+  "localWiFi": "로컬 Wi-Fi",
+  "startMixtapeButton": "Mixtape 시작",
+  "joinMixtape": "Mixtape 참여",
+  "joinMixtapeSubtitle": "근처 세션에 연결하거나 PIN 입력",
+  "findAndJoinSessions": "세션 검색 및 참여",
+  "addedToMixtapeTrack": "Mixtape에 추가됨: {title}",
+  "typeAboveToSearchHost": "위에서 호스트 라이브러리를 검색하세요",
+  "noTracksFoundMatching": "\"{query}\"에 일치하는 곡을 찾을 수 없습니다",
+  "changeYourNickname": "닉네임 변경",
+  "nickname": "닉네임",
+  "enterYourNickname": "닉네임을 입력하세요",
+  "mixtapeSession": "Mixtape 세션",
+  "notConnectedToMixtape": "Mixtape 세션에 연결되지 않음",
+  "hostMixtapeTitle": "{nickname}님의 Mixtape",
+  "searchHostLibraryAndAdd": "호스트 라이브러리 검색 및 곡 추가",
+  "nowPlayingOnHost": "호스트에서 재생 중",
+  "noTrackPlaying": "재생 중인 곡 없음",
+  "waitingForHostMusic": "호스트가 음악을 재생하기를 기다리는 중...",
+  "yourIdentity": "내 프로필",
+  "nameLockedByHost": "호스트에 의해 이름이 고정되었습니다",
+  "locked": "고정됨",
+  "rename": "이름 변경",
+  "lockedByHost": "호스트에 의해 고정됨",
+  "participantsHeaderCount": "참여자 ({count})",
+  "youBadge": "나",
+  "hostBadge": "호스트",
+  "renameYourself": "내 이름 변경",
+  "leaveMixtape": "Mixtape 나가기",
+  "manageGuest": "게스트 관리",
+  "guestNickname": "게스트 닉네임",
+  "enterNewNickname": "새 닉네임 입력",
+  "lockName": "이름 고정",
+  "preventGuestRenaming": "게스트가 스스로 이름을 변경하지 못하도록 방지",
+  "mixtapeHost": "Mixtape 호스트",
+  "noActiveHostSession": "활성 호스트 세션이 없습니다",
+  "cloudHostingBadge": "클라우드 호스팅",
+  "hostingBadge": "호스팅 중",
+  "roomCodeHeader": "방 코드",
+  "roomPinHeader": "방 PIN",
+  "copyCode": "코드 복사",
+  "copyPin": "PIN 복사",
+  "roomCodeCopied": "방 코드가 클립보드에 복사되었습니다",
+  "roomPinCopied": "방 PIN이 클립보드에 복사되었습니다",
+  "scanToJoinCloud": "어디서나 스캔하거나 링크를 열어 참여",
+  "scanToJoinLocal": "Ember Audio로 스캔하여 참여",
+  "directJoinLink": "직접 참여 링크",
+  "webCompanion": "웹 컴패니언",
+  "copyLink": "링크 복사",
+  "joinLinkCopied": "참여 링크가 복사되었습니다",
+  "sessionPermissions": "세션 권한",
+  "guestPlaybackControls": "게스트 재생 제어",
+  "allowGuestsToControlPlayback": "게스트의 일시정지, 재생 및 곡 건너뛰기 허용",
+  "queueReordering": "대기열 순서 변경",
+  "allowGuestsToReorderQueue": "게스트의 재생 순서 변경 허용",
+  "guestTrackSubmissions": "게스트 곡 신청",
+  "allowGuestsToSubmitTracks": "게스트의 곡 검색 및 추가 허용",
+  "nameLocked": "이름 고정됨",
+  "unlockGuestName": "게스트 이름 고정 해제",
+  "lockGuestName": "게스트 이름 고정",
+  "renameGuest": "게스트 이름 변경",
+  "removeParticipant": "참여자 내보내기",
+  "endMixtapeSession": "Mixtape 세션 종료",
+  "invalidMixtapeQrCode": "유효하지 않은 Mixtape QR 코드",
+  "cloudCodeTab": "클라우드 코드",
+  "nearbyWifiTab": "주변 Wi-Fi",
+  "manualIpTab": "수동 IP",
+  "yourNicknameOptional": "닉네임 (선택사항)",
+  "nicknameNatoHint": "미입력 시 NATO 문자 기본 사용 (예: Alfa)",
+  "scanQrCodeToJoin": "QR 코드를 스캔하여 참여",
+  "cloudRoomCodeHeader": "클라우드 방 코드",
+  "enterRoomCodePrompt": "호스트가 제공한 6자리 방 코드를 입력하세요.",
+  "sixLetterRoomCode": "6자리 방 코드",
+  "pleaseEnterValidRoomCode": "올바른 6자리 방 코드를 입력하세요",
+  "joinCloudMixtape": "Cloud Mixtape 참여",
+  "scanningLocalWifiForMixtapes": "로컬 Wi-Fi에서 Mixtape 검색 중...",
+  "foundSessionsHeader": "발견된 세션",
+  "directWifiHeader": "Wi-Fi 직접 연결",
+  "hostIpAddress": "호스트 IP 주소",
+  "hostIpHint": "예: 192.168.1.45",
+  "fourDigitRoomPin": "4자리 방 PIN",
+  "roomPinHint": "예: 7842",
+  "pleaseEnterHostIpAndPin": "호스트 IP와 PIN을 입력하세요",
+  "connectToSession": "세션에 연결",
+  "mixtapeLive": "Mixtape 라이브",
+  "mixtapeActive": "Mixtape 활성",
+  "mixtape": "Mixtape",
+  "addedByParticipant": "{nickname}님이 추가함",
+  "replay10s": "10초 뒤로",
+  "forward10s": "10초 앞으로",
+  "noTracksInLibrary": "라이브러리에 곡이 없습니다",
+  "importSomeMusicFirst": "먼저 음악을 가져오세요",
+  "noTracksMatchingQuery": "\"{query}\"에 일치하는 곡이 없습니다",
+  "cannotPlayWithoutInternet": "인터넷 연결 없이는 \"{title}\"을(를) 재생할 수 없습니다.",
+  "viewTracks": "트랙 보기",
+  "inLibrary": "라이브러리에 있음",
+  "statusPlayed": "재생 완료",
+  "versionWithBuild": "버전 {version} ({build})",
+  "versionWithoutBuild": "버전 {version}",
+  "madeWithLove": "인간이 ❤️를 담아 제작함.",
+  "searchSongsArtistsAlbumsHint": "곡, 아티스트, 앨범 검색...",
+  "join": "참여",
+  "privacyPolicy": "개인정보 처리방침",
+  "mixtapeConnectedSelfHostedRelay": "{host}의 자체 호스팅 릴레이에 연결되었습니다.",
+  "mixtapeCloudGuestsInfo": "게스트는 6자리 방 코드를 사용하여 모바일 데이터 또는 모든 Wi-Fi에서 참여할 수 있습니다.",
+  "mixtapeLocalWifiGuestsInfo": "게스트는 동일한 로컬 Wi-Fi 네트워크에 연결되어 있어야 합니다.",
+  "mixtapeCustomRelayStatus": "릴레이: {host}(사용자 지정 무료)",
+  "mixtapeOfficialRelayStatus": "릴레이: api.emberaud.io(공식)",
+  "sleepTimer": "취침 예약 타이머",
+  "sleepTimerTurnOff": "타이머 끄기",
+  "sleepTimerEndOfTrack": "현재 트랙 끝날 때",
+  "sleepTimerEndOfEpisode": "현재 에피소드 끝날 때",
+  "sleepTimerFadeOut": "오디오 페이드아웃",
+  "sleepTimerFadeOutDesc": "마지막 30초 동안 서서히 볼륨을 낮춥니다",
+  "sleepTimerCustom": "사용자 지정 시간",
+  "sleepTimerAdd5Min": "+5분",
+  "sleepTimerAdd15Min": "+15분",
+  "sleepTimerCancelled": "취침 예약 타이머가 꺼졌습니다",
+  "sleepTimerSetFor": "{time} 후 타이머 설정됨",
+  "sleepTimerActive": "취침 타이머: {time}",
+  "sleepTimerMinutes": "{count, plural, other{{count}분}}",
+  "equalizer": "이퀄라이저",
+  "equalizerEnable": "이퀄라이저 활성화",
+  "equalizerDescription": "10밴드 주파수 응답 및 톤 제어 조정",
+  "equalizerPresets": "사전 설정",
+  "equalizerPreset": "사전 설정",
+  "equalizerReset": "초기화",
+  "equalizerSavePreset": "사전 설정 저장",
+  "equalizerPresetName": "사전 설정 이름",
+  "equalizerDeletePreset": "사전 설정 삭제",
+  "equalizerCustom": "사용자 지정",
+  "equalizerBassBoost": "베이스 부스트",
+  "equalizerTrebleBoost": "고음",
+  "equalizerPresetFlat": "플랫",
+  "equalizerPresetAcoustic": "어쿠스틱",
+  "equalizerPresetBassBooster": "베이스 부스터",
+  "equalizerPresetBassReducer": "베이스 감쇠",
+  "equalizerPresetClassical": "클래식",
+  "equalizerPresetElectronic": "일렉트로닉",
+  "equalizerPresetHipHop": "힙합",
+  "equalizerPresetPop": "팝",
+  "equalizerPresetRock": "록",
+  "equalizerPresetVocalBoost": "보컬 부스트",
+  "equalizerPresetSaved": "사전 설정 \"{name}\" 저장됨",
+  "equalizerPresetDeleted": "사전 설정 \"{name}\" 삭제됨",
+  "favorites": "즐겨찾기",
+  "favorite": "즐겨찾기",
+  "addToFavorites": "즐겨찾기에 추가",
+  "removeFromFavorites": "즐겨찾기에서 제거",
+  "addedToFavorites": "즐겨찾기에 추가됨",
+  "removedFromFavorites": "즐겨찾기에서 제거됨",
+  "favoritesDescription": "즐겨찾는 트랙",
+  "noFavoritesYet": "아직 즐겨찾기가 없습니다",
+  "noFavoritesYetDesc": "노래의 하트 아이콘을 눌러 즐겨찾기에 추가하세요",
+  "audioOutput": "오디오 출력",
+  "wirelessAudio": "무선 오디오",
+  "standardAudioOutput": "내장 / 유선 출력",
+  "speaker": "스피커",
+  "headphones": "헤드폰",
+  "bluetooth": "Bluetooth",
+  "airPlay": "AirPlay",
+  "castAudio": "Cast / 무선 오디오",
+  "connectedTo": "{device}에 연결됨",
+  "airPlayOrBluetooth": "AirPlay 및 Bluetooth",
+  "switchAudioDevice": "오디오 기기 전환",
+  "activeRoute": "활성",
+  "offlineOnlyWhenNoWifi": "Wi-Fi 미연결 / 비행기 탑승 모드 시 다운로드된 곡만 재생",
+  "offlineOnlyWhenNoWifiDesc": "비행기 탑승 모드 또는 Wi-Fi 미연결 시 원격 파일 스트리밍을 방지합니다.",
+  "trackNotDownloadedForOfflinePlayback": "오프라인 재생용으로 다운로드되지 않은 트랙입니다.",
+  "scrobbling": "스크로블링",
+  "enableLastFm": "Last.fm 활성화",
+  "enableListenBrainz": "ListenBrainz 활성화",
+  "lastFm": "Last.fm",
+  "lastFmAccount": "Last.fm 계정",
+  "lastFmCredentialsNotice": "로그인 정보는 Last.fm에만 공유되며 다른 누구와도 공유되지 않습니다.",
+  "listenBrainz": "ListenBrainz",
+  "listenBrainzAccount": "ListenBrainz 계정",
+  "listenBrainzCredentialsNotice": "토큰은 ListenBrainz에만 공유되며 다른 누구와도 공유되지 않습니다.",
+  "logInToScrobble": "로그인하여 음악 재생 기록을 스크로블하세요",
+  "enterUserToken": "ListenBrainz 프로필에서 사용자 토큰을 입력하세요",
+  "authenticatedAs": "{username}(으)로 연결됨",
+  "notConnected": "연결되지 않음",
+  "connect": "연결",
+  "userToken": "사용자 토큰",
+  "scrobblePodcasts": "팟캐스트 스크로블",
+  "scrobblePodcastsDesc": "팟캐스트 에피소드 재생 기록 제출",
+  "scrobbleWifiOnly": "Wi-Fi 연결 시에만 스크로블",
+  "scrobbleWifiOnlyDesc": "셀룰러 네트워크에서는 대기열에 저장하고 Wi-Fi 연결 시 전송합니다",
+  "pendingScrobbles": "대기 중인 스크로블",
+  "pendingScrobblesCount": "{count, plural, other{{count}개의 대기 중인 스크로블}}",
+  "offlineQueueSyncDesc": "오프라인 스크로블은 다시 연결되면 자동으로 동기화됩니다",
+  "flushScrobblesNow": "지금 동기화",
+  "scrobblesFlushed": "{count, plural, other{{count}개의 스크로블 동기화 완료}}",
+  "exportDiagnosticReport": "진단 보고서 내보내기",
+  "exportDiagnosticReportSubtitle": "문제 해결을 위한 익명화된 보고서 생성 및 공유",
+  "termsOfUseSubtitle": "Apple 표준 EULA(App Store 배포용 · 소스 코드는 AGPL-3.0)",
+  "viewOnline": "온라인에서 보기",
+  "offload": "오프로드",
+  "trackOffloaded": "\"{title}\" 오프로드됨",
+  "offloadedTracksCount": "{count}개 트랙 오프로드됨",
+  "offloadingTracksCount": "{count}개 트랙 오프로드 중...",
+  "downloadNotifications": "다운로드 알림",
+  "downloadNotificationsDesc": "앱 외부에서 다운로드 진행률 표시",
+  "downloadNotificationStyle": "다운로드 진행률 표시 방식",
+  "downloadNotificationStyleDesc": "앱 외부에서 다운로드 진행률을 표시할 방식을 선택합니다",
+  "downloadNotificationStyleNotifications": "알림",
+  "downloadNotificationStyleLiveActivities": "실시간 활동",
+  "libraryGrouping": "라이브러리 그룹화",
+  "libraryGroupingSubtitle": "라이브러리의 아티스트를 트랙 아티스트 또는 앨범 아티스트별로 그룹화합니다",
+  "libraryGroupArtist": "아티스트",
+  "libraryGroupAlbumArtist": "앨범 아티스트",
+  "tracksRemainingSubtitle": "{count}개 남음 ({duration} 남음)",
+  "showcaseLibraryMixtapeDesc": "친구들과 재생을 동기화할 공동 믹스테이프 세션을 시작하거나 참여하세요.",
+  "showcaseNowPlayingLyricsDesc": "노래의 실시간 싱크 가사를 보거나 팟캐스트 에피소드 노트를 확인하세요.",
+  "showcaseNowPlayingSleepTimerDesc": "지정된 시간 후 또는 트랙이 끝날 때 재생을 일시 중지하는 취침 타이머를 설정하세요.",
+  "showcaseMixtapeHostDesc": "친구들과 함께 실시간으로 음악을 방송하고 동기화할 공동 청취 세션을 호스팅하세요.",
+  "showcaseMixtapeJoinDesc": "6자리 PIN 코드나 QR 코드로 활성화된 믹스테이프 세션에 참여해 함께 감상하세요.",
+  "showcaseEqualizerEnableDesc": "사용자 지정 오디오 이퀄라이저 및 DSP 사운드 처리를 켜거나 끕니다.",
+  "showcaseEqualizerPresetsDesc": "Bass Boost, Vocal, Rock 등 튜닝된 프리셋을 선택하거나 나만의 프리셋을 저장하세요.",
+  "showcaseEqualizerBandsDesc": "각 주파수 슬라이더를 미세 조정하여 선호하는 음색으로 맞추세요.",
+  "showcaseScrobblingLastFmDesc": "Last.fm 계정을 연결하여 들은 트랙을 자동으로 기록하고 감상 이력을 동기화하세요.",
+  "showcaseScrobblingListenBrainzDesc": "ListenBrainz 사용자 토큰을 입력하여 오픈 감상 데이터를 전송하고 음악 인사이트를 발견하세요.",
+  "showcaseNowPlayingSpeedDesc": "오디오 재생 속도를 0.5배속에서 2.0배속까지 조정하세요.",
+  "showcaseAppearanceDensityDesc": "목록 및 컨트롤 전반의 정보 밀도와 간격을 설정하세요.",
+  "showcasePlaybackCrossfadeDesc": "연속 재생되는 트랙 사이에 부드러운 크로스페이드 전환을 적용하세요.",
+  "showcasePlaybackNormalizeDesc": "앨범 간 급격한 볼륨 차이를 방지하기 위해 음량을 자동으로 균일화합니다.",
+  "showcasePlaybackMoodPlaylistDesc": "감상 습관의 변화에 맞춰 스마트 분위기 재생목록을 자동으로 업데이트합니다.",
+  "showcasePlaybackOfflineOnlyDesc": "Wi-Fi에 연결되지 않았을 때는 로컬에 다운로드된 트랙만 재생하도록 제한합니다.",
+  "showcasePlaybackEqualizerDesc": "그래픽 이퀄라이저를 열어 주파수, 사운드 프리셋 및 베이스 부스트를 조정하세요.",
+  "showcaseDownloadsWifiOnlyDesc": "다운로드와 업데이트 확인을 Wi-Fi 연결 시로만 제한하여 모바일 데이터를 절약하세요.",
+  "showcaseDownloadsNotificationsDesc": "다운로드 진행 상태를 알림 및 실시간 활동으로 받아보세요.",
+  "showcaseDownloadsIncompatibleDesc": "서버 탐색 시 플레이어에서 지원되지 않는 미디어 파일을 자동으로 숨깁니다.",
+  "showcaseDownloadsDeleteCompletedDesc": "청취가 완료된 팟캐스트 다운로드 에피소드를 자동으로 삭제합니다.",
+  "showcaseDownloadsClearCacheDesc": "캐시 및 완료된 오디오 다운로드를 정리하여 기기 저장 공간을 확보하세요.",
+  "showcaseRssFrequencyDesc": "팟캐스트 피드에서 새 에피소드를 확인하는 주기를 선택하세요.",
+  "showcaseRssNotificationDesc": "새 팟캐스트 에피소드가 발행되면 시스템 푸시 알림을 받습니다.",
+  "showcaseLibraryGroupingDesc": "아티스트 분류 기준을 트랙 아티스트 또는 앨범 아티스트 중에서 선택하세요.",
+  "showcaseRegenerateThumbnailsDesc": "캐시된 앨범 아트 썸네일을 모두 재생성하여 보관함 로딩 성능을 향상시키세요.",
+  "showcasePrivacyPolicyDesc": "투명한 개인정보 처리방침과 데이터 보안 정보를 검토하세요.",
+  "showcaseTermsOfUseDesc": "Apple 표준 최종 사용자 사용권 계약(EULA) 및 법적 조항을 확인하세요.",
+  "showcaseAboutLegalDesc": "앱 버전 정보, 오픈 소스 라이선스 및 법적 고지 사항을 확인하세요.",
+  "showcaseExportDiagnosticsDesc": "문제 해결을 돕기 위해 진단 로그 및 기기 상태 보고서를 생성하여 내보내세요.",
+  "showcaseResetToursDesc": "모든 온보딩 안내 투어를 초기화하여 기능 가이드를 다시 확인하세요.",
+  "showcaseScrobblePrefsDesc": "팟캐스트 스크로블 설정을 관리하고 Wi-Fi 환경으로 스크로블을 제한하세요.",
+  "showcaseScrobbleQueueDesc": "동기화 대기 중인 오프라인 큐를 확인하고 즉시 서버로 전송하세요.",
+  "equalizerToneControls": "톤 컨트롤",
+  "showcaseEqualizerToneDesc": "전용 슬라이더로 저음을 강화하거나 고음을 선명하게 조절하세요.",
+  "playbackSpeed": "재생 속도",
+  "showcaseMiniPlayerFavoriteDesc": "하트 아이콘을 탭하여 이 트랙을 즐겨찾기에 빠르게 추가하거나 삭제하세요.",
+  "showcaseAlbumFavoriteDesc": "하트 아이콘을 탭하여 이 앨범을 즐겨찾기에 빠르게 추가하거나 삭제하세요.",
+  "libraryGroupAlbum": "앨범",
+  "offlineOnlyDuration": "활성화 유지 시간",
+  "offlineOnlyDurationUntilTurnedOff": "직접 끌 때까지",
+  "offlineOnlyDurationUntilTurnedOffDesc": "이 설정을 끌 때까지 계속 활성화됩니다.",
+  "offlineOnlyDuration30Min": "30분",
+  "offlineOnlyDuration1Hour": "1시간",
+  "offlineOnlyDuration2Hours": "2시간",
+  "offlineOnlyDuration4Hours": "4시간",
+  "offlineOnlyDuration8Hours": "8시간",
+  "offlineOnlyDuration12Hours": "12시간",
+  "offlineOnlyDuration24Hours": "24시간",
+  "offlineOnlyTurnsOffAt": "{time}에 자동으로 꺼집니다.",
+  "offlineOnlyTurnsOffTomorrowAt": "내일 {time}에 자동으로 꺼집니다.",
+  "downloadAllTracks": "모든 트랙 다운로드",
+  "mixtapeQueueDialogTitle": "Mixtape 대기열",
+  "mixtapeQueueDialogMessage": "현재 대기열에 {count, plural, other{{count}개의 다음 트랙}}이 있습니다. 이 Mixtape 세션에서 새 대기열을 시작하시겠습니까, 아니면 현재 대기열을 사용하시겠습니까?",
+  "startNewQueue": "새 대기열 시작",
+  "useCurrentQueue": "현재 대기열 사용",
+  "enterRoomPinPrompt": "{sessionName}에 참가하려면 호스트 기기에 표시된 4자리 PIN을 입력하세요.",
+  "confirmExternalHostTitle": "호스트에 연결할까요?",
+  "confirmExternalHostMessage": "이 QR 코드는 {host}에 연결됩니다. 신뢰할 수 있는 사람이 호스팅하는 Mixtape 세션에만 참가하세요.",
+  "hideFromMixtapeSearch": "Mixtape 검색에서 숨기기",
+  "unhideFromMixtapeSearch": "Mixtape 검색에서 숨기기 해제",
+  "hiddenFromMixtapeSearch": "Mixtape 검색에서 숨겨졌습니다",
+  "unhiddenFromMixtapeSearch": "Mixtape 검색에 표시됩니다",
+  "mixtapeLocalIdleKeepOpenHint": "Wi-Fi 게스트가 연결을 유지하고 검색할 수 있도록 Ember를 열어 두거나 트랙을 재생하세요.",
+  "keepScreenOn": "화면 켜짐 유지",
+  "keepScreenOnWhileHostingSubtitle": "이 Mixtape 세션 동안 화면 자동 잠금을 방지합니다",
+  "keepScreenOnDefaultSubtitle": "Mixtape 호스팅 시 자동으로 화면을 켜짐 상태로 유지합니다",
+  "mixtapeSectionGuestSearch": "게스트 검색 및 콘텐츠",
+  "mixtapeSectionHostingDefaults": "호스트 기본 설정",
+  "mixtapeSectionDefaultPermissions": "기본 세션 권한",
+  "mixtapeSectionSessionLimits": "세션 제한",
+  "mixtapeSectionNetworkRelay": "네트워크 및 릴레이",
+  "mixtapeHiddenItemsTitle": "Mixtape 검색에서 숨긴 항목",
+  "mixtapeHiddenItemsCount": "{count}개 숨김",
+  "mixtapeHiddenItemsNone": "없음",
+  "mixtapeHiddenItemsEmpty": "Mixtape 게스트 검색에서 숨긴 트랙, 앨범 또는 아티스트가 없습니다.",
+  "mixtapeUnhideAll": "모두 숨기기 해제",
+  "mixtapeUnhideAllConfirm": "숨긴 모든 트랙, 앨범 및 아티스트를 게스트 Mixtape 검색에 다시 표시할까요?",
+  "mixtapeHideExplicit": "노골적 트랙 숨기기",
+  "mixtapeHideExplicitSubtitle": "게스트 Mixtape 검색 및 요청에서 노골적 트랙 제외",
+  "mixtapeDefaultHostNickname": "기본 호스트 닉네임",
+  "mixtapeDefaultHostingMode": "기본 호스팅 모드",
+  "mixtapeQueueStartBehavior": "시작 시 대기열 동작",
+  "mixtapeQueueBehaviorAsk": "매번 묻기",
+  "mixtapeQueueBehaviorStartNew": "항상 새 대기열 시작",
+  "mixtapeQueueBehaviorUseCurrent": "항상 현재 대기열 사용",
+  "guestTrackRemoval": "게스트 트랙 삭제",
+  "allowGuestsToRemoveTracks": "게스트가 대기열의 모든 트랙을 삭제할 수 있도록 허용",
+  "lockGuestNicknamesByDefault": "게스트 닉네임 기본 잠금",
+  "lockGuestNicknamesByDefaultSubtitle": "호스트가 잠금을 해제할 때까지 할당된 게스트 닉네임 유지",
+  "mixtapeMaxGuests": "최대 게스트 수",
+  "mixtapeMaxQueueLength": "최대 대기열 길이",
+  "mixtapeLocalServerPort": "로컬 Wi-Fi 서버 포트",
+  "mixtapeLocalServerPortHint": "1024 – 65535 (기본값 8080)",
+  "mixtapeInvalidPortRange": "1024에서 65535 사이의 포트를 입력하세요.",
+  "screenOrientation": "화면 방향",
+  "orientationSystem": "자동",
+  "orientationSystemSubtitle": "기기 회전을 따릅니다.",
+  "orientationPortrait": "세로",
+  "orientationPortraitSubtitle": "앱을 세로 방향으로 고정합니다.",
+  "orientationLandscape": "가로",
+  "orientationLandscapeSubtitle": "앱을 가로 방향으로 고정합니다.",
+  "showcaseAppearanceOrientationDesc": "앱을 자동으로 회전할지, 세로 또는 가로 모드로 고정할지 선택하세요.",
+  "sourceCodeAndLicenseTitle": "소스 코드 및 라이선스 (AGPL-3.0)",
+  "sourceCodeAndLicenseSubtitle": "GNU AGPL-3.0 자유 소프트웨어 · GitHub에서 소스 보기",
+  "showcaseSourceCodeDesc": "Ember Audio의 공개 소스 코드 저장소와 GNU AGPL-3.0 라이선스를 확인하세요.",
+  "aboutLicenseTitle": "라이선스 및 소스 코드",
+  "aboutLicenseBody": "Copyright © 2026 Morning Light Development LLC.\nEmber Audio는 GNU Affero General Public License v3.0 이상(AGPL-3.0-or-later)에 따라 배포되는 자유 소프트웨어이며, 앱 스토어 배포 및 플랫폼 SDK에 대한 제7조 예외 조항이 포함됩니다. AGPL-3.0 조건에 따라 재배포 및 수정할 수 있으며, 어떠한 보증도 제공되지 않습니다.",
+  "aboutMediaEngineCreditsBody": "오디오 재생은 media_kit_libs_audio를 통해 FFmpeg(GNU LGPL-3.0+) 및 libmpv(GNU LGPL-2.1+)를 동적 링크합니다. AGPL-3.0, LGPL-3.0, LGPL-2.1 및 서드파티 고지 전문은 아래 오픈 소스 라이선스에서 확인하세요.",
+  "sourceCodeGithub": "소스 코드 (GitHub)",
+  "licenseAgplLabel": "라이선스 (AGPL-3.0)",
+  "downloadStorageLimit": "다운로드 저장 공간 제한",
+  "downloadStorageLimitDesc": "다운로드한 오디오의 최대 저장 공간입니다. 기기 여유 공간은 항상 최소 500 MB 이상 유지됩니다.",
+  "downloadStorageLimitUnlimited": "제한 없음",
+  "downloadStorageLimitGb": "{gb} GB",
+  "downloadStorageUsage": "{used} 사용 중",
+  "downloadStorageUsageOfLimit": "{limit} 중 {used} 사용 중",
+  "showcaseDownloadsStorageLimitDesc": "다운로드한 트랙과 팟캐스트가 사용할 수 있는 로컬 저장 공간을 제한합니다. 기기 여유 공간은 항상 최소 500 MB 이상 유지됩니다.",
+  "collapsePlayer": "플레이어 접기",
+  "buffering": "버퍼링 중",
+  "playbackPosition": "재생 위치",
+  "clear": "지우기",
+  "done": "완료",
+  "edit": "편집",
+  "zoomIn": "확대",
+  "zoomOut": "축소",
+  "switchToVisualizer": "비주얼라이저로 전환",
+  "switchToArtwork": "앨범 아트로 전환",
+  "shuffleOn": "셔플: 켜짐",
+  "shuffleOff": "셔플: 꺼짐",
+  "repeatOff": "반복: 꺼짐",
+  "repeatAll": "반복: 전체",
+  "repeatOne": "반복: 한 곡",
+  "playbackStatusPlaying": "재생 중",
+  "playbackStatusPaused": "일시정지됨",
+  "serverName": "서버 이름",
+  "fieldRequired": "{field} 항목은 필수입니다",
+  "invalidPortRange": "유효한 포트(1–65535)를 입력하세요",
+  "invalidServerUrlScheme": "URL은 http:// 또는 https://로 시작해야 합니다",
+  "showPassword": "비밀번호 표시",
+  "hidePassword": "비밀번호 숨기기",
+  "showFrontCover": "앞면 커버 보기",
+  "showBackCover": "뒷면 커버 보기",
+  "importProcessingFilesProgress": "{total}개 중 {current}개 파일 처리 중 ({percent}%)",
+  "importProcessingLibraryFiles": "라이브러리 파일 처리 중...",
+  "getStarted": "시작하기",
+  "proPlansLoadFailed": "스토어에서 구독 요금제를 불러올 수 없습니다. 다시 시도해 주세요.",
+  "proRateWeekly": "주 ({price})",
+  "proRateMonthly": "개월 ({price})",
+  "proRateAnnual": "년 ({price})",
+  "proAutoRenewalTermsApple": "구매 확인 시 App Store 계정에 요금이 청구됩니다. 현재 기간 종료 최소 24시간 전에 App Store 계정 설정에서 취소하지 않으면 구독은 매 {rate}마다 자동 갱신됩니다. Apple ID 계정 설정에서 언제든지 구독을 관리하거나 취소할 수 있습니다. 계속을 탭하면 자동 갱신, 이용약관(EULA) 및 개인정보 처리방침에 동의하게 됩니다.",
+  "proAutoRenewalTermsGoogle": "구매 확인 시 Google Play 계정에 요금이 청구됩니다. 현재 기간이 끝나기 전에 Google Play 구독에서 취소하지 않으면 구독은 매 {rate}마다 자동 갱신됩니다. Ember Audio 소스 코드는 GNU AGPL-3.0 라이선스가 적용되며, 구독을 통해 호스팅된 클라우드 믹스테이프 릴레이가 잠금 해제됩니다.",
+  "loading": "불러오는 중",
+  "rssPreferSkipRewindControls": "10초 앞으로/뒤로 이동 버튼 우선 사용",
+  "rssPreferSkipRewindControlsDesc": "잠금 화면 및 미디어 센터에서 이전/다음 버튼 대신 10초 앞으로 및 뒤로 이동 버튼을 표시합니다",
+  "showcaseRssPreferSkipRewindDesc": "팟캐스트 에피소드 재생 시 잠금 화면과 미디어 센터에 이전/다음 대신 10초 뒤로 및 앞으로 이동 컨트롤을 표시합니다."
+}

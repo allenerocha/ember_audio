@@ -1,0 +1,31 @@
+===============================================================================
+EMBER AUDIO - SPECIAL EXCEPTION FOR APPLE APP STORE DISTRIBUTION
+===============================================================================
+
+Copyright (C) 2026 Morning Light Development LLC
+
+Ember Audio is free software licensed under the GNU Affero General Public
+License, version 3 or (at your option) any later version (AGPL-3.0-or-later).
+See LICENSE.md for the full license text and all Section 7 additional
+permissions.
+
+As a special exception to the terms of the GNU Affero General Public License
+version 3 (AGPLv3) pursuant to Section 7 ("Additional Permissions"), permission
+is hereby granted to convey and distribute unmodified or modified binary builds
+of Ember Audio through the Apple App Store under Apple's App Store Terms of
+Service and Standard EULA, and to link Ember Audio with Apple platform SDKs and
+Firebase Core / Crashlytics SDKs as specified in LICENSE.md.
+
+Distribution of object code through the Apple App Store shall not be deemed a
+violation of Section 10 of AGPLv3, provided that:
+
+1. The Corresponding Source for the binary build remains publicly accessible
+   free of charge under AGPL-3.0-or-later at the project's official repository:
+   https://github.com/Morning-Light-Development-LLC/ember_audio
+
+2. The application UI continues to provide users with direct access to view
+   this license and source code location.
+
+Except as modified by these additional permissions, all other terms and
+conditions of AGPL-3.0-or-later remain in full force and effect.
+

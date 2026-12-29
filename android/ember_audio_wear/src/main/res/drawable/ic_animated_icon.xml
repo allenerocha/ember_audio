@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/ic_icon">
+    <target
+        android:name="flame_top"
+        android:animation="@animator/flame_top_anim" />
+    <target
+        android:name="flame_mid"
+        android:animation="@animator/flame_mid_anim" />
+    <target
+        android:name="flame_red"
+        android:animation="@animator/flame_red_anim" />
+    <target
+        android:name="flame_dark_red"
+        android:animation="@animator/flame_dark_red_anim" />
+</animated-vector>

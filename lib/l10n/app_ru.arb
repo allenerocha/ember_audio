@@ -1,0 +1,1275 @@
+{
+  "@@locale": "ru",
+  "appTitle": "Ember",
+  "navLibrary": "Медиатека",
+  "tabMusic": "Музыка",
+  "tabRssFeeds": "RSS-ленты",
+  "navSearch": "Поиск",
+  "navPlaylists": "Плейлисты",
+  "navRemote": "Удаленные",
+  "navSettings": "Настройки",
+  "nowPlaying": "Сейчас играет",
+  "play": "Воспроизвести",
+  "pause": "Пауза",
+  "skipNext": "Следующий",
+  "skipPrevious": "Предыдущий",
+  "shuffle": "Перемешать",
+  "repeat": "Повтор",
+  "queue": "Очередь",
+  "emptyLibrary": "Треков пока нет. Импортируйте медиафайлы или скачайте с удалённого сервера.",
+  "importMedia": "Импортировать медиа",
+  "scanLibrary": "Сканировать медиатеку",
+  "unknownArtist": "Неизвестный исполнитель",
+  "unknownAlbum": "Неизвестный альбом",
+  "unknownTitle": "Неизвестный трек",
+  "artists": "Исполнители",
+  "appearsOn": "Участвует в",
+  "albums": "Альбомы",
+  "songs": "Треки",
+  "artistCount": "{count, plural, =1{1 исполнитель} few{{count} исполнителя} other{{count} исполнителей}}",
+  "@artistCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "albumCount": "{count, plural, =1{1 альбом} few{{count} альбома} other{{count} альбомов}}",
+  "@albumCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "songCount": "{count, plural, =1{1 трек} few{{count} трека} other{{count} треков}}",
+  "@songCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "createPlaylist": "Создать плейлист",
+  "generateMoodPlaylist": "Создать плейлист по настроению",
+  "importRemotePlaylist": "Импортировать с сервера",
+  "selectServer": "Выберите сервер",
+  "noRemotePlaylistsFound": "На этом сервере не найдено плейлистов.",
+  "noRemoteServersConfigured": "Удаленные серверы не настроены.",
+  "configureServerInRemote": "Добавьте сервер на вкладке «Удаленные», чтобы импортировать плейлисты.",
+  "importPlaylist": "Импортировать плейлист",
+  "importingPlaylist": "Импорт плейлиста...",
+  "importedPlaylistSuccess": "Плейлист «{name}» импортирован ({count, plural, =1{1 трек} few{{count} трека} other{{count} треков}})",
+  "@importedPlaylistSuccess": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "selectMood": "Выбрать настроение",
+  "regeneratePlaylist": "Пересоздать плейлист",
+  "renamePlaylist": "Переименовать плейлист",
+  "deletePlaylist": "Удалить плейлист",
+  "playlistName": "Название плейлиста",
+  "addToPlaylist": "Добавить в плейлист",
+  "removeFromPlaylist": "Удалить из плейлиста",
+  "emptyPlaylist": "Этот плейлист пуст.",
+  "remoteServers": "Удаленные серверы",
+  "addServer": "Добавить сервер",
+  "serverType": "Тип сервера",
+  "token": "Токен",
+  "editServer": "Редактировать сервер",
+  "host": "Хост",
+  "port": "Порт",
+  "username": "Имя пользователя",
+  "password": "Пароль",
+  "remoteRoot": "Удаленный корневой каталог",
+  "testConnection": "Проверить соединение",
+  "connectionSuccess": "Успешное подключение",
+  "connectionFailed": "Ошибка подключения",
+  "browse": "Обзор",
+  "download": "Скачать",
+  "downloads": "Загрузки",
+  "cancel": "Отмена",
+  "save": "Сохранить",
+  "delete": "Удалить",
+  "retry": "Повторить",
+  "visualizer": "Визуализатор",
+  "visualizerBars": "Полосы",
+  "visualizerWaveform": "Волновая форма",
+  "visualizerCircular": "Круговой",
+  "visualizerAlbumArtBars": "Полосы обложки",
+  "themeLight": "Светлая",
+  "themeDark": "Тёмная",
+  "themeSystem": "Системная",
+  "language": "Язык",
+  "appearance": "Внешний вид",
+  "colorScheme": "Цветовая схема",
+  "playback": "Воспроизведение",
+  "streamingQuality": "Качество стриминга",
+  "downloadQuality": "Качество загрузки",
+  "audioQualityLow": "Низкое (96 kbps)",
+  "audioQualityMedium": "Среднее (160 kbps)",
+  "audioQualityHigh": "Высокое (320 kbps)",
+  "audioQualityLossless": "Без потерь",
+  "errorGeneric": "Что-то пошло не так",
+  "confirmDelete": "Вы уверены, что хотите удалить это?",
+  "noServers": "Серверы не настроены.",
+  "downloadQueued": "Загрузка добавлена в очередь",
+  "downloadComplete": "Загрузка завершена",
+  "downloadFailed": "Ошибка загрузки",
+  "search": "Поиск",
+  "tracks": "Треки",
+  "settings": "Настройки",
+  "resumePlayback": "Продолжить воспроизведение",
+  "crossfade": "Кроссфейд (Плавный переход)",
+  "normalizeVolume": "Нормализация громкости",
+  "normalizeVolumeSubtitle": "Одинаковый уровень громкости для всех треков",
+  "volumeLevel": "Уровень громкости",
+  "volumeLevelQuiet": "Тихий (-19 LUFS)",
+  "volumeLevelQuietDesc": "Максимальный динамический диапазон; идеально для тихой обстановки",
+  "volumeLevelNormal": "Обычный (-14 LUFS)",
+  "volumeLevelNormalDesc": "Стандарт; сбалансированная громкость и динамический диапазон",
+  "volumeLevelLoud": "Громкий (-11 LUFS)",
+  "volumeLevelLoudDesc": "Повышенная громкость с лимитером пиков; для шумных мест",
+  "autoRegenerateMoodPlaylists": "Автоматически обновлять плейлисты по настроению",
+  "downloadOverWifiOnly": "Загрузка только по Wi-Fi",
+  "downloadOverWifiOnlyDesc": "Ограничить фоновые загрузки и проверку обновлений только сетью Wi-Fi",
+  "maxConcurrentDownloads": "Лимит одновременных загрузок",
+  "hideIncompatibleFiles": "Скрывать несовместимые файлы",
+  "hideIncompatibleFilesSubtitle": "Фильтрует файлы в удалённом браузере, которые приложение не может воспроизвести",
+  "incompatibleFile": "Несовместимый файл",
+  "libraryAndPerformance": "Медиатека и производительность",
+  "regenerateArtworkThumbnails": "Пересоздать миниатюры обложек",
+  "regenerateThumbnailsSubtitle": "Создает оптимизированные миниатюры малого (128x128), среднего (512x512) и большого (2048x2048) размера для всех треков",
+  "regeneratingThumbnails": "Пересоздание миниатюр обложек в фоновом режиме...",
+  "regeneratedThumbnailsCount": "{count, plural, =1{Пересозданы миниатюры для 1 трека} few{Пересозданы миниатюры для {count} треков} other{Пересозданы миниатюры для {count} треков}}",
+  "@regeneratedThumbnailsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "downloadingTab": "Загружается ({count})",
+  "@downloadingTab": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "queuedTab": "В очереди ({count})",
+  "@queuedTab": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "completedTab": "Завершено ({count})",
+  "@completedTab": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "clearDownloadCache": "Очистить кэш загрузок",
+  "clearDownloadCacheSubtitle": "Удаляет все записи о завершенных загрузках из базы данных",
+  "downloadCacheCleared": "Кэш загрузок очищен",
+  "queuedTracksCount": "{count, plural, =1{В очередь добавлен 1 трек} few{В очередь добавлено {count} трека} other{В очередь добавлено {count} треков}}",
+  "@queuedTracksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deleteTracks": "Удалить треки",
+  "confirmDeleteTracksCount": "{count, plural, =1{Вы уверены, что хотите безвозвратно удалить этот трек с диска?} few{Вы уверены, что хотите безвозвратно удалить эти {count} трека с диска?} other{Вы уверены, что хотите безвозвратно удалить эти {count} треков с диска?}}",
+  "@confirmDeleteTracksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "editTags": "Редактировать теги",
+  "musicBrainzInfo": "Информация из MusicBrainz",
+  "toggleFilter": "Переключить фильтр",
+  "searchSongHint": "Поиск трека...",
+  "genres": "Жанры",
+  "noTracksMatchFilter": "Нет треков, соответствующих фильтру",
+  "discNumber": "Диск {number}",
+  "@discNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "options": "Параметры",
+  "trackInfo": "Информация о треке",
+  "musicBrainzEnterArtistAlbum": "Пожалуйста, введите имя исполнителя и название альбома для автозаполнения из MusicBrainz.",
+  "musicBrainzNoReleaseFound": "Релиз «{artist} - {album}» не найден на MusicBrainz.",
+  "@musicBrainzNoReleaseFound": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      },
+      "album": {
+        "type": "String"
+      }
+    }
+  },
+  "selectRelease": "Выберите релиз",
+  "tracksCount": "{count, plural, =1{1 трек} few{{count} трека} other{{count} треков}}",
+  "@tracksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "musicBrainzNoTracksFound": "Треки релиза «{artist} - {album}» не найдены на MusicBrainz.",
+  "@musicBrainzNoTracksFound": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      },
+      "album": {
+        "type": "String"
+      }
+    }
+  },
+  "musicBrainzAutoFilledCount": "{count, plural, =1{Метаданные автоматически заполнены из MusicBrainz (найден 1 трек)} few{Метаданные автоматически заполнены из MusicBrainz (найдено {count} трека)} other{Метаданные автоматически заполнены из MusicBrainz (найдено {count} треков)}}",
+  "@musicBrainzAutoFilledCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "musicBrainzConnectionError": "Не удалось подключиться к MusicBrainz. Проверьте подключение к Интернету.",
+  "musicBrainzFetchFailed": "Не удалось получить данные MusicBrainz: {error}",
+  "@musicBrainzFetchFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "editTrackTags": "Редактировать теги трека",
+  "editTagsCount": "{count, plural, =1{Редактировать теги (1 трек)} few{Редактировать теги ({count} трека)} other{Редактировать теги ({count} треков)}}",
+  "@editTagsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "autoFill": "Автозаполнение",
+  "title": "Название",
+  "titleCannotBeEditedMulti": "Название нельзя редактировать для нескольких треков одновременно",
+  "artist": "Исполнитель",
+  "album": "Альбом",
+  "trackNumberLabel": "Номер трека",
+  "notApplicableMultiSelect": "Н/Д при множественном выборе",
+  "discNumberLabel": "Номер диска",
+  "genre": "Жанр",
+  "explicitContent": "Ненормативный контент (Explicit)",
+  "updatedTagsCount": "{count, plural, =1{Обновлены теги для 1 трека} few{Обновлены теги для {count} треков} other{Обновлены теги для {count} треков}}",
+  "@updatedTagsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "addToQueue": "Добавить в очередь",
+  "addedToQueue": "Трек «{title}» добавлен в очередь",
+  "@addedToQueue": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "hide": "Скрыть",
+  "trackHidden": "Трек «{title}» скрыт",
+  "@trackHidden": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "reorder": "Изменить порядок",
+  "goToAlbum": "Перейти к альбому",
+  "goToArtist": "Перейти к исполнителю",
+  "saveToLibrary": "Сохранить в медиатеку",
+  "close": "Закрыть",
+  "countryLabel": "Страна: {country}",
+  "@countryLabel": {
+    "placeholders": {
+      "country": {
+        "type": "String"
+      }
+    }
+  },
+  "noMusicBrainzData": "Данные MusicBrainz не найдены.",
+  "artistInfo": "Об исполнителе",
+  "albumInfo": "Об альбоме",
+  "lengthLabel": "Длительность: {length}",
+  "@lengthLabel": {
+    "placeholders": {
+      "length": {
+        "type": "String"
+      }
+    }
+  },
+  "releasedLabel": "Релиз: {date}",
+  "@releasedLabel": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "enqueuedFilesCount": "{count, plural, =1{1 файл добавлен в очередь загрузки} few{{count} файла добавлено в очередь загрузки} other{{count} файлов добавлено в очередь загрузки}}",
+  "@enqueuedFilesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "disconnect": "Отключить",
+  "confirmDisconnectServer": "Вы уверены, что хотите отключиться от этого удаленного сервера?",
+  "filePickerTimeout": "Превышено время ожидания выбора файлов или нет доступа к ним. Убедитесь, что файлы сохранены локально на вашем устройстве.",
+  "filePickerInaccessible": "Не удалось получить доступ к выбранным файлам. Убедитесь, что они сохранены локально на вашем устройстве.",
+  "importingFilesSkipped": "{count, plural, =1{Импорт 1 файла (пропущен 1 недоступный файл)} few{Импорт {count} файлов ({skipped, plural, =1{пропущен 1 недоступный файл} few{пропущено {skipped} недоступных файла} other{пропущено {skipped} недоступных файлов}})} other{Импорт {count} файлов ({skipped, plural, =1{пропущен 1 недоступный файл} few{пропущено {skipped} недоступных файла} other{пропущено {skipped} недоступных файлов}})}}",
+  "@importingFilesSkipped": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "skipped": {
+        "type": "int"
+      }
+    }
+  },
+  "importingFiles": "{count, plural, =1{Импорт 1 файла...} few{Импорт {count} файлов...} other{Импорт {count} файлов...}}",
+  "@importingFiles": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "filePickerError": "Ошибка выбора файлов: {error}",
+  "@filePickerError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "importingMusic": "Импорт музыки",
+  "selectedCount": "Выбрано: {count}",
+  "@selectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deselectAll": "Снять выделение",
+  "selectAll": "Выбрать все",
+  "trash": "Корзина",
+  "queueIsEmpty": "Очередь пуста",
+  "playNext": "Воспроизвести следующим",
+  "playingNextTrack": "Следующий трек: {title}",
+  "@playingNextTrack": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "uploadImage": "Загрузить изображение",
+  "removeImage": "Удалить изображение",
+  "playlistImageUploaded": "Изображение плейлиста успешно загружено",
+  "failedToUploadImage": "Не удалось загрузить изображение: {error}",
+  "@failedToUploadImage": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "playlistImageRemoved": "Изображение плейлиста удалено",
+  "failedToRemoveImage": "Не удалось удалить изображение: {error}",
+  "@failedToRemoveImage": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "coverImage": "Обложка",
+  "remove": "Удалить",
+  "containerBgImage": "Фоновое изображение контейнера",
+  "reorderPlaylist": "Изменить порядок в плейлисте",
+  "noTracksInPlaylist": "В плейлисте нет треков",
+  "addedTracksToPlaylist": "Добавлено {count} треков в «{name}»",
+  "@addedTracksToPlaylist": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "noActiveDownloads": "Нет активных загрузок",
+  "noQueuedDownloads": "Нет загрузок в очереди",
+  "waitingInQueue": "Ожидание в очереди...",
+  "noCompletedDownloads": "Нет завершенных загрузок",
+  "completedTapToPlay": "Завершено · Нажмите для воспроизведения",
+  "playingFile": "Воспроизведение {fileName}",
+  "@playingFile": {
+    "placeholders": {
+      "fileName": {
+        "type": "String"
+      }
+    }
+  },
+  "songFileNotFound": "Файл песни не найден в медиатеке",
+  "importingMedia": "Импорт медиафайлов...",
+  "importFiles": "Импортировать файлы",
+  "queuedTracks": "В очередь добавлено {count} треков",
+  "@queuedTracks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trashedTracks": "В корзину перемещено {count} треков",
+  "@trashedTracks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deletedTracksFromDisk": "С диска удалено {count} треков",
+  "@deletedTracksFromDisk": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchArtistHint": "Поиск исполнителя...",
+  "noArtistsMatchFilter": "Нет исполнителей, соответствующих фильтру",
+  "noAlbumsMatchFilter": "Нет альбомов, соответствующих фильтру",
+  "editArtistInfo": "Редактировать информацию об исполнителе",
+  "biography": "Биография",
+  "profilePicture": "Фото профиля",
+  "change": "Изменить",
+  "setCover": "Установить обложку",
+  "setBackground": "Установить фон",
+  "suggestedBandcampSquare": "Предлагаемые фото с Bandcamp (квадратные сначала)",
+  "suggestedBandcampRect": "Предлагаемые фото с Bandcamp (прямоугольные сначала)",
+  "artistImageUploaded": "Изображение исполнителя успешно загружено для {artist}",
+  "@artistImageUploaded": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      }
+    }
+  },
+  "artistImageRemoved": "Изображение исполнителя удалено для {artist}",
+  "@artistImageRemoved": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      }
+    }
+  },
+  "queueArtist": "Добавить исполнителя в очередь",
+  "uploadArtistImage": "Загрузить фото исполнителя",
+  "removeArtistImage": "Удалить фото исполнителя",
+  "changeLinkedWebsite": "Изменить связанный веб-сайт",
+  "linkArtistWebsite": "Связать веб-сайт исполнителя",
+  "refreshArtistInfo": "Обновить информацию об исполнителе",
+  "select": "Выбрать",
+  "trashTracks": "Переместить треки в корзину",
+  "linkArtistTitle": "Связать {artist}",
+  "@linkArtistTitle": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      }
+    }
+  },
+  "linkArtistPrompt": "Введите URL/MBID из MusicBrainz или URL из Bandcamp для связи с этим исполнителем:",
+  "urlOrMbidLabel": "URL или MBID",
+  "urlOrMbidHint": "https://musicbrainz.org/artist/... или MBID, или URL Bandcamp",
+  "linkingArtistInfo": "Связывание и сбор информации об исполнителе...",
+  "errorLinkingArtist": "Ошибка при связывании исполнителя: {error}",
+  "@errorLinkingArtist": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "successfullyLinkedArtist": "Исполнитель успешно связан",
+  "link": "Связать",
+  "refreshingArtistInfo": "Обновление информации об исполнителе...",
+  "errorRefreshingArtist": "Ошибка при обновлении информации об исполнителе: {error}",
+  "@errorRefreshingArtist": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "successfullyRefreshedArtist": "Информация об исполнителе успешно обновлена",
+  "importCompleted": "Импорт успешно завершен",
+  "tracksWithDuration": "{count, plural, =1{1 трек} few{{count} трека} other{{count} треков}}{hasDuration, select, true{ • {duration}} other{}}",
+  "@tracksWithDuration": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "hasDuration": {
+        "type": "String"
+      },
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "downloadProgressPercent": "{percent}% · Загрузка",
+  "@downloadProgressPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "newestAdded": "Сначала новые",
+  "oldestAdded": "Сначала старые",
+  "sortPlaylist": "Сортировать плейлист",
+  "votes": "{count, plural, =1{Голос} few{Голоса} other{Голосов}}",
+  "@votes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "musicBrainzReturnedMultipleGenres": "MusicBrainz вернул несколько жанров. Выберите основной жанр для тегов трека:",
+  "apply": "Применить",
+  "multipleArtworksCount": "{count, plural, =1{1 обложка} few{{count} обложки} other{{count} обложек}}",
+  "@multipleArtworksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "allTags": "Все теги",
+  "addTag": "Добавить тег",
+  "tagName": "Имя тега",
+  "tagHint": "напр. COMMENT",
+  "value": "Значение",
+  "savedLocally": "Сохранено на устройстве",
+  "remoteLocation": "Сохранено на удаленном сервере",
+  "addToLibrary": "Добавить в медиатеку",
+  "addedToLibrary": "Добавлено в медиатеку",
+  "queued": "В очереди",
+  "noDownloads": "Нет загрузок",
+  "currentDirectory": "Текущий каталог",
+  "crashReporting": "Отчеты об ошибках",
+  "crashReportingSubtitle": "Отправлять анонимные отчеты о сбоях для исправления ошибок.",
+  "crashReportingDialogMessage": "Помогите нам улучшить Ember Audio, отправляя анонимные отчеты о сбоях. Личные данные не собираются.",
+  "decline": "Отклонить",
+  "accept": "Принять",
+  "cropPositionProfilePicture": "Положение аватара",
+  "cropPositionImage": "Положение изображения",
+  "cropPositionContainerBackground": "Положение фона",
+  "customTag": "Пользовательский тег",
+  "removeTag": "Удалить тег",
+  "playlistDescription": "Описание",
+  "statusRunning": "Выполняется",
+  "statusQueued": "В очереди",
+  "statusFailed": "Ошибка",
+  "statusCompleted": "Завершено",
+  "serverTypeSftp": "SFTP",
+  "serverTypeSubsonic": "Subsonic / Navidrome",
+  "serverTypePlex": "Plex Media Server",
+  "plexTokenHint": "X-Plex-Token",
+  "colorMode": "Цветовой режим",
+  "layoutMode": "Режим макета",
+  "layoutList": "Список",
+  "layoutTile": "Плитки",
+  "density": "Плотность",
+  "densitySpacious": "Просторный",
+  "densitySpaciousSubtitle": "Много места между элементами. Подходит для больших экранов.",
+  "densityNormal": "Обычный",
+  "densityNormalSubtitle": "Стандартные отступы. Подходит для средних экранов.",
+  "densityCompact": "Компактный",
+  "densityCompactSubtitle": "Минимальные отступы. Обложки не отображаются в списках.",
+  "privacyAndDiagnostics": "Конфиденциальность и диагностика",
+  "welcomeBack": "С возвращением.",
+  "splashWarmingUp": "Пожалуйста, подождите, идет запуск...",
+  "highQualityAudio": "Аудио высокого качества",
+  "errorUnexpected": "Неожиданная ошибка",
+  "errorDatabase": "Ошибка базы данных",
+  "errorFile": "Ошибка файла",
+  "errorNetwork": "Сетевая ошибка",
+  "errorRemote": "Ошибка удалённого сервера",
+  "errorPlayback": "Ошибка воспроизведения",
+  "errorValidation": "Ошибка проверки",
+  "errorNotFound": "Не найдено",
+  "sort": "Сортировка",
+  "failedToRecognizeFileFormat": "Не удалось распознать формат файла",
+  "privacyPolicyTitle": "Политика конфиденциальности и права на данные",
+  "privacyPolicySubtitle": "Просмотр информации GDPR, CCPA и прав на автономные данные",
+  "privacyPolicyOfflineTitle": "Ваша конфиденциальность и автономный дизайн",
+  "privacyPolicyOfflineBody": "Ember Audio разработан как автономный музыкальный проигрыватель. Ваша медиатека, количество воспроизведений, плейлисты и настройки хранятся локально на вашем устройстве в зашифрованной базе данных SQLite.",
+  "privacyPolicyGdprTitle": "Соответствие требованиям GDPR и CCPA",
+  "privacyPolicyGdprBody": "• Собственность на данные: Мы не продаем, не сдаем в аренду и не монетизируем данные пользователей.\n• Телеметрия и отчеты о сбоях: Отправка отчетов о сбоях через Firebase Crashlytics является строго добровольной. Вы можете изменить этот параметр в любое время в меню Настройки > Конфиденциальность и диагностика.\n• Право на удаление: Очистка локальных данных приложения немедленно удаляет сохраненные медиафайлы и данные кэша с вашего устройства, а функция \"Очистить кэш загрузок\" в Настройках удаляет записи о загруженных файлах из базы данных.",
+  "privacyPolicySafeHarborTitle": "Защита авторских прав и условия удаленной синхронизации",
+  "privacyPolicySafeHarborBody": "Ember Audio — это клиентский медиапроигрыватель. Функции удаленного подключения (SFTP, Subsonic, Plex) предназначены исключительно для потоковой передачи и управления вашими личными домашними серверами (NAS) и законно приобретенными медиатеками. Ember Audio не размещает, не индексирует и не распространяет защищенный авторским правом контент.",
+  "privacyPolicyThirdPartyTitle": "Сторонние сервисы и метаданные",
+  "privacyPolicyThirdPartyBody": "Запросы метаданных исполнителей и альбомов обрабатываются через авторизованные публичные REST API (MusicBrainz и Cover Art Archive). Товарные знаки и открытые метаданные MetaBrainz Foundation указаны в соответствии с лицензиями CC0 / Creative Commons.",
+  "aboutAndLegalTitle": "О приложении Ember и товарных знаках",
+  "aboutAndLegalSubtitle": "Источники данных, товарные знаки и лицензии с открытым исходным кодом",
+  "aboutMetadataCreditsTitle": "Метаданные музыки и источники данных",
+  "aboutMetadataCreditsBody": "Метаданные исполнителей, альбомов и треков предоставлены MusicBrainz / MetaBrainz Foundation по лицензиям Creative Commons CC0.",
+  "aboutTrademarkNoticesTitle": "Уведомления о товарных знаках",
+  "aboutTrademarkNoticesBody": "• Apple CarPlay является товарным знаком Apple Inc., зарегистрированным в США и других странах.\n• Android Auto является товарным знаком Google LLC.\n• MusicBrainz и MetaBrainz являются зарегистрированными товарными знаками MetaBrainz Foundation Inc.\n• FFmpeg является товарным знаком Фабриса Беллара, создателя проекта FFmpeg.",
+  "openSourceLicenses": "Лицензии с открытым исходным кодом",
+  "remoteServerNotice": "Примечание: Удаленные подключения (SFTP, Subsonic, Plex) предназначены исключительно для потоковой передачи с ваших личных домашних серверов (NAS) и разрешенных медиатек.",
+  "importTracksPromptTitle": "Импортировать треки в медиатеку?",
+  "importTracksPromptBody": "Хотите импортировать все найденные треки с этого удаленного сервера в свою медиатеку?",
+  "importTracksButton": "Импортировать треки",
+  "importTracksNotNow": "Не сейчас",
+  "importFoundTracks": "Импортировать найденные треки",
+  "tracksImportedSuccess": "{count, plural, =1{Успешно импортирован 1 трек} few{Успешно импортировано {count} трека} other{Успешно импортировано {count} треков}}",
+  "@tracksImportedSuccess": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "remoteImports": "Импорт",
+  "noImports": "История импорта пуста",
+  "clearImportHistory": "Очистить завершенные импорты",
+  "importProgress": "Импортировано {processed} из {total} треков",
+  "@importProgress": {
+    "placeholders": {
+      "processed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "importingServer": "Индексация сервера...",
+  "importErrors": "{count, plural, =1{1 ошибка} few{{count} ошибки} other{{count} ошибок}}",
+  "@importErrors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "viewImportProgress": "Просмотреть прогресс",
+  "importStarted": "Импорт запущен для {serverName}",
+  "@importStarted": {
+    "placeholders": {
+      "serverName": {
+        "type": "String"
+      }
+    }
+  },
+  "resumeImport": "Возобновить импорт",
+  "importCancelled": "Импорт отменен",
+  "skippingExistingTracks": "Пропуск уже импортированных треков...",
+  "unsubscribePodcast": "Отписаться от подкаста",
+  "confirmUnsubscribePodcast": "Вы уверены, что хотите отписаться от «{title}»?",
+  "unsubscribe": "Отписаться",
+  "deleteDownload": "Удалить загрузку",
+  "markAsPlayed": "Отметить как воспроизведенное",
+  "unhide": "Показать",
+  "unsubscribeRssFeed": "Отписаться от RSS-ленты",
+  "sortEpisodes": "Сортировать выпуски",
+  "sortNewestFirst": "Сначала новые",
+  "sortOldestFirst": "Сначала старые",
+  "noEpisodesInFeed": "В этой RSS-ленте нет выпусков.",
+  "addRssPodcastFeed": "Добавить RSS-ленту подкаста",
+  "enterRssFeedUrlDescription": "Введите URL-адрес RSS-ленты для подписки на подкаст:",
+  "feedUrl": "URL ленты",
+  "orPickPopularFeed": "Или выберите популярную ленту:",
+  "subscribe": "Подписаться",
+  "playLatestEpisode": "Воспроизвести последний выпуск",
+  "addRssFeed": "Добавить RSS-ленту",
+  "noRssFeedsSubscribed": "Нет подписанных RSS-лент",
+  "subscribeRssFeedsDescription": "Подписывайтесь на RSS-ленты подкастов, чтобы слушать выпуски прямо в Ember Audio.",
+  "subscribedPodcasts": "Подписки на подкасты",
+  "subscribedPodcastsCount": "Подписки на подкасты ({count})",
+  "refreshAllFeeds": "Обновить все ленты",
+  "podcast": "Подкаст",
+  "episodeCount": "{count, plural, =1{1 выпуск} few{{count} выпуска} many{{count} выпусков} other{{count} выпусков}}",
+  "episodes": "Выпуски",
+  "rssCheckNewEpisodes": "Проверять новые выпуски в фоновом режиме",
+  "rssCheckNewEpisodesDesc": "Периодически проверять наличие новых выпусков в фоновом режиме",
+  "rssCheckFrequency": "Частота проверки",
+  "rssCheckFrequencyDesc": "Как часто проверять новые выпуски в фоновом режиме",
+  "rssInterval15Min": "15 мин",
+  "rssInterval30Min": "30 мин",
+  "rssInterval1Hour": "1 час",
+  "rssInterval4Hours": "4 часа",
+  "rssInterval6Hours": "6 часов",
+  "rssInterval12Hours": "12 часов",
+  "rssIntervalOncePerDay": "Раз в день",
+  "rssShowNotification": "Уведомлять о новых выпусках",
+  "rssShowNotificationDesc": "Уведомлять о публикации нового выпуска в подписанной ленте",
+  "rssAutoDownload": "Автоматически скачивать новые выпуски",
+  "rssAutoDownloadDesc": "Скачивать аудиофайлы новых выпусков при их появлении в подписанных лентах",
+  "deleteCompletedPodcastDownloads": "Удалять прослушанные выпуски подкастов",
+  "deleteCompletedPodcastDownloadsSubtitle": "Удалять локальные аудиофайлы с устройства после воспроизведения; выпуски остаются в ленте для стриминга.",
+  "lyrics": "Текст песни",
+  "lyricsSynced": "Синхронизировано",
+  "lyricsUnsynced": "Не синхронизировано",
+  "noLyricsFound": "Текст песни не найден",
+  "selectLrcFile": "Выбрать файл .lrc",
+  "backToPlayer": "Назад к плееру",
+  "setLyricsManually": "Задать текст песни (вручную)",
+  "setLyricsFile": "Выбрать файл текста песни (*.lrc)",
+  "lyricsFileLoadedSuccess": "Файл текста песни успешно загружен",
+  "failedToLoadLyrics": "Не удалось загрузить текст песни: {error}",
+  "assignLyricsToTrack": "Привязать текст к треку",
+  "searchTracksHint": "Поиск треков...",
+  "lyricsAssignedToTrack": "Текст привязан к «{title}»",
+  "failedToAssignLyrics": "Не удалось привязать текст песни: {error}",
+  "failedToLoadTracks": "Не удалось загрузить треки: {error}",
+  "unexpectedErrorOccurred": "Произошла непредвиденная ошибка",
+  "lyricsSavedSuccess": "Текст песни успешно сохранен",
+  "failedToSaveLyrics": "Не удалось сохранить текст песни: {error}",
+  "editLyricsTitle": "Редактировать текст - {title}",
+  "addLyricLine": "Добавить строку текста",
+  "saveLyrics": "Сохранить текст песни",
+  "setCurrentScrubberTime": "Установить текущее время воспроизведения",
+  "lyricLineTextHint": "Текст строки...",
+  "deleteLine": "Удалить строку",
+  "notAvailableOffline": "Недоступно офлайн",
+  "trackCount": "{count, plural, =1{1 трек} few{{count} трека} many{{count} треков} other{{count} треков}}",
+  "selectTrackToAssignLyrics": "Выберите трек для привязки этого текста",
+  "justNow": "Только что",
+  "minutesAgo": "{count} мин. назад",
+  "hoursAgo": "{count} ч. назад",
+  "yesterday": "Вчера",
+  "offloadUnusedDownloads": "Сгружать неиспользуемые загрузки",
+  "offloadUnusedDownloadsSubtitle": "Автоматически сгружать загруженные треки и подкасты, если они давно не прослушивались",
+  "offloadNever": "Никогда",
+  "offload1Week": "1 неделя",
+  "offload1Month": "1 месяц",
+  "offload6Months": "6 месяцев",
+  "offload1Year": "1+ год",
+  "viewTrash": "Корзина",
+  "viewTrashSubtitle": "Просмотр и управление треками, помеченными на удаление",
+  "restore": "Восстановить",
+  "restoreTracks": "Восстановить треки",
+  "restoredTracks": "{count, plural, =1{Восстановлен 1 трек} few{Восстановлено {count} трека} many{Восстановлено {count} треков} other{Восстановлено {count} треков}}",
+  "deletePermanently": "Удалить навсегда",
+  "trashEmpty": "Корзина пуста",
+  "trashEmptySubtitle": "Помеченные на удаление треки хранятся здесь 7 дней перед окончательным удалением",
+  "trashDaysRemaining": "{count, plural, =1{Остался 1 день} few{Осталось {count} дня} many{Осталось {count} дней} other{Осталось {count} дней}}",
+  "trashHoursRemaining": "{count, plural, =1{Остался 1 час} few{Осталось {count} часа} many{Осталось {count} часов} other{Осталось {count} часов}}",
+  "trashMinutesRemaining": "{count, plural, =1{Осталась 1 минута} few{Осталось {count} минуты} many{Осталось {count} минут} other{Осталось {count} минут}}",
+  "trashDeletingSoon": "Скоро будет удалено",
+  "showcaseSkip": "Пропустить",
+  "showcaseNext": "Далее",
+  "showcaseLibraryTabsDesc": "Переключайтесь между вкладками Треки, Альбомы, Исполнители и Жанры.",
+  "showcaseFilterDesc": "Фильтруйте медиатеку по названию альбома, исполнителю или тегам.",
+  "showcaseImportMediaDesc": "Сканируйте папки устройства или удаленные серверы для добавления аудиофайлов.",
+  "showcaseSearchDesc": "Ищите треки, альбомы и исполнителей во всей вашей музыкальной коллекции.",
+  "showcaseArtistHeaderDesc": "Слушайте все треки исполнителя, перемешивайте дискографию или редактируйте данные.",
+  "showcaseArtistAlbumsFilterDesc": "Быстрая фильтрация альбомов исполнителя.",
+  "showcaseAlbumHeaderDesc": "Воспроизводите все треки альбома, перемешивайте или редактируйте теги метаданных.",
+  "showcaseAlbumTracksFilterDesc": "Быстрая фильтрация треков внутри этого альбома.",
+  "showcaseTrashDesc": "Выберите удаленные треки для восстановления в медиатеку или безвозвратного удаления.",
+  "showcasePlaylistsAddDesc": "Создавайте стандартные или умные плейлисты под настроение с помощью ИИ.",
+  "showcasePlaylistHeaderDesc": "Воспроизводите, перемешивайте, переименовывайте или экспортируйте плейлист.",
+  "showcasePlaylistFilterDesc": "Ищите и упорядочивайте треки в этом плейлисте.",
+  "showcaseNowPlayingScrubberDesc": "Перематывайте трек и следите за прогрессом воспроизведения.",
+  "showcaseNowPlayingControlsDesc": "Управляйте воспроизведением, переключайте треки и режимы перемешивания или повтора.",
+  "showcaseNowPlayingQueueDesc": "Откройте очередь воспроизведения для просмотра, изменения порядка и управления следующими треками.",
+  "showcaseLrcTrackPickerDesc": "Найдите трек в медиатеке для привязки этого файла текстов LRC.",
+  "showcaseLyricsSaveDesc": "Сохраняйте синхронизированные временные метки LRC в теги аудио или файл.",
+  "showcaseLyricsWaveformDesc": "Прокручивайте звуковую волну для точной подгонки временных меток.",
+  "showcaseLyricsLinesDesc": "Нажимайте на строки для синхронизации текста с воспроизведением в реальном времени.",
+  "showcaseRemoteAddServerDesc": "Добавляйте удаленные серверы потоковой передачи WebDAV, Subsonic или Plex.",
+  "showcaseRemoteServersDesc": "Просматривайте удаленные библиотеки, слушайте онлайн или скачивайте треки.",
+  "showcaseRemoteServerTypeDesc": "Выберите протокол сервера: SFTP для прямого доступа по SSH, Subsonic или Plex.",
+  "showcaseRemoteBrowsePathDesc": "Текущий путь к удаленному каталогу и имя сервера.",
+  "showcaseRemoteBrowseActionsDesc": "Импортируйте удаленные аудиофайлы в медиатеку или просматривайте активные загрузки.",
+  "showcaseRemoteDownloadsDesc": "Отслеживайте активные, ожидающие, неудачные и завершенные загрузки.",
+  "showcaseRemoteImportsDesc": "Следите за синхронизацией, извлечением тегов и индексацией удаленных треков.",
+  "showcaseRssFeedHeaderDesc": "Просматривайте сведения о подкасте, слушайте последний выпуск или обновляйте ленту.",
+  "showcaseRssFeedSearchDesc": "Ищите выпуски и сортируйте их по дате публикации.",
+  "showcaseAppearanceThemeDesc": "Выберите системную, светлую или темную тему оформления.",
+  "showcaseAppearanceLayoutDesc": "Переключайтесь между компактным списком и плитками медиа.",
+  "showcaseColorSchemeDesc": "Выберите цветовую палитру акцентов для интерфейса Ember Audio.",
+  "showcaseVisualizerStyleDesc": "Выберите стиль визуализатора: полосы, волна, круговой спектр или полосы обложки.",
+  "showcasePlaybackQualityDesc": "Установите качество звука по умолчанию для удаленного воспроизведения.",
+  "showcasePlaybackBehaviorDesc": "Включите восстановление позиции воспроизведения и плавное переключение между треками.",
+  "showcaseDownloadsQualityDesc": "Выберите формат и битрейт аудио для сохранения офлайн.",
+  "showcaseDownloadsConcurrencyDesc": "Ограничьте количество параллельных загрузок для экономии трафика и батареи.",
+  "showcaseRssAutoCheckDesc": "Автоматически проверять наличие новых выпусков подкастов в фоновом режиме.",
+  "showcaseRssAutoDownloadDesc": "Автоматически скачивать новые выпуски при их публикации.",
+  "showcaseOffloadDownloadsDesc": "Автоматически удалять давно не прослушивавшиеся загрузки для освобождения места.",
+  "showcaseTrashBinDesc": "Управляйте удаленными треками, восстанавливайте их или очищайте корзину.",
+  "showcaseCrashReportingDesc": "Включить или отключить отправку анонимных отчетов об ошибках и телеметрии.",
+  "resetFeatureTours": "Сбросить подсказки по функциям",
+  "resetFeatureToursSubtitle": "Включить интерактивные обучающие подсказки на всех страницах",
+  "featureToursResetSuccess": "Подсказки по функциям сброшены. Они появятся снова на каждой странице.",
+  "pauseEpisode": "Приостановить выпуск",
+  "noEpisodesMatching": "Нет выпусков, соответствующих «{query}»",
+  "podcastEpisodeCount": "{count, plural, =1{1 выпуск} few{{count} выпуска} many{{count} выпусков} other{{count} выпусков}}",
+  "pullDownToRefreshFeed": "Потяните вниз для обновления ленты",
+  "suggestedPhotos": "Рекомендуемые фотографии",
+  "episodeDescription": "Описание эпизода",
+  "noDescriptionAvailable": "Описание для этого эпизода недоступно.",
+  "enableNotifications": "Включить уведомления",
+  "disableNotifications": "Отключить уведомления",
+  "enableAutoDownload": "Включить автоскачивание",
+  "disableAutoDownload": "Отключить автоскачивание",
+  "viewDescription": "Посмотреть описание",
+  "viewDownloaded": "Показать скачанные",
+  "viewAll": "Показать все",
+  "downloaded": "Скачано",
+  "noDownloadedEpisodes": "Нет скачанных эпизодов",
+  "proUnlockedTitle": "🔥 Добро пожаловать в Ember Pro! Cloud Mixtapes разблокирован.",
+  "emberPro": "EMBER PRO",
+  "emberProActivated": "Все премиум-функции теперь разблокированы. Играйте вместе с друзьями через облачный ретранслятор!",
+  "proPaywallHeadline": "Создавайте Cloud Mixtapes\nотовсюду",
+  "proPaywallSubheadline": "Слушайте вместе с друзьями через любые сети Wi-Fi и мобильный интернет без настроек.",
+  "proFeatureCrossNetworkRelayTitle": "Межсетевой ретранслятор",
+  "proFeatureCrossNetworkRelayDesc": "Гости подключаются мгновенно по 6-значному коду из любой сети.",
+  "proFeatureSyncPlaybackTitle": "Синхронизация менее 50 мс",
+  "proFeatureSyncPlaybackDesc": "На базе Cloudflare Durable Objects для очереди и голосования без задержек.",
+  "proFeatureArtworkStreamingTitle": "Трансляция обложек в реальном времени",
+  "proFeatureArtworkStreamingDesc": "Автоматически кодирует и передает обложки высокого разрешения гостям.",
+  "proFeatureUnlimitedFriendsTitle": "Неограниченно друзей",
+  "proFeatureUnlimitedFriendsDesc": "Подписка Pro нужна только хосту — все друзья подключаются бесплатно.",
+  "proPlanAnnual": "Годовой",
+  "proPlanAnnualBadge": "ВЫГОДНО • СКИДКА 68%",
+  "proPlanMonthly": "Месячный",
+  "proPlanMonthlyBadge": "СКИДКА 30%",
+  "proPlanWeekly": "Недельный",
+  "proPlanWeeklySubtitle": "Гибко, отмена в любое время",
+  "proConnectingToStore": "Подключение к магазину... (Настройте StoreKit IAP в App Store Connect)",
+  "proContinueButton": "Продолжить с Ember Pro",
+  "restorePurchases": "Восстановить покупки",
+  "notNow": "Не сейчас",
+  "proSubscriptionDisclaimer": "Подписка продлевается автоматически. Отменить можно в любое время в настройках Apple App Store или Google Play.",
+  "termsOfUseEula": "Условия использования (EULA)",
+  "cloudRelayServer": "Облачный сервер-ретранслятор",
+  "cloudRelayServerNotice": "Официальный сервер (api.emberaud.io) требует подписки Ember Pro. Если вы развернули свой сервер на Cloudflare или VPS, укажите свой домен для бесплатного хостинга.",
+  "customServerDomain": "Собственный домен сервера",
+  "customServerDomainHint": "напр. mixtape.vashdomen.ru",
+  "resetToDefault": "Сбросить по умолчанию",
+  "mixtapeSessions": "Сессии Mixtape",
+  "collaborativeListening": "Совместное прослушивание",
+  "collaborativeListeningSubtitle": "Слушайте вместе через облако или локальный Wi-Fi без учетных записей.",
+  "startMixtape": "Создать Mixtape",
+  "startMixtapeSubtitle": "Управляйте воспроизведением, позволяя друзьям добавлять треки и голосовать",
+  "hostDisplayName": "Имя хоста",
+  "hostDisplayNameHint": "напр. Alex",
+  "cloud": "Облако",
+  "selfHostedBadge": "СВОЙ СЕРВЕР",
+  "localWiFi": "Локальный Wi-Fi",
+  "startMixtapeButton": "Запустить Mixtape",
+  "joinMixtape": "Присоединиться к Mixtape",
+  "joinMixtapeSubtitle": "Подключитесь к сессии рядом или введите PIN-код",
+  "findAndJoinSessions": "Найти сессии и войти",
+  "addedToMixtapeTrack": "Добавлено в Mixtape: {title}",
+  "typeAboveToSearchHost": "Введите запрос выше для поиска по библиотеке хоста",
+  "noTracksFoundMatching": "Треки по запросу \"{query}\" не найдены",
+  "changeYourNickname": "Изменить ваш псевдоним",
+  "nickname": "Псевдоним",
+  "enterYourNickname": "Введите ваш псевдоним",
+  "mixtapeSession": "Сессия Mixtape",
+  "notConnectedToMixtape": "Нет подключения к сессии Mixtape",
+  "hostMixtapeTitle": "Mixtape от {nickname}",
+  "searchHostLibraryAndAdd": "Искать в библиотеке хоста и добавлять",
+  "nowPlayingOnHost": "СЕЙЧАС ИГРАЕТ У ХОСТА",
+  "noTrackPlaying": "Ничего не играет",
+  "waitingForHostMusic": "Ожидание запуска музыки хостом...",
+  "yourIdentity": "ВАШ ПРОФИЛЬ",
+  "nameLockedByHost": "Имя заблокировано хостом",
+  "locked": "Заблокировано",
+  "rename": "Переименовать",
+  "lockedByHost": "Заблокировано хостом",
+  "participantsHeaderCount": "УЧАСТНИКИ ({count})",
+  "youBadge": "Вы",
+  "hostBadge": "Хост",
+  "renameYourself": "Изменить псевдоним",
+  "leaveMixtape": "Выйти из Mixtape",
+  "manageGuest": "Управление гостем",
+  "guestNickname": "Псевдоним гостя",
+  "enterNewNickname": "Введите новый псевдоним",
+  "lockName": "Заблокировать имя",
+  "preventGuestRenaming": "Запретить гостю переименовывать себя",
+  "mixtapeHost": "Хост Mixtape",
+  "noActiveHostSession": "Нет активной сессии хоста",
+  "cloudHostingBadge": "ОБЛАЧНЫЙ ХОСТИНГ",
+  "hostingBadge": "ХОСТИНГ",
+  "roomCodeHeader": "КОД КОМНАТЫ",
+  "roomPinHeader": "PIN КОМНАТЫ",
+  "copyCode": "Скопировать код",
+  "copyPin": "Скопировать PIN",
+  "roomCodeCopied": "Код комнаты скопирован в буфер",
+  "roomPinCopied": "PIN комнаты скопирован в буфер",
+  "scanToJoinCloud": "Отсканируйте или откройте ссылку отовсюду для входа",
+  "scanToJoinLocal": "Отсканируйте через Ember Audio для подключения",
+  "directJoinLink": "Прямая ссылка для входа",
+  "webCompanion": "Веб-компаньон",
+  "copyLink": "Скопировать ссылку",
+  "joinLinkCopied": "Ссылка скопирована в буфер",
+  "sessionPermissions": "ПРАВА СЕССИИ",
+  "guestPlaybackControls": "Управление воспроизведением для гостей",
+  "allowGuestsToControlPlayback": "Разрешить гостям ставить на паузу, включать и переключать",
+  "queueReordering": "Изменение порядка очереди",
+  "allowGuestsToReorderQueue": "Разрешить гостям менять порядок воспроизведения",
+  "guestTrackSubmissions": "Добавление треков гостями",
+  "allowGuestsToSubmitTracks": "Разрешить гостям искать и добавлять треки",
+  "nameLocked": "Имя заблокировано",
+  "unlockGuestName": "Разблокировать имя гостя",
+  "lockGuestName": "Заблокировать имя гостя",
+  "renameGuest": "Переименовать гостя",
+  "removeParticipant": "Удалить участника",
+  "endMixtapeSession": "Завершить сессию Mixtape",
+  "invalidMixtapeQrCode": "Неверный QR-код Mixtape",
+  "cloudCodeTab": "Облачный код",
+  "nearbyWifiTab": "Wi-Fi рядом",
+  "manualIpTab": "Ручной ввод IP",
+  "yourNicknameOptional": "Ваш псевдоним (необязательно)",
+  "nicknameNatoHint": "По умолчанию буква NATO (напр. Alfa)",
+  "scanQrCodeToJoin": "Сканировать QR-код для входа",
+  "cloudRoomCodeHeader": "ОБЛАЧНЫЙ КОД КОМНАТЫ",
+  "enterRoomCodePrompt": "Введите 6-значный код комнаты от хоста.",
+  "sixLetterRoomCode": "6-значный код комнаты",
+  "pleaseEnterValidRoomCode": "Пожалуйста, введите корректный 6-значный код комнаты",
+  "joinCloudMixtape": "Подключиться к Cloud Mixtape",
+  "scanningLocalWifiForMixtapes": "Поиск Mixtape в локальной сети Wi-Fi...",
+  "foundSessionsHeader": "НАЙДЕННЫЕ СЕССИИ",
+  "directWifiHeader": "ПРЯМОЕ ПОДКЛЮЧЕНИЕ ПО WI-FI",
+  "hostIpAddress": "IP-адрес хоста",
+  "hostIpHint": "напр. 192.168.1.45",
+  "fourDigitRoomPin": "4-значный PIN комнаты",
+  "roomPinHint": "напр. 7842",
+  "pleaseEnterHostIpAndPin": "Пожалуйста, введите IP и PIN хоста",
+  "connectToSession": "Подключиться к сессии",
+  "mixtapeLive": "Mixtape Live",
+  "mixtapeActive": "Mixtape активен",
+  "mixtape": "Mixtape",
+  "addedByParticipant": "Добавлено {nickname}",
+  "replay10s": "Назад на 10 сек",
+  "forward10s": "Вперед на 10 сек",
+  "noTracksInLibrary": "В библиотеке нет треков",
+  "importSomeMusicFirst": "Сначала добавьте музыку",
+  "noTracksMatchingQuery": "Нет треков по запросу \"{query}\"",
+  "cannotPlayWithoutInternet": "Невозможно воспроизвести \"{title}\" без подключения к Интернету.",
+  "viewTracks": "Посмотреть треки",
+  "inLibrary": "В библиотеке",
+  "statusPlayed": "Прослушано",
+  "versionWithBuild": "Версия {version} ({build})",
+  "versionWithoutBuild": "Версия {version}",
+  "madeWithLove": "Сделано с ❤️ людьми.",
+  "searchSongsArtistsAlbumsHint": "Поиск треков, артистов, альбомов...",
+  "join": "Войти",
+  "privacyPolicy": "Политика конфиденциальности",
+  "mixtapeConnectedSelfHostedRelay": "Подключено к вашему собственному ретранслятору на {host}.",
+  "mixtapeCloudGuestsInfo": "Гости могут подключиться через мобильные данные или любую сеть Wi-Fi по 6-значному коду комнаты.",
+  "mixtapeLocalWifiGuestsInfo": "Гости должны находиться в одной локальной сети Wi-Fi.",
+  "mixtapeCustomRelayStatus": "Ретранслятор: {host} (Пользовательский бесплатный)",
+  "mixtapeOfficialRelayStatus": "Ретранслятор: api.emberaud.io (Официальный)",
+  "sleepTimer": "Таймер сна",
+  "sleepTimerTurnOff": "Выключить таймер",
+  "sleepTimerEndOfTrack": "В конце текущего трека",
+  "sleepTimerEndOfEpisode": "В конце текущего эпизода",
+  "sleepTimerFadeOut": "Плавное затухание",
+  "sleepTimerFadeOutDesc": "Постепенно снижает громкость в течение последних 30 секунд",
+  "sleepTimerCustom": "Своё время",
+  "sleepTimerAdd5Min": "+5 мин",
+  "sleepTimerAdd15Min": "+15 мин",
+  "sleepTimerCancelled": "Таймер сна выключен",
+  "sleepTimerSetFor": "Таймер сна установлен на {time}",
+  "sleepTimerActive": "Таймер сна: {time}",
+  "sleepTimerMinutes": "{count, plural, =1{1 минута} few{{count} минуты} many{{count} минут} other{{count} минут}}",
+  "equalizer": "Эквалайзер",
+  "equalizerEnable": "Включить эквалайзер",
+  "equalizerDescription": "Настройка 10-полосной частотной характеристики и регуляторов тембра",
+  "equalizerPresets": "Пресеты",
+  "equalizerPreset": "Пресет",
+  "equalizerReset": "Сброс",
+  "equalizerSavePreset": "Сохранить пресет",
+  "equalizerPresetName": "Название пресета",
+  "equalizerDeletePreset": "Удалить пресет",
+  "equalizerCustom": "Пользовательский",
+  "equalizerBassBoost": "Усиление басов",
+  "equalizerTrebleBoost": "Высокие частоты",
+  "equalizerPresetFlat": "Плоский",
+  "equalizerPresetAcoustic": "Акустика",
+  "equalizerPresetBassBooster": "Усилитель басов",
+  "equalizerPresetBassReducer": "Подавитель басов",
+  "equalizerPresetClassical": "Классика",
+  "equalizerPresetElectronic": "Электроника",
+  "equalizerPresetHipHop": "Хип-хоп",
+  "equalizerPresetPop": "Поп",
+  "equalizerPresetRock": "Рок",
+  "equalizerPresetVocalBoost": "Усиление вокала",
+  "equalizerPresetSaved": "Пресет «{name}» сохранен",
+  "equalizerPresetDeleted": "Пресет «{name}» удален",
+  "favorites": "Избранное",
+  "favorite": "Избранное",
+  "addToFavorites": "Добавить в избранное",
+  "removeFromFavorites": "Удалить из избранного",
+  "addedToFavorites": "Добавлено в избранное",
+  "removedFromFavorites": "Удалено из избранного",
+  "favoritesDescription": "Ваши любимые треки",
+  "noFavoritesYet": "В избранном пока ничего нет",
+  "noFavoritesYetDesc": "Нажмите на значок сердца на любой песне, чтобы добавить её в избранное",
+  "audioOutput": "Аудиовыход",
+  "wirelessAudio": "Беспроводное аудио",
+  "standardAudioOutput": "Встроенный / проводной выход",
+  "speaker": "Динамик",
+  "headphones": "Наушники",
+  "bluetooth": "Bluetooth",
+  "airPlay": "AirPlay",
+  "castAudio": "Cast / Беспроводное аудио",
+  "connectedTo": "Подключено к {device}",
+  "airPlayOrBluetooth": "AirPlay и Bluetooth",
+  "switchAudioDevice": "Сменить аудиоустройство",
+  "activeRoute": "Активно",
+  "offlineOnlyWhenNoWifi": "Воспроизводить только загруженное без Wi-Fi / в режиме полета",
+  "offlineOnlyWhenNoWifiDesc": "Предотвращает потоковую передачу удаленных файлов в режиме полета или без Wi-Fi.",
+  "trackNotDownloadedForOfflinePlayback": "Трек не загружен для воспроизведения офлайн.",
+  "scrobbling": "Скробблинг",
+  "enableLastFm": "Включить Last.fm",
+  "enableListenBrainz": "Включить ListenBrainz",
+  "lastFm": "Last.fm",
+  "lastFmAccount": "Учетная запись Last.fm",
+  "lastFmCredentialsNotice": "Ваши учетные данные передаются только в Last.fm и никогда не передаются третьим лицам.",
+  "listenBrainz": "ListenBrainz",
+  "listenBrainzAccount": "Учетная запись ListenBrainz",
+  "listenBrainzCredentialsNotice": "Ваш токен передается только в ListenBrainz и никогда не передается третьим лицам.",
+  "logInToScrobble": "Войдите, чтобы скробблить историю прослушиваний",
+  "enterUserToken": "Введите токен пользователя из профиля ListenBrainz",
+  "authenticatedAs": "Подключено как {username}",
+  "notConnected": "Не подключено",
+  "connect": "Подключить",
+  "userToken": "Токен пользователя",
+  "scrobblePodcasts": "Скробблить подкасты",
+  "scrobblePodcastsDesc": "Отправлять историю воспроизведения выпусков подкастов",
+  "scrobbleWifiOnly": "Скробблить только по Wi-Fi",
+  "scrobbleWifiOnlyDesc": "Сохранять скробблы в мобильной сети и отправлять при подключении к Wi-Fi",
+  "pendingScrobbles": "Ожидающие скробблы",
+  "pendingScrobblesCount": "{count, plural, =0{Нет ожидающих скробблов} one{{count} ожидающий скроббл} few{{count} ожидающих скроббла} other{{count} ожидающих скробблов}}",
+  "offlineQueueSyncDesc": "Офлайн-скробблы синхронизируются автоматически при подключении",
+  "flushScrobblesNow": "Синхронизировать сейчас",
+  "scrobblesFlushed": "{count, plural, =0{Нет скробблов для синхронизации} one{Синхронизирован {count} скроббл} few{Синхронизировано {count} скроббла} other{Синхронизировано {count} скробблов}}",
+  "exportDiagnosticReport": "Экспорт диагностического отчета",
+  "exportDiagnosticReportSubtitle": "Создание и отправка анонимного отчета для устранения неполадок",
+  "termsOfUseSubtitle": "Стандартное EULA Apple (для App Store; исходный код под AGPL-3.0)",
+  "viewOnline": "Просмотреть онлайн",
+  "offload": "Сгрузить",
+  "trackOffloaded": "Трек «{title}» сгружен",
+  "offloadedTracksCount": "{count, plural, =1{Сгружен 1 трек} few{Сгружено {count} трека} many{Сгружено {count} треков} other{Сгружено {count} треков}}",
+  "offloadingTracksCount": "{count, plural, =1{Сгрузка 1 трека...} few{Сгрузка {count} треков...} many{Сгрузка {count} треков...} other{Сгрузка {count} треков...}}",
+  "downloadNotifications": "Уведомления о загрузках",
+  "downloadNotificationsDesc": "Показывать прогресс загрузки вне приложения",
+  "downloadNotificationStyle": "Отображение прогресса загрузки",
+  "downloadNotificationStyleDesc": "Выберите способ отображения прогресса загрузки вне приложения",
+  "downloadNotificationStyleNotifications": "Уведомления",
+  "downloadNotificationStyleLiveActivities": "Интерактивные уведомления",
+  "libraryGrouping": "Группировка медиатеки",
+  "libraryGroupingSubtitle": "Группировать исполнителей в медиатеке по исполнителю трека или исполнителю альбома",
+  "libraryGroupArtist": "Исполнитель",
+  "libraryGroupAlbumArtist": "Исполнитель альбома",
+  "tracksRemainingSubtitle": "{count, plural, =1{Остался 1 (осталось {duration})} few{Осталось {count} (осталось {duration})} many{Осталось {count} (осталось {duration})} other{Осталось {count} (осталось {duration})}}",
+  "showcaseLibraryMixtapeDesc": "Создайте совместную сессию Mixtape или присоединитесь к ней для синхронизации воспроизведения с друзьями.",
+  "showcaseNowPlayingLyricsDesc": "Переключайте синхронизированные тексты песен или просматривайте описание эпизода подкаста.",
+  "showcaseNowPlayingSleepTimerDesc": "Установите таймер сна, чтобы приостановить воспроизведение через время или в конце трека.",
+  "showcaseMixtapeHostDesc": "Создайте сессию совместного прослушивания для трансляции музыки и синхронизации с друзьями.",
+  "showcaseMixtapeJoinDesc": "Присоединяйтесь к активной сессии Mixtape с помощью 6-значного PIN-кода или QR-кода.",
+  "showcaseEqualizerEnableDesc": "Включите или отключите пользовательский эквалайзер и обработку звука DSP.",
+  "showcaseEqualizerPresetsDesc": "Выбирайте готовые пресеты, такие как Bass Boost, Vocal, Rock, или сохраняйте собственные.",
+  "showcaseEqualizerBandsDesc": "Точно настраивайте полосы частот, чтобы адаптировать звучание под свой вкус.",
+  "showcaseScrobblingLastFmDesc": "Подключите учетную запись Last.fm для автоматического скробблинга и синхронизации истории.",
+  "showcaseScrobblingListenBrainzDesc": "Введите токен ListenBrainz для отправки открытых данных о прослушивании и получения статистики.",
+  "showcaseNowPlayingSpeedDesc": "Регулируйте скорость воспроизведения от 0.5x до 2.0x.",
+  "showcaseAppearanceDensityDesc": "Настраивайте плотность информации и интервалы в списках и элементах интерфейса.",
+  "showcasePlaybackCrossfadeDesc": "Включите плавное перекрестное затухание (кроссфейд) между треками.",
+  "showcasePlaybackNormalizeDesc": "Автоматически выравнивайте громкость, предотвращая перепады между разными альбомами.",
+  "showcasePlaybackMoodPlaylistDesc": "Автоматически обновляйте смарт-плейлисты настроения по мере изменения ваших вкусов.",
+  "showcasePlaybackOfflineOnlyDesc": "Ограничьте воспроизведение локально загруженными треками при отсутствии Wi-Fi.",
+  "showcasePlaybackEqualizerDesc": "Откройте графический эквалайзер для настройки частот, пресетов и усиления басов.",
+  "showcaseDownloadsWifiOnlyDesc": "Экономьте мобильный трафик, разрешив загрузки и проверку обновлений только по Wi-Fi.",
+  "showcaseDownloadsNotificationsDesc": "Получайте уведомления и интерактивные статусы о ходе загрузки.",
+  "showcaseDownloadsIncompatibleDesc": "Автоматически скрывайте несовместимые с плеером файлы при просмотре сервера.",
+  "showcaseDownloadsDeleteCompletedDesc": "Автоматически удаляйте загруженные выпуски подкастов после завершения прослушивания.",
+  "showcaseDownloadsClearCacheDesc": "Очистите кэш и завершенные загрузки для освобождения памяти устройства.",
+  "showcaseRssFrequencyDesc": "Выберите частоту проверки новых выпусков в подкаст-лентах.",
+  "showcaseRssNotificationDesc": "Получайте push-уведомления при появлении новых выпусков подкастов.",
+  "showcaseLibraryGroupingDesc": "Выберите основной способ группировки исполнителей: по исполнителю трека или альбома.",
+  "showcaseRegenerateThumbnailsDesc": "Пересоздайте все миниатюры обложек для ускорения загрузки медиатеки.",
+  "showcasePrivacyPolicyDesc": "Ознакомьтесь с политикой конфиденциальности и защитой персональных данных.",
+  "showcaseTermsOfUseDesc": "Просмотрите стандартное лицензионное соглашение Apple (EULA) и условия использования.",
+  "showcaseAboutLegalDesc": "Просмотрите сведения о версии приложения, лицензии с открытым кодом и правовую информацию.",
+  "showcaseExportDiagnosticsDesc": "Создайте и экспортируйте диагностический отчет и состояние устройства для устранения неполадок.",
+  "showcaseResetToursDesc": "Сбросьте обучающие подсказки, чтобы просмотреть руководства заново.",
+  "showcaseScrobblePrefsDesc": "Управляйте скробблингом подкастов и ограничьте отправку данных сетью Wi-Fi.",
+  "showcaseScrobbleQueueDesc": "Просматривайте отложенные скробблы в офлайн-очереди и отправьте их на сервер.",
+  "equalizerToneControls": "Тембр",
+  "showcaseEqualizerToneDesc": "Усиливайте низкие частоты (бас) или делайте ярче высокие частоты отдельными регуляторами.",
+  "playbackSpeed": "Скорость воспроизведения",
+  "showcaseMiniPlayerFavoriteDesc": "Нажмите на значок сердца, чтобы быстро добавить трек в избранное или удалить его.",
+  "showcaseAlbumFavoriteDesc": "Нажмите на значок сердца, чтобы быстро добавить альбом в избранное или удалить его.",
+  "libraryGroupAlbum": "Альбом",
+  "offlineOnlyDuration": "Оставлять включённым",
+  "offlineOnlyDurationUntilTurnedOff": "Пока не выключу",
+  "offlineOnlyDurationUntilTurnedOffDesc": "Остаётся активным, пока вы не выключите эту настройку.",
+  "offlineOnlyDuration30Min": "30 минут",
+  "offlineOnlyDuration1Hour": "1 час",
+  "offlineOnlyDuration2Hours": "2 часа",
+  "offlineOnlyDuration4Hours": "4 часа",
+  "offlineOnlyDuration8Hours": "8 часов",
+  "offlineOnlyDuration12Hours": "12 часов",
+  "offlineOnlyDuration24Hours": "24 часа",
+  "offlineOnlyTurnsOffAt": "Автоматически выключится в {time}.",
+  "offlineOnlyTurnsOffTomorrowAt": "Автоматически выключится завтра в {time}.",
+  "downloadAllTracks": "Скачать все треки",
+  "mixtapeQueueDialogTitle": "Очередь Mixtape",
+  "mixtapeQueueDialogMessage": "В вашей очереди сейчас {count, plural, =1{1 следующий трек} other{следующих треков: {count}}}. Начать новую очередь или использовать текущую для этой сессии Mixtape?",
+  "startNewQueue": "Новая очередь",
+  "useCurrentQueue": "Текущая очередь",
+  "enterRoomPinPrompt": "Введите 4-значный PIN-код с устройства хоста, чтобы присоединиться к {sessionName}.",
+  "confirmExternalHostTitle": "Подключиться к хосту?",
+  "confirmExternalHostMessage": "Этот QR-код указывает на {host}. Присоединяйтесь только к сессиям Mixtape людей, которым вы доверяете.",
+  "hideFromMixtapeSearch": "Скрыть из поиска Mixtape",
+  "unhideFromMixtapeSearch": "Показать в поиске Mixtape",
+  "hiddenFromMixtapeSearch": "Скрыто из поиска Mixtape",
+  "unhiddenFromMixtapeSearch": "Отображается в поиске Mixtape",
+  "mixtapeLocalIdleKeepOpenHint": "Оставьте Ember открытым или включите трек, чтобы гости в Wi-Fi могли оставаться на связи и искать музыку.",
+  "keepScreenOn": "Не выключать экран",
+  "keepScreenOnWhileHostingSubtitle": "Не блокировать экран автоматически во время этой сессии Mixtape",
+  "keepScreenOnDefaultSubtitle": "Автоматически оставлять экран включённым при хостинге Mixtape",
+  "mixtapeSectionGuestSearch": "Поиск гостей и контент",
+  "mixtapeSectionHostingDefaults": "Настройки хостинга по умолчанию",
+  "mixtapeSectionDefaultPermissions": "Права сессии по умолчанию",
+  "mixtapeSectionSessionLimits": "Ограничения сессии",
+  "mixtapeSectionNetworkRelay": "Сеть и ретранслятор",
+  "mixtapeHiddenItemsTitle": "Скрыто из поиска Mixtape",
+  "mixtapeHiddenItemsCount": "Скрыто: {count}",
+  "mixtapeHiddenItemsNone": "Нет",
+  "mixtapeHiddenItemsEmpty": "Нет треков, альбомов или исполнителей, скрытых из поиска Mixtape.",
+  "mixtapeUnhideAll": "Показать всё",
+  "mixtapeUnhideAllConfirm": "Снова показать все скрытые треки, альбомы и исполнителей в поиске Mixtape?",
+  "mixtapeHideExplicit": "Скрывать треки с ненормативной лексикой",
+  "mixtapeHideExplicitSubtitle": "Исключать треки с пометкой Explicit из поиска и запросов гостей",
+  "mixtapeDefaultHostNickname": "Имя хоста по умолчанию",
+  "mixtapeDefaultHostingMode": "Режим хостинга по умолчанию",
+  "mixtapeQueueStartBehavior": "Очередь при запуске",
+  "mixtapeQueueBehaviorAsk": "Спрашивать каждый раз",
+  "mixtapeQueueBehaviorStartNew": "Всегда начинать новую очередь",
+  "mixtapeQueueBehaviorUseCurrent": "Всегда использовать текущую очередь",
+  "guestTrackRemoval": "Удаление треков гостями",
+  "allowGuestsToRemoveTracks": "Разрешить гостям удалять любые треки из очереди",
+  "lockGuestNicknamesByDefault": "Блокировать имена гостей по умолчанию",
+  "lockGuestNicknamesByDefaultSubtitle": "Оставлять назначенные имена гостей заблокированными до разблокировки хостом",
+  "mixtapeMaxGuests": "Макс. гостей",
+  "mixtapeMaxQueueLength": "Макс. длина очереди",
+  "mixtapeLocalServerPort": "Порт локального Wi-Fi сервера",
+  "mixtapeLocalServerPortHint": "1024 – 65535 (по умолчанию 8080)",
+  "mixtapeInvalidPortRange": "Введите порт от 1024 до 65535.",
+  "screenOrientation": "Ориентация экрана",
+  "orientationSystem": "Автоматически",
+  "orientationSystemSubtitle": "Следовать за поворотом устройства.",
+  "orientationPortrait": "Книжная",
+  "orientationPortraitSubtitle": "Зафиксировать приложение в вертикальной ориентации.",
+  "orientationLandscape": "Альбомная",
+  "orientationLandscapeSubtitle": "Зафиксировать приложение в горизонтальной ориентации.",
+  "showcaseAppearanceOrientationDesc": "Выберите, будет ли приложение поворачиваться автоматически или останется в книжной или альбомной ориентации.",
+  "sourceCodeAndLicenseTitle": "Исходный код и лицензия (AGPL-3.0)",
+  "sourceCodeAndLicenseSubtitle": "Свободное ПО под GNU AGPL-3.0 · Открыть код на GitHub",
+  "showcaseSourceCodeDesc": "Откройте публичный репозиторий исходного кода Ember Audio и лицензию GNU AGPL-3.0.",
+  "aboutLicenseTitle": "Лицензия и исходный код",
+  "aboutLicenseBody": "Copyright © 2026 Morning Light Development LLC.\nEmber Audio — свободное ПО под лицензией GNU Affero General Public License v3.0 или выше (AGPL-3.0-or-later) с исключениями раздела 7 для публикации в магазинах приложений и SDK платформ. Вы можете распространять и изменять его на условиях AGPL-3.0. Программа предоставляется БЕЗ КАКИХ-ЛИБО ГАРАНТИЙ.",
+  "aboutMediaEngineCreditsBody": "Воспроизведение аудио динамически использует FFmpeg (GNU LGPL-3.0+) и libmpv (GNU LGPL-2.1+) через media_kit_libs_audio. Полные тексты AGPL-3.0, LGPL-3.0, LGPL-2.1 и сторонних лицензий доступны ниже в разделе «Лицензии с открытым исходным кодом».",
+  "sourceCodeGithub": "Исходный код (GitHub)",
+  "licenseAgplLabel": "Лицензия (AGPL-3.0)",
+  "downloadStorageLimit": "Лимит хранилища загрузок",
+  "downloadStorageLimitDesc": "Максимум места для загруженного аудио. На устройстве всегда остаётся свободным не менее 500 МБ.",
+  "downloadStorageLimitUnlimited": "Без ограничений",
+  "downloadStorageLimitGb": "{gb} ГБ",
+  "downloadStorageUsage": "Занято {used}",
+  "downloadStorageUsageOfLimit": "Занято {used} из {limit}",
+  "showcaseDownloadsStorageLimitDesc": "Ограничьте объём локального хранилища для загруженных треков и подкастов. На устройстве всегда остаётся не менее 500 МБ свободного места.",
+  "collapsePlayer": "Свернуть плеер",
+  "buffering": "Буферизация",
+  "playbackPosition": "Позиция воспроизведения",
+  "clear": "Очистить",
+  "done": "Готово",
+  "edit": "Редактировать",
+  "zoomIn": "Увеличить",
+  "zoomOut": "Уменьшить",
+  "switchToVisualizer": "Переключить на визуализатор",
+  "switchToArtwork": "Переключить на обложку",
+  "shuffleOn": "Перемешивание: вкл.",
+  "shuffleOff": "Перемешивание: выкл.",
+  "repeatOff": "Повтор: выкл.",
+  "repeatAll": "Повтор: все",
+  "repeatOne": "Повтор: один трек",
+  "playbackStatusPlaying": "Воспроизведение",
+  "playbackStatusPaused": "На паузе",
+  "serverName": "Имя сервера",
+  "fieldRequired": "Поле «{field}» обязательно",
+  "invalidPortRange": "Введите корректный порт (1–65535)",
+  "invalidServerUrlScheme": "URL должен начинаться с http:// или https://",
+  "showPassword": "Показать пароль",
+  "hidePassword": "Скрыть пароль",
+  "showFrontCover": "Показать лицевую обложку",
+  "showBackCover": "Показать заднюю обложку",
+  "importProcessingFilesProgress": "Обработка {current} из {total} файлов ({percent}%)",
+  "importProcessingLibraryFiles": "Обработка файлов медиатеки...",
+  "getStarted": "Начать",
+  "proPlansLoadFailed": "Не удалось загрузить планы подписки из магазина. Попробуйте еще раз.",
+  "proRateWeekly": "неделю по {price}",
+  "proRateMonthly": "месяц по {price}",
+  "proRateAnnual": "год по {price}",
+  "proAutoRenewalTermsApple": "Оплата будет списана с вашего аккаунта App Store после подтверждения покупки. Подписка автоматически продлевается каждую {rate}, если не отменить ее в настройках аккаунта App Store минимум за 24 часа до окончания текущего периода. Управлять подпиской и отменять ее можно в любое время в настройках Apple ID. Нажимая «Продолжить», вы соглашаетесь с автопродлением, Условиями использования (EULA) и Политикой конфиденциальности.",
+  "proAutoRenewalTermsGoogle": "Оплата будет списана с вашего аккаунта Google Play после подтверждения покупки. Подписка автоматически продлевается каждую {rate}, если не отменить ее в подписках Google Play до окончания текущего периода. Исходный код Ember Audio распространяется по лицензии GNU AGPL-3.0; подписка открывает доступ к облачному ретранслятору Mixtape.",
+  "loading": "Загрузка",
+  "rssPreferSkipRewindControls": "Предпочитать перемотку на 10 сек",
+  "rssPreferSkipRewindControlsDesc": "Показывать кнопки перемотки на 10 секунд вперед и назад вместо кнопок «Предыдущий» и «Следующий» на экране блокировки и в медиацентре",
+  "showcaseRssPreferSkipRewindDesc": "Отображает кнопки перемотки на 10 секунд назад и вперед вместо переключения треков на экране блокировки и в медиацентре при воспроизведении выпусков подкастов."
+}

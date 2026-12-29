@@ -1,0 +1,1238 @@
+{
+  "@@locale": "en_CA",
+  "appTitle": "Ember",
+  "navLibrary": "Library",
+  "tabMusic": "Music",
+  "tabRssFeeds": "RSS Feeds",
+  "navSearch": "Search",
+  "navPlaylists": "Playlists",
+  "navRemote": "Remote",
+  "navSettings": "Settings",
+  "nowPlaying": "Now Playing",
+  "play": "Play",
+  "pause": "Pause",
+  "skipNext": "Next",
+  "skipPrevious": "Previous",
+  "shuffle": "Shuffle",
+  "repeat": "Repeat",
+  "queue": "Queue",
+  "emptyLibrary": "No tracks yet. Import media or download from remote server.",
+  "importMedia": "Import media",
+  "scanLibrary": "Scan library",
+  "unknownArtist": "Unknown artist",
+  "unknownAlbum": "Unknown album",
+  "unknownTitle": "Unknown title",
+  "artists": "Artists",
+  "albums": "Albums",
+  "songs": "Songs",
+  "artistCount": "{count, plural, =1{1 artist} other{{count} artists}}",
+  "@artistCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "albumCount": "{count, plural, =1{1 album} other{{count} albums}}",
+  "@albumCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "songCount": "{count, plural, =1{1 song} other{{count} songs}}",
+  "@songCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "createPlaylist": "Create playlist",
+  "generateMoodPlaylist": "Generate mood-based playlist",
+  "importRemotePlaylist": "Import from server",
+  "selectServer": "Select server",
+  "noRemotePlaylistsFound": "No playlists found on this server.",
+  "noRemoteServersConfigured": "No remote servers configured.",
+  "configureServerInRemote": "Add a server in the Remote tab to import playlists.",
+  "importPlaylist": "Import playlist",
+  "importingPlaylist": "Importing playlist...",
+  "importedPlaylistSuccess": "Imported playlist \"{name}\" ({count, plural, =1{1 track} other{{count} tracks}})",
+  "@importedPlaylistSuccess": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "selectMood": "Select mood",
+  "regeneratePlaylist": "Regenerate playlist",
+  "renamePlaylist": "Rename playlist",
+  "deletePlaylist": "Delete playlist",
+  "playlistName": "Playlist name",
+  "addToPlaylist": "Add to playlist",
+  "removeFromPlaylist": "Remove from Playlist",
+  "emptyPlaylist": "This playlist is empty.",
+  "remoteServers": "Remote servers",
+  "addServer": "Add server",
+  "serverType": "Server type",
+  "token": "Token",
+  "editServer": "Edit server",
+  "host": "Host",
+  "port": "Port",
+  "username": "Username",
+  "password": "Password",
+  "remoteRoot": "Remote root",
+  "testConnection": "Test connection",
+  "connectionSuccess": "Connected successfully",
+  "connectionFailed": "Connection failed",
+  "browse": "Browse",
+  "download": "Download",
+  "downloads": "Downloads",
+  "cancel": "Cancel",
+  "save": "Save",
+  "delete": "Delete",
+  "retry": "Retry",
+  "visualizer": "Visualizer",
+  "visualizerBars": "Bars",
+  "visualizerWaveform": "Waveform",
+  "visualizerCircular": "Circular",
+  "visualizerAlbumArtBars": "Album Art Bars",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "themeSystem": "System",
+  "language": "Language",
+  "appearance": "Appearance",
+  "colorScheme": "Color scheme",
+  "playback": "Playback",
+  "streamingQuality": "Streaming Quality",
+  "downloadQuality": "Download Quality",
+  "audioQualityLow": "Low (96 kbps)",
+  "audioQualityMedium": "Medium (160 kbps)",
+  "audioQualityHigh": "High (320 kbps)",
+  "audioQualityLossless": "Lossless",
+  "errorGeneric": "Something went wrong",
+  "confirmDelete": "Are you sure you want to delete this?",
+  "noServers": "No servers configured.",
+  "downloadQueued": "Download queued",
+  "downloadComplete": "Download complete",
+  "downloadFailed": "Download failed",
+  "search": "Search",
+  "tracks": "Tracks",
+  "settings": "Settings",
+  "resumePlayback": "Resume Playback",
+  "crossfade": "Crossfade",
+  "normalizeVolume": "Normalize Volume",
+  "autoRegenerateMoodPlaylists": "Auto-regenerate mood playlists",
+  "downloadOverWifiOnly": "Download over Wi-Fi only",
+  "downloadOverWifiOnlyDesc": "Restrict background downloads and automatic update checks to Wi-Fi",
+  "maxConcurrentDownloads": "Concurrent downloads limit",
+  "hideIncompatibleFiles": "Hide Incompatible Files",
+  "hideIncompatibleFilesSubtitle": "Filters out files in the remote browser that the app cannot play",
+  "incompatibleFile": "Incompatible file",
+  "libraryAndPerformance": "Library & Performance",
+  "regenerateArtworkThumbnails": "Regenerate Artwork Thumbnails",
+  "regenerateThumbnailsSubtitle": "Creates small (128x128), medium (512x512), and large (2048x2048) optimized thumbnails for all tracks",
+  "regeneratingThumbnails": "Regenerating artwork thumbnails in background...",
+  "regeneratedThumbnailsCount": "{count, plural, =1{Regenerated thumbnails for 1 track} other{Regenerated thumbnails for {count} tracks}}",
+  "@regeneratedThumbnailsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "downloadingTab": "Downloading ({count})",
+  "@downloadingTab": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "queuedTab": "Queued ({count})",
+  "@queuedTab": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "completedTab": "Completed ({count})",
+  "@completedTab": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "clearDownloadCache": "Clear Download Cache",
+  "clearDownloadCacheSubtitle": "Deletes all completed download records from the database",
+  "downloadCacheCleared": "Download cache cleared",
+  "queuedTracksCount": "{count, plural, =1{Queued 1 track} other{Queued {count} tracks}}",
+  "@queuedTracksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deleteTracks": "Delete Tracks",
+  "confirmDeleteTracksCount": "{count, plural, =1{Are you sure you want to permanently delete this track from disk?} other{Are you sure you want to permanently delete these {count} tracks from disk?}}",
+  "@confirmDeleteTracksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "editTags": "Edit Tags",
+  "musicBrainzInfo": "MusicBrainz Info",
+  "toggleFilter": "Toggle Filter",
+  "searchSongHint": "Search Song...",
+  "genres": "Genres",
+  "noTracksMatchFilter": "No tracks match your filter",
+  "discNumber": "Disc {number}",
+  "@discNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "options": "Options",
+  "trackInfo": "Track Info",
+  "musicBrainzEnterArtistAlbum": "Please enter an Artist and Album name to auto-fill from MusicBrainz.",
+  "musicBrainzNoReleaseFound": "No release found on MusicBrainz for \"{artist} - {album}\".",
+  "@musicBrainzNoReleaseFound": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      },
+      "album": {
+        "type": "String"
+      }
+    }
+  },
+  "selectRelease": "Select Release",
+  "tracksCount": "{count, plural, =1{1 track} other{{count} tracks}}",
+  "@tracksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "musicBrainzNoTracksFound": "No release tracks found on MusicBrainz for \"{artist} - {album}\".",
+  "@musicBrainzNoTracksFound": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      },
+      "album": {
+        "type": "String"
+      }
+    }
+  },
+  "musicBrainzAutoFilledCount": "{count, plural, =1{Auto-filled metadata from MusicBrainz (1 track matched)} other{Auto-filled metadata from MusicBrainz ({count} tracks matched)}}",
+  "@musicBrainzAutoFilledCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "musicBrainzConnectionError": "Unable to connect to MusicBrainz. Please check your internet connection.",
+  "musicBrainzFetchFailed": "Failed to fetch MusicBrainz data: {error}",
+  "@musicBrainzFetchFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "editTrackTags": "Edit Track Tags",
+  "editTagsCount": "{count, plural, =1{Edit Tags (1 Track)} other{Edit Tags ({count} Tracks)}}",
+  "@editTagsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "autoFill": "Auto-Fill",
+  "title": "Title",
+  "titleCannotBeEditedMulti": "Title cannot be edited for multiple tracks",
+  "artist": "Artist",
+  "album": "Album",
+  "trackNumberLabel": "Track #",
+  "notApplicableMultiSelect": "N/A for multi-select",
+  "discNumberLabel": "Disc #",
+  "genre": "Genre",
+  "explicitContent": "Explicit Content",
+  "updatedTagsCount": "{count, plural, =1{Updated tags for 1 track} other{Updated tags for {count} tracks}}",
+  "@updatedTagsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "addToQueue": "Add to Queue",
+  "failedToRecognizeFileFormat": "Failed to recognize file format",
+  "addedToQueue": "Added \"{title}\" to queue",
+  "@addedToQueue": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "hide": "Hide",
+  "trackHidden": "Hidden \"{title}\"",
+  "@trackHidden": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "reorder": "Reorder",
+  "goToAlbum": "Go to Album",
+  "goToArtist": "Go to Artist",
+  "saveToLibrary": "Save to Library",
+  "close": "Close",
+  "countryLabel": "Country: {country}",
+  "@countryLabel": {
+    "placeholders": {
+      "country": {
+        "type": "String"
+      }
+    }
+  },
+  "noMusicBrainzData": "No MusicBrainz data found.",
+  "artistInfo": "Artist Info",
+  "albumInfo": "Album Info",
+  "lengthLabel": "Length: {length}",
+  "@lengthLabel": {
+    "placeholders": {
+      "length": {
+        "type": "String"
+      }
+    }
+  },
+  "releasedLabel": "Released: {date}",
+  "@releasedLabel": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "enqueuedFilesCount": "{count, plural, =1{Enqueued 1 file for download} other{Enqueued {count} files for download}}",
+  "@enqueuedFilesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "disconnect": "Disconnect",
+  "confirmDisconnectServer": "Are you sure you want to disconnect from this remote server?",
+  "filePickerTimeout": "File picker timed out or could not access files. Please ensure files are stored locally on your device.",
+  "filePickerInaccessible": "Selected files could not be accessed. Please ensure the files are stored locally on your device.",
+  "importingFilesSkipped": "{count, plural, =1{Importing 1 file ({skipped} inaccessible file skipped)} other{Importing {count} files ({skipped, plural, =1{1 inaccessible file} other{{skipped} inaccessible files}} skipped)}}",
+  "@importingFilesSkipped": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "skipped": {
+        "type": "int"
+      }
+    }
+  },
+  "importingFiles": "{count, plural, =1{Importing 1 file...} other{Importing {count} files...}}",
+  "@importingFiles": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "filePickerError": "File picker error: {error}",
+  "@filePickerError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "importingMusic": "Importing Music",
+  "selectedCount": "{count} selected",
+  "@selectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deselectAll": "Deselect All",
+  "selectAll": "Select All",
+  "trash": "Trash",
+  "queueIsEmpty": "Queue is empty",
+  "playNext": "Play Next",
+  "playingNextTrack": "Playing next: {title}",
+  "@playingNextTrack": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "uploadImage": "Upload Image",
+  "removeImage": "Remove Image",
+  "playlistImageUploaded": "Playlist image uploaded successfully",
+  "failedToUploadImage": "Failed to upload image: {error}",
+  "@failedToUploadImage": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "playlistImageRemoved": "Playlist image removed",
+  "failedToRemoveImage": "Failed to remove image: {error}",
+  "@failedToRemoveImage": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "coverImage": "Cover Image",
+  "remove": "Remove",
+  "containerBgImage": "Container Background Image",
+  "reorderPlaylist": "Reorder Playlist",
+  "noTracksInPlaylist": "No tracks in playlist",
+  "addedTracksToPlaylist": "Added {count} tracks to {name}",
+  "@addedTracksToPlaylist": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "noActiveDownloads": "No active downloads",
+  "noQueuedDownloads": "No queued downloads",
+  "waitingInQueue": "Waiting in queue...",
+  "noCompletedDownloads": "No completed downloads",
+  "completedTapToPlay": "Completed · Tap to play",
+  "playingFile": "Playing {fileName}",
+  "@playingFile": {
+    "placeholders": {
+      "fileName": {
+        "type": "String"
+      }
+    }
+  },
+  "songFileNotFound": "Song file not found in library",
+  "importingMedia": "Importing media...",
+  "importFiles": "Import Files",
+  "queuedTracks": "Queued {count} tracks",
+  "@queuedTracks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trashedTracks": "Trashed {count} tracks",
+  "@trashedTracks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deletedTracksFromDisk": "Deleted {count} tracks from disk",
+  "@deletedTracksFromDisk": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchArtistHint": "Search Artist...",
+  "noArtistsMatchFilter": "No artists match your filter",
+  "noAlbumsMatchFilter": "No albums match your filter",
+  "editArtistInfo": "Edit Artist Info",
+  "biography": "Biography",
+  "profilePicture": "Profile Picture",
+  "change": "Change",
+  "setCover": "Set Cover",
+  "setBackground": "Set Background",
+  "suggestedBandcampSquare": "Suggested Bandcamp Photos (Square first)",
+  "suggestedBandcampRect": "Suggested Bandcamp Photos (Rectangular first)",
+  "suggestedPhotos": "Suggested Photos",
+  "artistImageUploaded": "Artist image uploaded successfully for {artist}",
+  "@artistImageUploaded": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      }
+    }
+  },
+  "artistImageRemoved": "Artist image removed for {artist}",
+  "@artistImageRemoved": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      }
+    }
+  },
+  "queueArtist": "Queue Artist",
+  "uploadArtistImage": "Upload Artist Image",
+  "removeArtistImage": "Remove Artist Image",
+  "changeLinkedWebsite": "Change Linked Website",
+  "linkArtistWebsite": "Link Artist Website",
+  "refreshArtistInfo": "Refresh Artist Info",
+  "select": "Select",
+  "trashTracks": "Trash Tracks",
+  "linkArtistTitle": "Link {artist}",
+  "@linkArtistTitle": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      }
+    }
+  },
+  "linkArtistPrompt": "Enter a MusicBrainz URL/MBID or Bandcamp URL to link with this artist:",
+  "urlOrMbidLabel": "URL or MBID",
+  "urlOrMbidHint": "https://musicbrainz.org/artist/... or MBID or Bandcamp URL",
+  "linkingArtistInfo": "Linking and scraping artist info...",
+  "errorLinkingArtist": "Error linking artist: {error}",
+  "@errorLinkingArtist": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "successfullyLinkedArtist": "Successfully linked artist",
+  "link": "Link",
+  "refreshingArtistInfo": "Refreshing artist info...",
+  "errorRefreshingArtist": "Error refreshing artist: {error}",
+  "@errorRefreshingArtist": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "successfullyRefreshedArtist": "Successfully refreshed artist info",
+  "importCompleted": "Import completed successfully",
+  "tracksWithDuration": "{count, plural, =1{1 track} other{{count} tracks}}{hasDuration, select, true{ • {duration}} other{}}",
+  "@tracksWithDuration": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "hasDuration": {
+        "type": "String"
+      },
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "downloadProgressPercent": "{percent}% · Downloading",
+  "@downloadProgressPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "newestAdded": "Newest Added",
+  "oldestAdded": "Oldest Added",
+  "sortPlaylist": "Sort Playlist",
+  "votes": "{count, plural, =1{Vote} other{Votes}}",
+  "@votes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "musicBrainzReturnedMultipleGenres": "MusicBrainz returned multiple genres. Select a primary genre for the track tags:",
+  "apply": "Apply",
+  "multipleArtworksCount": "{count, plural, =1{1 Artwork} other{{count} Artworks}}",
+  "@multipleArtworksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "allTags": "All Tags",
+  "addTag": "Add Tag",
+  "tagName": "Tag Name",
+  "tagHint": "e.g. COMMENT",
+  "value": "Value",
+  "savedLocally": "Saved on device",
+  "remoteLocation": "Stored on remote server",
+  "addToLibrary": "Add to library",
+  "addedToLibrary": "Added to library",
+  "queued": "Queued",
+  "noDownloads": "No downloads",
+  "currentDirectory": "Current directory",
+  "crashReporting": "Crash Reporting",
+  "crashReportingSubtitle": "Send anonymous crash reports to help identify and fix app issues. No user identity is recorded.",
+  "crashReportingDialogMessage": "Help us improve Ember Audio by sharing anonymous crash reports when something goes wrong. No user identity or personal data is logged. You can change this preference anytime in Settings.",
+  "decline": "Decline",
+  "accept": "Accept",
+  "cropPositionProfilePicture": "Position Profile Picture",
+  "cropPositionImage": "Position Image",
+  "cropPositionContainerBackground": "Position Container Background",
+  "customTag": "Custom tag",
+  "removeTag": "Remove tag",
+  "playlistDescription": "Description",
+  "statusRunning": "Running",
+  "statusQueued": "Queued",
+  "statusFailed": "Failed",
+  "statusCompleted": "Completed",
+  "serverTypeSftp": "SFTP",
+  "serverTypeSubsonic": "Subsonic / Navidrome",
+  "serverTypePlex": "Plex Media Server",
+  "plexTokenHint": "X-Plex-Token",
+  "colorMode": "Color mode",
+  "layoutMode": "Layout mode",
+  "layoutList": "List layout",
+  "layoutTile": "Tile layout",
+  "density": "Density",
+  "densitySpacious": "Spacious",
+  "densitySpaciousSubtitle": "Plenty of room between Inputs, Icons and Text. Good for large displays.",
+  "densityNormal": "Normal",
+  "densityNormalSubtitle": "Inputs, Icons and Text and enough room to be discernible. Good for medium displays.",
+  "densityCompact": "Compact",
+  "densityCompactSubtitle": "Very little amount of space between Inputs, Icons and Text. Artist, Album, and Track art will not be displayed in lists. Good for small displays.",
+  "privacyAndDiagnostics": "Privacy & Diagnostics",
+  "welcomeBack": "Welcome back.",
+  "splashWarmingUp": "Please wait while the app warms up...",
+  "highQualityAudio": "High Quality Audio",
+  "errorUnexpected": "Unexpected error",
+  "errorDatabase": "Database error",
+  "errorFile": "File error",
+  "errorNetwork": "Network error",
+  "errorRemote": "Remote error",
+  "errorPlayback": "Playback error",
+  "errorValidation": "Validation error",
+  "errorNotFound": "Not found",
+  "sort": "Sort",
+  "privacyPolicyTitle": "Privacy Policy & Data Rights",
+  "privacyPolicySubtitle": "View GDPR, CCPA disclosures & offline data rights",
+  "privacyPolicyOfflineTitle": "Your Privacy & Offline-First Design",
+  "privacyPolicyOfflineBody": "Ember Audio is designed as an offline-first music player. Your media library, play counts, playlists, and settings are stored locally on your device in an encrypted SQLite database.",
+  "privacyPolicyGdprTitle": "GDPR & CCPA Compliance",
+  "privacyPolicyGdprBody": "• Data Ownership: We do not sell, rent, or monetize any user data.\n• Telemetry & Crash Logs: Diagnostic crash reporting via Firebase Crashlytics is strictly opt-in/opt-out. You can toggle this setting anytime under Settings > Privacy & Diagnostics.\n• Right to Erasure: Clearing local app data immediately deletes stored media files and cached data from your device, while \"Clear Download Cache\" in Settings removes downloaded file records from the database.",
+  "privacyPolicySafeHarborTitle": "Copyright Safe Harbor & Remote Sync Terms",
+  "privacyPolicySafeHarborBody": "Ember Audio is a client media player utility. Remote connection features (SFTP, Subsonic, Plex) are designed exclusively for streaming and managing your private home servers (NAS) and legally acquired media libraries. Ember Audio does not host, index, or distribute copyrighted content, and users are solely responsible for ensuring lawful access rights to connected remote files.",
+  "privacyPolicyThirdPartyTitle": "Third-Party Services & Metadata",
+  "privacyPolicyThirdPartyBody": "Artist and album metadata lookups are processed through authorized public REST APIs (MusicBrainz & Cover Art Archive). MetaBrainz Foundation trademarks and open metadata are credited under CC0 / Creative Commons licenses.",
+  "aboutAndLegalTitle": "About Ember & Trademarks",
+  "aboutAndLegalSubtitle": "Data credits, trademark notices & open source licenses",
+  "aboutMetadataCreditsTitle": "Music Metadata & Data Credits",
+  "aboutMetadataCreditsBody": "Artist, album, and track metadata provided by MusicBrainz / MetaBrainz Foundation under Creative Commons CC0 licenses.",
+  "aboutTrademarkNoticesTitle": "Trademark Notices",
+  "aboutTrademarkNoticesBody": "• Apple CarPlay is a trademark of Apple Inc., registered in the U.S. and other countries.\n• Android Auto is a trademark of Google LLC.\n• MusicBrainz and MetaBrainz are registered trademarks of MetaBrainz Foundation Inc.\n• FFmpeg is a trademark of Fabrice Bellard, originator of the FFmpeg project.",
+  "openSourceLicenses": "Open Source Licenses",
+  "remoteServerNotice": "Notice: Remote connections (SFTP, Subsonic, Plex) are intended exclusively for streaming from your personal home servers (NAS) and authorized media libraries.",
+  "importTracksPromptTitle": "Import Tracks to Library?",
+  "importTracksPromptBody": "Do you wish to import all found tracks from this remote server into your library?",
+  "importTracksButton": "Import Tracks",
+  "importTracksNotNow": "Not Now",
+  "importFoundTracks": "Import Found Tracks",
+  "tracksImportedSuccess": "{count, plural, =1{Successfully imported 1 track} other{Successfully imported {count} tracks}}",
+  "@tracksImportedSuccess": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "remoteImports": "Imports",
+  "noImports": "No imports yet",
+  "clearImportHistory": "Clear completed imports",
+  "importProgress": "{processed} of {total} tracks imported",
+  "@importProgress": {
+    "placeholders": {
+      "processed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "importingServer": "Indexing server...",
+  "importErrors": "{count, plural, =1{1 error} other{{count} errors}}",
+  "@importErrors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "viewImportProgress": "View Progress",
+  "importStarted": "Import started for {serverName}",
+  "@importStarted": {
+    "placeholders": {
+      "serverName": {
+        "type": "String"
+      }
+    }
+  },
+  "resumeImport": "Resume Import",
+  "importCancelled": "Import cancelled",
+  "skippingExistingTracks": "Skipping already imported tracks...",
+  "unsubscribePodcast": "Unsubscribe Podcast",
+  "confirmUnsubscribePodcast": "Are you sure you want to unsubscribe from \"{title}\"?",
+  "unsubscribe": "Unsubscribe",
+  "deleteDownload": "Delete Download",
+  "markAsPlayed": "Mark as Played",
+  "unhide": "Unhide",
+  "unsubscribeRssFeed": "Unsubscribe RSS Feed",
+  "sortEpisodes": "Sort episodes",
+  "sortNewestFirst": "Newest First",
+  "sortOldestFirst": "Oldest First",
+  "noEpisodesInFeed": "No episodes found in this RSS feed.",
+  "addRssPodcastFeed": "Add RSS Podcast Feed",
+  "enterRssFeedUrlDescription": "Enter an RSS feed URL to subscribe to a podcast channel:",
+  "feedUrl": "Feed URL",
+  "orPickPopularFeed": "Or pick a popular feed:",
+  "subscribe": "Subscribe",
+  "playLatestEpisode": "Play Latest Episode",
+  "addRssFeed": "Add RSS Feed",
+  "noRssFeedsSubscribed": "No RSS Feeds Subscribed",
+  "subscribeRssFeedsDescription": "Subscribe to podcast RSS feeds to stream episodes directly in Ember Audio.",
+  "subscribedPodcasts": "Subscribed Podcasts",
+  "subscribedPodcastsCount": "Subscribed Podcasts ({count})",
+  "refreshAllFeeds": "Refresh All Feeds",
+  "podcast": "Podcast",
+  "episodeCount": "{count, plural, =1{1 episode} other{{count} episodes}}",
+  "episodes": "Episodes",
+  "rssCheckNewEpisodes": "Check for new episodes in background",
+  "rssCheckNewEpisodesDesc": "Periodically check subscribed feeds for new episodes in the background",
+  "rssCheckFrequency": "Check Frequency",
+  "rssCheckFrequencyDesc": "How often to check for new episodes in the background",
+  "rssInterval15Min": "15 min",
+  "rssInterval30Min": "30 min",
+  "rssInterval1Hour": "1 hour",
+  "rssInterval4Hours": "4 hours",
+  "rssInterval6Hours": "6 hours",
+  "rssInterval12Hours": "12 hours",
+  "rssIntervalOncePerDay": "Once per day",
+  "rssShowNotification": "Show notification for new episodes",
+  "rssShowNotificationDesc": "Notify when a new episode is published on a subscribed feed",
+  "rssAutoDownload": "Automatically download new episodes",
+  "rssAutoDownloadDesc": "Download audio files for new episodes when found on subscribed feeds",
+  "deleteCompletedPodcastDownloads": "Delete completed podcast episodes",
+  "deleteCompletedPodcastDownloadsSubtitle": "Remove local audio files from device when played; episodes remain in your feed for streaming.",
+  "lyrics": "Lyrics",
+  "lyricsSynced": "Synced",
+  "lyricsUnsynced": "Unsynced",
+  "noLyricsFound": "No lyrics found",
+  "selectLrcFile": "Select .lrc File",
+  "backToPlayer": "Back to player",
+  "setLyricsManually": "Set lyrics (manually)",
+  "setLyricsFile": "Set lyrics file (Unsynced/Synced *.lrc)",
+  "lyricsFileLoadedSuccess": "Lyrics file loaded successfully",
+  "failedToLoadLyrics": "Failed to load lyrics: {error}",
+  "assignLyricsToTrack": "Assign Lyrics to Track",
+  "searchTracksHint": "Search tracks...",
+  "lyricsAssignedToTrack": "Lyrics assigned to \"{title}\"",
+  "failedToAssignLyrics": "Failed to assign lyrics: {error}",
+  "failedToLoadTracks": "Failed to load tracks: {error}",
+  "unexpectedErrorOccurred": "An unexpected error occurred",
+  "lyricsSavedSuccess": "Lyrics saved successfully",
+  "failedToSaveLyrics": "Failed to save lyrics: {error}",
+  "editLyricsTitle": "Edit Lyrics - {title}",
+  "addLyricLine": "Add Lyric Line",
+  "saveLyrics": "Save Lyrics",
+  "setCurrentScrubberTime": "Set current scrubber time",
+  "lyricLineTextHint": "Lyric line text...",
+  "deleteLine": "Delete line",
+  "notAvailableOffline": "Not available offline",
+  "trackCount": "{count, plural, =1{1 track} other{{count} tracks}}",
+  "selectTrackToAssignLyrics": "Select a track to assign these lyrics",
+  "justNow": "Just Now",
+  "minutesAgo": "{count}m ago",
+  "hoursAgo": "{count}h ago",
+  "yesterday": "Yesterday",
+  "offloadUnusedDownloads": "Offload Unused Downloads",
+  "offloadUnusedDownloadsSubtitle": "Automatically offload downloaded tracks and podcasts if they haven't been listened to in a while",
+  "offloadNever": "Never",
+  "offload1Week": "1 Week",
+  "offload1Month": "1 Month",
+  "offload6Months": "6 Months",
+  "offload1Year": "1+ Years",
+  "viewTrash": "View Trash",
+  "viewTrashSubtitle": "View and manage tracks marked for deletion",
+  "restore": "Restore",
+  "restoreTracks": "Restore Tracks",
+  "restoredTracks": "Restored {count, plural, =1{1 track} other{{count} tracks}}",
+  "deletePermanently": "Delete Permanently",
+  "trashEmpty": "Trash is Empty",
+  "trashEmptySubtitle": "Tracks marked for trash will appear here for 7 days before permanent deletion",
+  "trashDaysRemaining": "{count, plural, =1{1 day remaining} other{{count} days remaining}}",
+  "trashHoursRemaining": "{count, plural, =1{1 hour remaining} other{{count} hours remaining}}",
+  "trashMinutesRemaining": "{count, plural, =1{1 minute remaining} other{{count} minutes remaining}}",
+  "trashDeletingSoon": "Deleting soon",
+  "showcaseSkip": "Skip",
+  "showcaseNext": "Next",
+  "showcaseLibraryTabsDesc": "Switch between your music library and subscribed podcast RSS feeds.",
+  "showcaseFilterDesc": "Filter and search artists in your library.",
+  "showcaseLibraryMixtapeDesc": "Start or join a collaborative Mixtape listening session to sync playback with friends.",
+  "showcaseImportMediaDesc": "Scan device folders or remote servers to add audio tracks.",
+  "showcaseSearchDesc": "Search tracks, albums, and artists across your entire music collection.",
+  "showcaseArtistHeaderDesc": "Play all artist songs, shuffle discography, or edit artist details.",
+  "showcaseArtistAlbumsFilterDesc": "Quickly filter the artist albums list.",
+  "showcaseAlbumHeaderDesc": "Play all album tracks, shuffle, or edit album metadata tags.",
+  "showcaseAlbumTracksFilterDesc": "Quickly filter tracks within this album.",
+  "showcaseTrashDesc": "Select trashed tracks to restore them back to your library or delete permanently.",
+  "showcasePlaylistsAddDesc": "Create standard playlists, generate smart mood playlists, or import remote server playlists.",
+  "showcasePlaylistHeaderDesc": "Play, shuffle, edit playlist details, or reorder and sort tracks.",
+  "showcasePlaylistFilterDesc": "Search and reorder tracks within this playlist.",
+  "showcaseNowPlayingScrubberDesc": "Seek playback position and view track duration progress.",
+  "showcaseNowPlayingControlsDesc": "Play, pause, skip tracks, and toggle shuffle or repeat modes.",
+  "showcaseNowPlayingQueueDesc": "Open the play queue to view, rearrange, and manage upcoming tracks.",
+  "showcaseNowPlayingLyricsDesc": "Toggle synchronized lyrics view for songs or view podcast episode notes.",
+  "showcaseNowPlayingSleepTimerDesc": "Set a sleep timer to pause playback after a duration or at the end of track.",
+  "showcaseLrcTrackPickerDesc": "Search for a library track to link this LRC lyrics file to.",
+  "showcaseLyricsSaveDesc": "Save synchronized LRC timestamps to audio tags or file.",
+  "showcaseLyricsWaveformDesc": "Scrub through audio waveform to fine-tune timestamp accuracy.",
+  "showcaseLyricsLinesDesc": "Tap lines to synchronize lyrics with audio playback in real-time.",
+  "showcaseRemoteAddServerDesc": "Add new SFTP, Subsonic, or Plex remote streaming servers.",
+  "showcaseRemoteServersDesc": "Browse remote music libraries, stream audio, or download tracks offline.",
+  "showcaseRemoteServerTypeDesc": "Select your server protocol: SFTP for direct SSH file access, Subsonic, or Plex.",
+  "showcaseRemoteBrowsePathDesc": "Current remote directory path and server name.",
+  "showcaseRemoteBrowseActionsDesc": "Import remote audio files to library or view active downloads.",
+  "showcaseRemoteDownloadsDesc": "Monitor active, queued, failed, and completed remote music downloads.",
+  "showcaseRemoteImportsDesc": "Track background library sync, metadata extraction, and remote track indexing progress.",
+  "showcaseRssFeedHeaderDesc": "View podcast details, play the latest episode, or update feed metadata.",
+  "showcaseRssFeedSearchDesc": "Search through episode titles and sort by release date.",
+  "showcaseAppearanceThemeDesc": "Choose between dynamic System theme, Light mode, or Dark mode.",
+  "showcaseAppearanceLayoutDesc": "Switch between compact vertical List layout and rich Media Tile grid layout.",
+  "showcaseColorSchemeDesc": "Pick an accent palette to theme all buttons, sliders, and highlights across Ember Audio.",
+  "showcaseVisualizerStyleDesc": "Select dynamic audio visualizer render styles: Bars, Waveform, Circular spectrum, or Album Art Bars.",
+  "showcasePlaybackQualityDesc": "Set default audio bitrate and streaming format for remote playback.",
+  "showcasePlaybackBehaviorDesc": "Enable seamless playback position restore and crossfade transitions between tracks.",
+  "showcaseDownloadsQualityDesc": "Select offline audio format and bitrate quality for offline storage.",
+  "showcaseDownloadsConcurrencyDesc": "Limit parallel background download tasks to balance bandwidth and battery usage.",
+  "showcaseRssAutoCheckDesc": "Automatically scan subscribed podcast feeds for new episodes in the background.",
+  "showcaseRssAutoDownloadDesc": "Automatically download new episodes to local storage when published.",
+  "showcaseOffloadDownloadsDesc": "Automatically remove downloaded media after a period of inactivity to free local disk space.",
+  "showcaseTrashBinDesc": "Manage soft-deleted songs, restore tracks, or empty the trash bin permanently.",
+  "showcaseCrashReportingDesc": "Toggle anonymous diagnostic error telemetry and crash reporting.",
+  "showcaseMixtapeHostDesc": "Host a collaborative listening session to broadcast music and synchronize playback with friends.",
+  "showcaseMixtapeJoinDesc": "Join an active Mixtape session via a 6-digit PIN code or QR code to listen together in real-time.",
+  "showcaseEqualizerEnableDesc": "Enable or disable custom audio equalization and DSP sound processing.",
+  "showcaseEqualizerPresetsDesc": "Select from tuned sound presets like Bass Boost, Vocal, or Rock, or save your own custom preset.",
+  "showcaseEqualizerBandsDesc": "Fine-tune individual frequency sliders to shape the sound output to your preference.",
+  "showcaseScrobblingLastFmDesc": "Connect your Last.fm account to automatically log tracks you listen to and sync listening history.",
+  "showcaseScrobblingListenBrainzDesc": "Enter your ListenBrainz user token to submit open listening data and discover music insights.",
+  "resetFeatureTours": "Reset Feature Tours",
+  "resetFeatureToursSubtitle": "Re-enable in-app feature onboarding tours across all pages",
+  "featureToursResetSuccess": "Feature tours reset. They will show again on each page.",
+  "pauseEpisode": "Pause Episode",
+  "noEpisodesMatching": "No episodes matching \"{query}\"",
+  "podcastEpisodeCount": "{count, plural, =1{1 episode} other{{count} episodes}}",
+  "pullDownToRefreshFeed": "Pull down to refresh the feed",
+  "episodeDescription": "Episode description",
+  "noDescriptionAvailable": "No description available for this episode.",
+  "enableNotifications": "Enable Notifications",
+  "disableNotifications": "Disable Notifications",
+  "enableAutoDownload": "Enable Auto-download",
+  "disableAutoDownload": "Disable Auto-download",
+  "viewDescription": "View Description",
+  "viewDownloaded": "View Downloaded",
+  "viewAll": "View All",
+  "downloaded": "Downloaded",
+  "noDownloadedEpisodes": "No downloaded episodes",
+  "proUnlockedTitle": "🔥 Welcome to Ember Pro! Cloud Mixtapes unlocked.",
+  "emberPro": "EMBER PRO",
+  "emberProActivated": "All premium features are now unlocked. Jam with friends over cloud relay!",
+  "proPaywallHeadline": "Host Cloud Mixtapes\nFrom Anywhere",
+  "proPaywallSubheadline": "Jam with friends across different Wi-Fi and cellular networks with zero configuration.",
+  "proFeatureCrossNetworkRelayTitle": "Cross-Network Relay",
+  "proFeatureCrossNetworkRelayDesc": "Guests join instantly with a 6-letter room code from any network.",
+  "proFeatureSyncPlaybackTitle": "Sub-50ms Synchronized Playback",
+  "proFeatureSyncPlaybackDesc": "Powered by Cloudflare Durable Objects for zero lag queueing & voting.",
+  "proFeatureArtworkStreamingTitle": "Live Album Artwork Streaming",
+  "proFeatureArtworkStreamingDesc": "Automatically encodes and serves high-res album thumbnails to guests.",
+  "proFeatureUnlimitedFriendsTitle": "Unlimited Friends",
+  "proFeatureUnlimitedFriendsDesc": "Only the host needs Pro — all your friends join for free.",
+  "proPlanAnnual": "Annual",
+  "proPlanAnnualBadge": "BEST VALUE • SAVE 68%",
+  "proPlanMonthly": "Monthly",
+  "proPlanMonthlyBadge": "SAVE 30%",
+  "proPlanWeekly": "Weekly",
+  "proPlanWeeklySubtitle": "Flexible, cancel anytime",
+  "proConnectingToStore": "Connecting to store... (Configure StoreKit IAP in App Store Connect)",
+  "proContinueButton": "Continue with Ember Pro",
+  "restorePurchases": "Restore Purchases",
+  "notNow": "Not Now",
+  "proSubscriptionDisclaimer": "Subscription auto-renews. Cancel anytime in Apple App Store or Google Play Settings.",
+  "termsOfUseEula": "Terms of Use (EULA)",
+  "cloudRelayServer": "Cloud Relay Server",
+  "cloudRelayServerNotice": "The official relay (api.emberaud.io) requires an Ember Pro subscription. If you cloned the repo and deployed your own server on Cloudflare or a VPS, enter your server domain here to host for free at your own expense.",
+  "customServerDomain": "Custom Server Domain",
+  "customServerDomainHint": "e.g. mixtape.yourdomain.com",
+  "resetToDefault": "Reset to Default",
+  "mixtapeSessions": "Mixtape Sessions",
+  "collaborativeListening": "Collaborative Listening",
+  "collaborativeListeningSubtitle": "Jam together over cloud or local Wi-Fi with zero accounts required.",
+  "startMixtape": "Start a Mixtape",
+  "startMixtapeSubtitle": "Host music playback and let friends queue & vote on tracks",
+  "hostDisplayName": "Host Display Name",
+  "hostDisplayNameHint": "e.g. Alex",
+  "cloud": "Cloud",
+  "selfHostedBadge": "SELF-HOSTED",
+  "localWiFi": "Local Wi-Fi",
+  "startMixtapeButton": "Start Mixtape",
+  "joinMixtape": "Join a Mixtape",
+  "joinMixtapeSubtitle": "Connect to a nearby session or enter a PIN",
+  "findAndJoinSessions": "Find & Join Sessions",
+  "addedToMixtapeTrack": "Added to Mixtape: {title}",
+  "typeAboveToSearchHost": "Type above to search the host library",
+  "noTracksFoundMatching": "No tracks found matching \"{query}\"",
+  "changeYourNickname": "Change Your Nickname",
+  "nickname": "Nickname",
+  "enterYourNickname": "Enter your nickname",
+  "mixtapeSession": "Mixtape Session",
+  "notConnectedToMixtape": "Not connected to a Mixtape session",
+  "hostMixtapeTitle": "{nickname}'s Mixtape",
+  "searchHostLibraryAndAdd": "Search Host Library & Add Songs",
+  "nowPlayingOnHost": "NOW PLAYING ON HOST",
+  "noTrackPlaying": "No Track Playing",
+  "waitingForHostMusic": "Waiting for host to play music...",
+  "yourIdentity": "YOUR IDENTITY",
+  "nameLockedByHost": "Name locked by host",
+  "locked": "Locked",
+  "rename": "Rename",
+  "lockedByHost": "Locked by host",
+  "participantsHeaderCount": "PARTICIPANTS ({count})",
+  "youBadge": "You",
+  "hostBadge": "Host",
+  "renameYourself": "Rename yourself",
+  "leaveMixtape": "Leave Mixtape",
+  "manageGuest": "Manage Guest",
+  "guestNickname": "Guest Nickname",
+  "enterNewNickname": "Enter new nickname",
+  "lockName": "Lock Name",
+  "preventGuestRenaming": "Prevent guest from renaming themselves",
+  "mixtapeHost": "Mixtape Host",
+  "noActiveHostSession": "No active host session",
+  "cloudHostingBadge": "CLOUD HOSTING",
+  "hostingBadge": "HOSTING",
+  "roomCodeHeader": "ROOM CODE",
+  "roomPinHeader": "ROOM PIN",
+  "copyCode": "Copy Code",
+  "copyPin": "Copy PIN",
+  "roomCodeCopied": "Room code copied to clipboard",
+  "roomPinCopied": "Room PIN copied to clipboard",
+  "scanToJoinCloud": "Scan or open the link from anywhere to join",
+  "scanToJoinLocal": "Scan with Ember Audio to join the session",
+  "directJoinLink": "Direct Join Link",
+  "webCompanion": "Web Companion",
+  "copyLink": "Copy Link",
+  "joinLinkCopied": "Join link copied",
+  "sessionPermissions": "SESSION PERMISSIONS",
+  "guestPlaybackControls": "Guest playback controls",
+  "allowGuestsToControlPlayback": "Allow guests to pause, play, and skip songs",
+  "queueReordering": "Queue reordering",
+  "allowGuestsToReorderQueue": "Allow guests to change the play order",
+  "guestTrackSubmissions": "Guest track submissions",
+  "allowGuestsToSubmitTracks": "Allow guests to search and add songs",
+  "nameLocked": "Name locked",
+  "unlockGuestName": "Unlock guest name",
+  "lockGuestName": "Lock guest name",
+  "renameGuest": "Rename guest",
+  "removeParticipant": "Remove Participant",
+  "endMixtapeSession": "End Mixtape Session",
+  "invalidMixtapeQrCode": "Invalid Mixtape QR Code",
+  "cloudCodeTab": "Cloud Code",
+  "nearbyWifiTab": "Nearby Wi-Fi",
+  "manualIpTab": "Manual IP",
+  "yourNicknameOptional": "Your Nickname (Optional)",
+  "nicknameNatoHint": "Defaults to NATO letter (e.g. Alfa)",
+  "scanQrCodeToJoin": "Scan QR Code to Join",
+  "cloudRoomCodeHeader": "CLOUD ROOM CODE",
+  "enterRoomCodePrompt": "Enter the 6-letter room code provided by the host.",
+  "sixLetterRoomCode": "6-Letter Room Code",
+  "pleaseEnterValidRoomCode": "Please enter a valid 6-letter room code",
+  "joinCloudMixtape": "Join Cloud Mixtape",
+  "scanningLocalWifiForMixtapes": "Scanning local Wi-Fi for Mixtapes...",
+  "foundSessionsHeader": "FOUND SESSIONS",
+  "directWifiHeader": "DIRECT WI-FI CONNECTION",
+  "hostIpAddress": "Host IP Address",
+  "hostIpHint": "e.g. 192.168.1.45",
+  "fourDigitRoomPin": "4-Digit Room PIN",
+  "roomPinHint": "e.g. 7842",
+  "pleaseEnterHostIpAndPin": "Please enter Host IP and PIN",
+  "connectToSession": "Connect to Session",
+  "mixtapeLive": "Mixtape Live",
+  "mixtapeActive": "Mixtape Active",
+  "mixtape": "Mixtape",
+  "addedByParticipant": "Added by {nickname}",
+  "replay10s": "Replay 10s",
+  "forward10s": "Forward 10s",
+  "noTracksInLibrary": "No tracks in library",
+  "importSomeMusicFirst": "Import some music first",
+  "noTracksMatchingQuery": "No tracks match \"{query}\"",
+  "cannotPlayWithoutInternet": "Cannot play \"{title}\" without an internet connection.",
+  "viewTracks": "View tracks",
+  "inLibrary": "In library",
+  "statusPlayed": "Played",
+  "versionWithBuild": "Version {version} ({build})",
+  "versionWithoutBuild": "Version {version}",
+  "madeWithLove": "Made with ❤️ by humans.",
+  "searchSongsArtistsAlbumsHint": "Search songs, artists, albums...",
+  "join": "Join",
+  "privacyPolicy": "Privacy Policy",
+  "mixtapeConnectedSelfHostedRelay": "Connected to your self-hosted relay at {host}.",
+  "mixtapeCloudGuestsInfo": "Guests can join from cellular data or any Wi-Fi using a 6-letter room code.",
+  "mixtapeLocalWifiGuestsInfo": "Guests must be on the same local Wi-Fi network.",
+  "mixtapeCustomRelayStatus": "Relay: {host} (Custom Free)",
+  "mixtapeOfficialRelayStatus": "Relay: api.emberaud.io (Official)",
+  "sleepTimer": "Sleep Timer",
+  "sleepTimerTurnOff": "Turn Off Timer",
+  "sleepTimerEndOfTrack": "End of current track",
+  "sleepTimerEndOfEpisode": "End of current episode",
+  "sleepTimerFadeOut": "Fade out audio",
+  "sleepTimerFadeOutDesc": "Gradually lowers volume over the final 30 seconds",
+  "sleepTimerCustom": "Custom time",
+  "sleepTimerAdd5Min": "+5 min",
+  "sleepTimerAdd15Min": "+15 min",
+  "sleepTimerCancelled": "Sleep timer turned off",
+  "sleepTimerSetFor": "Sleep timer set for {time}",
+  "sleepTimerActive": "Sleep Timer: {time}",
+  "sleepTimerMinutes": "{count, plural, =1{1 minute} other{{count} minutes}}",
+  "equalizer": "Equalizer",
+  "equalizerEnable": "Enable Equalizer",
+  "equalizerDescription": "Adjust 10-band frequency response and tone controls",
+  "equalizerPresets": "Presets",
+  "equalizerPreset": "Preset",
+  "equalizerReset": "Reset",
+  "equalizerSavePreset": "Save Preset",
+  "equalizerPresetName": "Preset Name",
+  "equalizerDeletePreset": "Delete Preset",
+  "equalizerCustom": "Custom",
+  "equalizerBassBoost": "Bass Boost",
+  "equalizerTrebleBoost": "Treble",
+  "equalizerPresetFlat": "Flat",
+  "equalizerPresetAcoustic": "Acoustic",
+  "equalizerPresetBassBooster": "Bass Booster",
+  "equalizerPresetBassReducer": "Bass Reducer",
+  "equalizerPresetClassical": "Classical",
+  "equalizerPresetElectronic": "Electronic",
+  "equalizerPresetHipHop": "Hip-Hop",
+  "equalizerPresetPop": "Pop",
+  "equalizerPresetRock": "Rock",
+  "equalizerPresetVocalBoost": "Vocal Boost",
+  "equalizerPresetSaved": "Preset \"{name}\" saved",
+  "equalizerPresetDeleted": "Preset \"{name}\" deleted",
+  "favorites": "Favorites",
+  "favorite": "Favorite",
+  "addToFavorites": "Add to Favorites",
+  "removeFromFavorites": "Remove from Favorites",
+  "addedToFavorites": "Added to Favorites",
+  "removedFromFavorites": "Removed from Favorites",
+  "favoritesDescription": "Your favorite tracks",
+  "noFavoritesYet": "No favorites yet",
+  "noFavoritesYetDesc": "Tap the heart icon on any song to save it to your favorites",
+  "audioOutput": "Audio Output",
+  "wirelessAudio": "Wireless Audio",
+  "standardAudioOutput": "Built-in / Wired Output",
+  "speaker": "Speaker",
+  "headphones": "Headphones",
+  "bluetooth": "Bluetooth",
+  "airPlay": "AirPlay",
+  "castAudio": "Cast / Wireless Audio",
+  "connectedTo": "Connected to {device}",
+  "airPlayOrBluetooth": "AirPlay & Bluetooth",
+  "switchAudioDevice": "Switch Audio Device",
+  "activeRoute": "Active",
+  "offlineOnlyWhenNoWifi": "Only Play Downloaded Content Off Wi-Fi / Airplane Mode",
+  "offlineOnlyWhenNoWifiDesc": "Prevents streaming remote files when in Airplane Mode or disconnected from Wi-Fi.",
+  "trackNotDownloadedForOfflinePlayback": "Track not downloaded for offline playback.",
+  "scrobbling": "Scrobbling",
+  "enableLastFm": "Enable Last.fm",
+  "enableListenBrainz": "Enable ListenBrainz",
+  "lastFm": "Last.fm",
+  "lastFmAccount": "Last.fm Account",
+  "lastFmCredentialsNotice": "Your credentials are only shared with Last.fm and are never shared with anyone else.",
+  "listenBrainz": "ListenBrainz",
+  "listenBrainzAccount": "ListenBrainz Account",
+  "listenBrainzCredentialsNotice": "Your token is only shared with ListenBrainz and is never shared with anyone else.",
+  "logInToScrobble": "Log in to scrobble your music history",
+  "enterUserToken": "Enter user token from ListenBrainz profile",
+  "authenticatedAs": "Connected as {username}",
+  "notConnected": "Not connected",
+  "connect": "Connect",
+  "userToken": "User Token",
+  "scrobblePodcasts": "Scrobble Podcasts",
+  "scrobblePodcastsDesc": "Submit playback history for podcast episodes",
+  "scrobbleWifiOnly": "Only Scrobble on Wi-Fi",
+  "scrobbleWifiOnlyDesc": "Queue scrobbles while on cellular and submit when connected to Wi-Fi",
+  "pendingScrobbles": "Pending Scrobbles",
+  "pendingScrobblesCount": "{count, plural, =0{No pending scrobbles} =1{1 pending scrobble} other{{count} pending scrobbles}}",
+  "offlineQueueSyncDesc": "Offline scrobbles sync automatically when reconnected",
+  "flushScrobblesNow": "Sync Now",
+  "scrobblesFlushed": "{count, plural, =0{No pending scrobbles to sync} =1{Synced 1 scrobble} other{Synced {count} scrobbles}}",
+  "exportDiagnosticReport": "Export Diagnostic Report",
+  "exportDiagnosticReportSubtitle": "Generate and share an anonymized report for troubleshooting",
+  "termsOfUseSubtitle": "Apple Standard EULA (App Store distribution; source is AGPL-3.0)",
+  "viewOnline": "View Online",
+  "offload": "Offload",
+  "trackOffloaded": "Offloaded \"{title}\"",
+  "offloadedTracksCount": "{count, plural, =1{Offloaded 1 track} other{Offloaded {count} tracks}}",
+  "offloadingTracksCount": "{count, plural, =1{Offloading 1 track...} other{Offloading {count} tracks...}}",
+  "downloadNotifications": "Download Notifications",
+  "downloadNotificationsDesc": "Show download progress outside the app",
+  "downloadNotificationStyle": "Download Progress Display",
+  "downloadNotificationStyleDesc": "Choose how download progress is displayed outside the app",
+  "downloadNotificationStyleNotifications": "Notifications",
+  "downloadNotificationStyleLiveActivities": "Live Activities",
+  "libraryGrouping": "Library Grouping",
+  "libraryGroupingSubtitle": "Group artists in the library by track artist or album artist",
+  "libraryGroupArtist": "Artist",
+  "libraryGroupAlbumArtist": "Album Artist",
+  "tracksRemainingSubtitle": "{count, plural, =1{1 left ({duration} left)} other{{count} left ({duration} left)}}",
+  "libraryGroupAlbum": "Album",
+  "offlineOnlyDuration": "Keep Enabled For",
+  "offlineOnlyDurationUntilTurnedOff": "Until turned off",
+  "offlineOnlyDurationUntilTurnedOffDesc": "Remains active until you turn this setting off.",
+  "offlineOnlyDuration30Min": "30 minutes",
+  "offlineOnlyDuration1Hour": "1 hour",
+  "offlineOnlyDuration2Hours": "2 hours",
+  "offlineOnlyDuration4Hours": "4 hours",
+  "offlineOnlyDuration8Hours": "8 hours",
+  "offlineOnlyDuration12Hours": "12 hours",
+  "offlineOnlyDuration24Hours": "24 hours",
+  "offlineOnlyTurnsOffAt": "Automatically turns off at {time}.",
+  "offlineOnlyTurnsOffTomorrowAt": "Automatically turns off tomorrow at {time}.",
+  "downloadAllTracks": "Download all tracks",
+  "mixtapeQueueDialogTitle": "Mixtape Queue",
+  "mixtapeQueueDialogMessage": "You currently have {count, plural, =1{1 upcoming track} other{{count} upcoming tracks}} in your queue. Would you like to start a new queue or use your current queue for this Mixtape session?",
+  "startNewQueue": "Start New Queue",
+  "useCurrentQueue": "Use Current Queue",
+  "enterRoomPinPrompt": "Enter the 4-digit PIN shown on the host device to join {sessionName}.",
+  "confirmExternalHostTitle": "Connect to Host?",
+  "confirmExternalHostMessage": "This QR code points to {host}. Only join Mixtape sessions hosted by people you trust.",
+  "hideFromMixtapeSearch": "Hide from Mixtape Search",
+  "unhideFromMixtapeSearch": "Unhide from Mixtape Search",
+  "hiddenFromMixtapeSearch": "Hidden from Mixtape search",
+  "unhiddenFromMixtapeSearch": "Visible in Mixtape search",
+  "mixtapeLocalIdleKeepOpenHint": "Keep Ember open or start playing a track so guests on Wi-Fi can stay connected and search.",
+  "keepScreenOn": "Keep Screen On",
+  "keepScreenOnWhileHostingSubtitle": "Prevent the display from auto-locking during this Mixtape session",
+  "keepScreenOnDefaultSubtitle": "Automatically keep the screen awake while hosting a Mixtape",
+  "mixtapeSectionGuestSearch": "Guest Search & Content",
+  "mixtapeSectionHostingDefaults": "Hosting Defaults",
+  "mixtapeSectionDefaultPermissions": "Default Session Permissions",
+  "mixtapeSectionSessionLimits": "Session Limits",
+  "mixtapeSectionNetworkRelay": "Network & Relay",
+  "mixtapeHiddenItemsTitle": "Hidden from Mixtape Search",
+  "mixtapeHiddenItemsCount": "{count} hidden",
+  "mixtapeHiddenItemsNone": "None",
+  "mixtapeHiddenItemsEmpty": "No tracks, albums, or artists are hidden from Mixtape guest search.",
+  "mixtapeUnhideAll": "Unhide All",
+  "mixtapeUnhideAllConfirm": "Make all hidden tracks, albums, and artists visible in guest Mixtape searches again?",
+  "mixtapeHideExplicit": "Hide Explicit Tracks",
+  "mixtapeHideExplicitSubtitle": "Exclude explicit tracks from guest Mixtape searches and requests",
+  "mixtapeDefaultHostNickname": "Default Host Nickname",
+  "mixtapeDefaultHostingMode": "Default Hosting Mode",
+  "mixtapeQueueStartBehavior": "Queue Behavior on Start",
+  "mixtapeQueueBehaviorAsk": "Ask every time",
+  "mixtapeQueueBehaviorStartNew": "Always start new queue",
+  "mixtapeQueueBehaviorUseCurrent": "Always use current queue",
+  "guestTrackRemoval": "Guest Track Removal",
+  "allowGuestsToRemoveTracks": "Allow guests to remove any track from the queue",
+  "lockGuestNicknamesByDefault": "Lock Guest Nicknames by Default",
+  "lockGuestNicknamesByDefaultSubtitle": "Keep assigned guest nicknames locked unless unlocked by host",
+  "mixtapeMaxGuests": "Max Guests",
+  "mixtapeMaxQueueLength": "Max Queue Length",
+  "mixtapeLocalServerPort": "Local Wi-Fi Server Port",
+  "mixtapeLocalServerPortHint": "1024 – 65535 (default 8080)",
+  "mixtapeInvalidPortRange": "Enter a port between 1024 and 65535.",
+  "screenOrientation": "Screen orientation",
+  "orientationSystem": "Automatic",
+  "orientationSystemSubtitle": "Follow device rotation.",
+  "orientationPortrait": "Portrait",
+  "orientationPortraitSubtitle": "Lock the app in vertical orientation.",
+  "orientationLandscape": "Landscape",
+  "orientationLandscapeSubtitle": "Lock the app in horizontal orientation.",
+  "showcaseAppearanceOrientationDesc": "Choose whether the app rotates automatically or stays locked in portrait or landscape mode.",
+  "sourceCodeAndLicenseTitle": "Source Code & License (AGPL-3.0)",
+  "sourceCodeAndLicenseSubtitle": "Free software under GNU AGPL-3.0 · View source on GitHub",
+  "showcaseSourceCodeDesc": "View Ember Audio's public source code repository and GNU AGPL-3.0 license.",
+  "aboutLicenseTitle": "License & Source Code",
+  "aboutLicenseBody": "Copyright © 2026 Morning Light Development LLC.\nEmber Audio is free software licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later), with Section 7 exceptions for app store distribution and platform SDKs. You may convey and modify it under AGPL-3.0. This program comes with ABSOLUTELY NO WARRANTY.",
+  "aboutMediaEngineCreditsBody": "Audio playback dynamically links FFmpeg (GNU LGPL-3.0+) and libmpv (GNU LGPL-2.1+) via media_kit_libs_audio. Open Source Licenses below contains the full AGPL-3.0, LGPL-3.0, LGPL-2.1, and third-party notices.",
+  "sourceCodeGithub": "Source Code (GitHub)",
+  "licenseAgplLabel": "License (AGPL-3.0)",
+  "downloadStorageLimit": "Download Storage Limit",
+  "downloadStorageLimitDesc": "Maximum storage for downloaded audio. At least 500 MB of device space is always kept free.",
+  "downloadStorageLimitUnlimited": "Unlimited",
+  "downloadStorageLimitGb": "{gb} GB",
+  "downloadStorageUsage": "Using {used}",
+  "downloadStorageUsageOfLimit": "Using {used} of {limit}",
+  "showcaseDownloadsStorageLimitDesc": "Cap how much local storage downloaded tracks and podcasts can use. At least 500 MB of device space is always kept free.",
+  "collapsePlayer": "Collapse player",
+  "buffering": "Buffering",
+  "playbackPosition": "Playback position",
+  "clear": "Clear",
+  "done": "Done",
+  "edit": "Edit",
+  "zoomIn": "Zoom in",
+  "zoomOut": "Zoom out",
+  "switchToVisualizer": "Switch to visualizer",
+  "switchToArtwork": "Switch to artwork",
+  "shuffleOn": "Shuffle: On",
+  "shuffleOff": "Shuffle: Off",
+  "repeatOff": "Repeat: Off",
+  "repeatAll": "Repeat: All",
+  "repeatOne": "Repeat: One",
+  "playbackStatusPlaying": "Playing",
+  "playbackStatusPaused": "Paused",
+  "serverName": "Server name",
+  "fieldRequired": "{field} is required",
+  "invalidPortRange": "Enter a valid port (1–65535)",
+  "invalidServerUrlScheme": "URL must start with http:// or https://",
+  "showPassword": "Show password",
+  "hidePassword": "Hide password",
+  "showFrontCover": "Show front cover",
+  "showBackCover": "Show back cover",
+  "importProcessingFilesProgress": "Processing {current} of {total} files ({percent}%)",
+  "importProcessingLibraryFiles": "Processing library files...",
+  "getStarted": "Get Started",
+  "proPlansLoadFailed": "Subscription plans could not be loaded from the store. Please try again.",
+  "proRateWeekly": "week at {price}",
+  "proRateMonthly": "month at {price}",
+  "proRateAnnual": "year at {price}",
+  "proAutoRenewalTermsApple": "Payment will be charged to your App Store account at confirmation of purchase. Subscription automatically renews each {rate} until you cancel anytime in App Store Account Settings at least 24 hours before the end of the current period. You can manage or cancel your subscription anytime in your Apple ID account settings. By tapping Continue, you agree to this auto-renewal, our Terms of Use (EULA), and Privacy Policy.",
+  "proAutoRenewalTermsGoogle": "Payment will be charged to your Google Play account at confirmation of purchase. Subscription automatically renews each {rate} until you cancel anytime in Google Play Subscriptions before the end of the current period. Ember Audio source code is licensed under GNU AGPL-3.0; your subscription unlocks the hosted Cloud Mixtape relay.",
+  "loading": "Loading",
+  "rssPreferSkipRewindControls": "Prefer 10-second skip & rewind controls",
+  "rssPreferSkipRewindControlsDesc": "Show 10-second skip forward and rewind buttons instead of previous and next on the lock screen and media center",
+  "showcaseRssPreferSkipRewindDesc": "Show 10-second rewind and skip forward controls instead of previous and next on the lock screen and media center when playing podcast episodes."
+}

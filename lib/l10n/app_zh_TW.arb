@@ -1,0 +1,1275 @@
+{
+  "@@locale": "zh_TW",
+  "appTitle": "Ember",
+  "navLibrary": "媒體庫",
+  "tabMusic": "音樂",
+  "tabRssFeeds": "RSS 訂閱",
+  "navSearch": "搜尋",
+  "navPlaylists": "播放清單",
+  "navRemote": "遠端",
+  "navSettings": "設定",
+  "nowPlaying": "正在播放",
+  "play": "播放",
+  "pause": "暫停",
+  "skipNext": "下一首",
+  "skipPrevious": "上一首",
+  "shuffle": "隨機播放",
+  "repeat": "重複播放",
+  "queue": "播放佇列",
+  "emptyLibrary": "尚無曲目。請匯入媒體或從遠端伺服器下載。",
+  "importMedia": "匯入媒體",
+  "scanLibrary": "掃描媒體庫",
+  "unknownArtist": "未知演出者",
+  "unknownAlbum": "未知專輯",
+  "unknownTitle": "未知曲目",
+  "artists": "演出者",
+  "appearsOn": "參與作品",
+  "albums": "專輯",
+  "songs": "歌曲",
+  "artistCount": "{count, plural, other{{count} 位演出者}}",
+  "@artistCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "albumCount": "{count, plural, other{{count} 張專輯}}",
+  "@albumCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "songCount": "{count, plural, other{{count} 首歌曲}}",
+  "@songCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "createPlaylist": "建立播放清單",
+  "generateMoodPlaylist": "產生根據心情的播放清單",
+  "importRemotePlaylist": "從伺服器匯入",
+  "selectServer": "選取伺服器",
+  "noRemotePlaylistsFound": "在此伺服器上找不到播放清單。",
+  "noRemoteServersConfigured": "尚未設定遠端伺服器。",
+  "configureServerInRemote": "請在「遠端」標籤頁中新增伺服器以匯入播放清單。",
+  "importPlaylist": "匯入播放清單",
+  "importingPlaylist": "正在匯入播放清單...",
+  "importedPlaylistSuccess": "已匯入播放清單「{name}」（{count, plural, other{{count} 首曲目}}）",
+  "@importedPlaylistSuccess": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "selectMood": "選擇心情",
+  "regeneratePlaylist": "重新產生播放清單",
+  "renamePlaylist": "重新命名播放清單",
+  "deletePlaylist": "刪除播放清單",
+  "playlistName": "播放清單名稱",
+  "addToPlaylist": "新增至播放清單",
+  "removeFromPlaylist": "從播放清單移除",
+  "emptyPlaylist": "此播放清單為空。",
+  "remoteServers": "遠端伺服器",
+  "addServer": "新增伺服器",
+  "serverType": "伺服器類型",
+  "token": "權標 (Token)",
+  "editServer": "編輯伺服器",
+  "host": "主機",
+  "port": "通訊埠",
+  "username": "使用者名稱",
+  "password": "密碼",
+  "remoteRoot": "遠端根目錄",
+  "testConnection": "測試連線",
+  "connectionSuccess": "連線成功",
+  "connectionFailed": "連線失敗",
+  "browse": "瀏覽",
+  "download": "下載",
+  "downloads": "下載項目",
+  "cancel": "取消",
+  "save": "儲存",
+  "delete": "刪除",
+  "retry": "重試",
+  "visualizer": "音樂視覺化",
+  "visualizerBars": "柱狀圖",
+  "visualizerWaveform": "波形圖",
+  "visualizerCircular": "環形",
+  "visualizerAlbumArtBars": "專輯封面柱狀圖",
+  "themeLight": "淺色",
+  "themeDark": "深色",
+  "themeSystem": "系統預設",
+  "language": "語言",
+  "appearance": "外觀",
+  "colorScheme": "色彩設定",
+  "playback": "播放設定",
+  "streamingQuality": "串流品質",
+  "downloadQuality": "下載品質",
+  "audioQualityLow": "低 (96 kbps)",
+  "audioQualityMedium": "中 (160 kbps)",
+  "audioQualityHigh": "高 (320 kbps)",
+  "audioQualityLossless": "無損",
+  "errorGeneric": "發生錯誤",
+  "confirmDelete": "確定要刪除此項目嗎？",
+  "noServers": "未設定伺服器。",
+  "downloadQueued": "已加入下載佇列",
+  "downloadComplete": "下載完成",
+  "downloadFailed": "下載失敗",
+  "search": "搜尋",
+  "tracks": "曲目",
+  "settings": "設定",
+  "resumePlayback": "恢復播放",
+  "crossfade": "淡入淡出",
+  "normalizeVolume": "音量標準化",
+  "normalizeVolumeSubtitle": "為所有曲目設定相同的音量級別",
+  "volumeLevel": "音量級別",
+  "volumeLevelQuiet": "柔和 (-19 LUFS)",
+  "volumeLevelQuietDesc": "最大動態範圍；適合安靜環境",
+  "volumeLevelNormal": "標準 (-14 LUFS)",
+  "volumeLevelNormalDesc": "標準；動態範圍與音量均衡",
+  "volumeLevelLoud": "大聲 (-11 LUFS)",
+  "volumeLevelLoudDesc": "較高音量配備峰值限制器；適合吵雜環境",
+  "autoRegenerateMoodPlaylists": "自動重新產生心情播放清單",
+  "downloadOverWifiOnly": "僅限 Wi-Fi 下載",
+  "downloadOverWifiOnlyDesc": "僅在連線至 Wi-Fi 時執行背景下載與更新檢查",
+  "maxConcurrentDownloads": "同時下載數量限制",
+  "hideIncompatibleFiles": "隱藏不相容的檔案",
+  "hideIncompatibleFilesSubtitle": "在遠端瀏覽器中過濾應用程式無法播放的檔案",
+  "incompatibleFile": "不相容的檔案",
+  "libraryAndPerformance": "媒體庫與效能",
+  "regenerateArtworkThumbnails": "重新產生封面縮圖",
+  "regenerateThumbnailsSubtitle": "為所有曲目產生最佳化的小 (128x128)、中 (512x512) 與大 (2048x2048) 縮圖",
+  "regeneratingThumbnails": "正在背景重新產生封面縮圖...",
+  "regeneratedThumbnailsCount": "{count, plural, other{已為 {count} 首曲目重新產生縮圖}}",
+  "@regeneratedThumbnailsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "downloadingTab": "下載中 ({count})",
+  "@downloadingTab": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "queuedTab": "排隊中 ({count})",
+  "@queuedTab": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "completedTab": "已完成 ({count})",
+  "@completedTab": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "clearDownloadCache": "清除下載快取",
+  "clearDownloadCacheSubtitle": "從資料庫刪除所有已完成的下載紀錄",
+  "downloadCacheCleared": "已清除下載快取",
+  "queuedTracksCount": "{count, plural, other{已將 {count} 首曲目加入佇列}}",
+  "@queuedTracksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deleteTracks": "刪除曲目",
+  "confirmDeleteTracksCount": "{count, plural, other{確定要從磁碟永久刪除這 {count} 首曲目嗎？}}",
+  "@confirmDeleteTracksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "editTags": "編輯標籤",
+  "musicBrainzInfo": "MusicBrainz 資訊",
+  "toggleFilter": "切换过滤器",
+  "searchSongHint": "搜尋歌曲...",
+  "genres": "流派",
+  "noTracksMatchFilter": "沒有符合篩選條件的曲目",
+  "discNumber": "光碟 {number}",
+  "@discNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "options": "选项",
+  "trackInfo": "曲目資訊",
+  "musicBrainzEnterArtistAlbum": "請輸入演出者與專輯名稱，以便從 MusicBrainz 自動填入。",
+  "musicBrainzNoReleaseFound": "在 MusicBrainz 找不到「{artist} - {album}」的發行資訊。",
+  "@musicBrainzNoReleaseFound": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      },
+      "album": {
+        "type": "String"
+      }
+    }
+  },
+  "selectRelease": "選擇發行版本",
+  "tracksCount": "{count, plural, other{{count} 首曲目}}",
+  "@tracksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "musicBrainzNoTracksFound": "在 MusicBrainz 找不到「{artist} - {album}」的曲目資訊。",
+  "@musicBrainzNoTracksFound": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      },
+      "album": {
+        "type": "String"
+      }
+    }
+  },
+  "musicBrainzAutoFilledCount": "{count, plural, other{已從 MusicBrainz 自動填入中繼資料（比對到 {count} 首曲目）}}",
+  "@musicBrainzAutoFilledCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "musicBrainzConnectionError": "無法連線至 MusicBrainz，請檢查網路連線。",
+  "musicBrainzFetchFailed": "取得 MusicBrainz 資料失敗：{error}",
+  "@musicBrainzFetchFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "editTrackTags": "編輯曲目標籤",
+  "editTagsCount": "{count, plural, other{編輯標籤（{count} 首曲目）}}",
+  "@editTagsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "autoFill": "自動填入",
+  "title": "標題",
+  "titleCannotBeEditedMulti": "無法同時編輯多首曲目的標題",
+  "artist": "演出者",
+  "album": "專輯",
+  "trackNumberLabel": "音軌編號",
+  "notApplicableMultiSelect": "複選時不適用",
+  "discNumberLabel": "光碟編號",
+  "genre": "流派",
+  "explicitContent": "含有成人內容 (Explicit)",
+  "updatedTagsCount": "{count, plural, other{已更新 {count} 首曲目的標籤}}",
+  "@updatedTagsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "addToQueue": "新增至佇列",
+  "addedToQueue": "已將「{title}」新增至佇列",
+  "@addedToQueue": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "hide": "隱藏",
+  "trackHidden": "已隱藏「{title}」",
+  "@trackHidden": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "reorder": "重新排序",
+  "goToAlbum": "前往專輯",
+  "goToArtist": "前往演出者",
+  "saveToLibrary": "儲存至媒體庫",
+  "close": "關閉",
+  "countryLabel": "國家/地區：{country}",
+  "@countryLabel": {
+    "placeholders": {
+      "country": {
+        "type": "String"
+      }
+    }
+  },
+  "noMusicBrainzData": "找不到 MusicBrainz 資料。",
+  "artistInfo": "演出者資訊",
+  "albumInfo": "專輯資訊",
+  "lengthLabel": "長度：{length}",
+  "@lengthLabel": {
+    "placeholders": {
+      "length": {
+        "type": "String"
+      }
+    }
+  },
+  "releasedLabel": "發行日期：{date}",
+  "@releasedLabel": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "enqueuedFilesCount": "{count, plural, other{已將 {count} 個檔案加入下載佇列}}",
+  "@enqueuedFilesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "disconnect": "中斷連線",
+  "confirmDisconnectServer": "確定要與此遠端伺服器中斷連線嗎？",
+  "filePickerTimeout": "選擇檔案逾時或無法存取檔案。請確認檔案已儲存在裝置的本機路徑。",
+  "filePickerInaccessible": "無法存取所選檔案。請確認檔案已儲存在裝置的本機路徑。",
+  "importingFilesSkipped": "{count, plural, other{正在匯入 {count} 個檔案（已跳過 {skipped} 個無法存取的檔案）}}",
+  "@importingFilesSkipped": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "skipped": {
+        "type": "int"
+      }
+    }
+  },
+  "importingFiles": "{count, plural, other{正在匯入 {count} 個檔案...}}",
+  "@importingFiles": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "filePickerError": "檔案選擇器錯誤：{error}",
+  "@filePickerError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "importingMusic": "正在匯入音樂",
+  "selectedCount": "已選擇 {count} 項",
+  "@selectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deselectAll": "取消全選",
+  "selectAll": "全選",
+  "trash": "垃圾桶",
+  "queueIsEmpty": "播放佇列為空",
+  "playNext": "下一首播放",
+  "playingNextTrack": "下一首播放：{title}",
+  "@playingNextTrack": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "uploadImage": "上傳圖片",
+  "removeImage": "移除圖片",
+  "playlistImageUploaded": "成功上傳播放清單圖片",
+  "failedToUploadImage": "上傳圖片失敗：{error}",
+  "@failedToUploadImage": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "playlistImageRemoved": "已移除播放清單圖片",
+  "failedToRemoveImage": "移除圖片失敗：{error}",
+  "@failedToRemoveImage": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "coverImage": "封面圖片",
+  "remove": "移除",
+  "containerBgImage": "容器背景圖片",
+  "reorderPlaylist": "調整播放清單順序",
+  "noTracksInPlaylist": "播放清單內沒有曲目",
+  "addedTracksToPlaylist": "已將 {count} 首曲目新增至「{name}」",
+  "@addedTracksToPlaylist": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "noActiveDownloads": "沒有進行中的下載",
+  "noQueuedDownloads": "沒有排隊中的下載",
+  "waitingInQueue": "正在佇列中等待...",
+  "noCompletedDownloads": "沒有已完成的下載",
+  "completedTapToPlay": "已完成 · 輕觸播放",
+  "playingFile": "正在播放 {fileName}",
+  "@playingFile": {
+    "placeholders": {
+      "fileName": {
+        "type": "String"
+      }
+    }
+  },
+  "songFileNotFound": "媒體庫中找不到歌曲檔案",
+  "importingMedia": "正在匯入媒體...",
+  "importFiles": "匯入檔案",
+  "queuedTracks": "已將 {count} 首曲目加入佇列",
+  "@queuedTracks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trashedTracks": "已將 {count} 首曲目移至垃圾桶",
+  "@trashedTracks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deletedTracksFromDisk": "已從磁碟刪除 {count} 首曲目",
+  "@deletedTracksFromDisk": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchArtistHint": "搜尋演出者...",
+  "noArtistsMatchFilter": "沒有符合篩選條件的演出者",
+  "noAlbumsMatchFilter": "沒有符合篩選條件的專輯",
+  "editArtistInfo": "編輯演出者資訊",
+  "biography": "個人簡介",
+  "profilePicture": "個人照片",
+  "change": "變更",
+  "setCover": "设置封面",
+  "setBackground": "设置背景",
+  "suggestedBandcampSquare": "建議的 Bandcamp 照片（正方形優先）",
+  "suggestedBandcampRect": "建議的 Bandcamp 照片（長方形優先）",
+  "artistImageUploaded": "已成功為 {artist} 上傳圖片",
+  "@artistImageUploaded": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      }
+    }
+  },
+  "artistImageRemoved": "已移除 {artist} 的圖片",
+  "@artistImageRemoved": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      }
+    }
+  },
+  "queueArtist": "將演出者的所有曲目新增至佇列",
+  "uploadArtistImage": "上傳演出者圖片",
+  "removeArtistImage": "移除演出者圖片",
+  "changeLinkedWebsite": "變更連結網站",
+  "linkArtistWebsite": "連結演出者網站",
+  "refreshArtistInfo": "重新整理演出者資訊",
+  "select": "選擇",
+  "trashTracks": "將曲目移至垃圾桶",
+  "linkArtistTitle": "連結 {artist}",
+  "@linkArtistTitle": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      }
+    }
+  },
+  "linkArtistPrompt": "請輸入 MusicBrainz URL/MBID 或 Bandcamp URL 以連結此演出者：",
+  "urlOrMbidLabel": "URL 或 MBID",
+  "urlOrMbidHint": "https://musicbrainz.org/artist/... 或 MBID 或 Bandcamp URL",
+  "linkingArtistInfo": "正在連結並擷取演出者資訊...",
+  "errorLinkingArtist": "連結演出者時出錯：{error}",
+  "@errorLinkingArtist": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "successfullyLinkedArtist": "成功連結演出者",
+  "link": "連結",
+  "refreshingArtistInfo": "正在重新整理演出者資訊...",
+  "errorRefreshingArtist": "重新整理演出者資訊時出錯：{error}",
+  "@errorRefreshingArtist": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "successfullyRefreshedArtist": "成功重新整理演出者資訊",
+  "importCompleted": "順利完成匯入",
+  "tracksWithDuration": "{count, plural, other{{count} 首曲目}}{hasDuration, select, true{ • {duration}} other{}}",
+  "@tracksWithDuration": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "hasDuration": {
+        "type": "String"
+      },
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "downloadProgressPercent": "{percent}% · 下載中",
+  "@downloadProgressPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "newestAdded": "最新新增",
+  "oldestAdded": "最舊新增",
+  "sortPlaylist": "排序播放清單",
+  "votes": "{count, plural, other{{count} 票}}",
+  "@votes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "musicBrainzReturnedMultipleGenres": "MusicBrainz 回傳了多個流派。請為曲目標籤選擇主要流派：",
+  "apply": "套用",
+  "multipleArtworksCount": "{count, plural, other{{count} 張封面圖}}",
+  "@multipleArtworksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "allTags": "所有標籤",
+  "addTag": "新增標籤",
+  "tagName": "標籤名稱",
+  "tagHint": "例如：COMMENT",
+  "value": "值",
+  "savedLocally": "已儲存至裝置",
+  "remoteLocation": "儲存於遠端伺服器",
+  "addToLibrary": "加入資料庫",
+  "addedToLibrary": "已加入資料庫",
+  "queued": "排隊中",
+  "noDownloads": "暫無下載",
+  "currentDirectory": "目前目錄",
+  "crashReporting": "崩溃报告",
+  "crashReportingSubtitle": "发送匿名崩溃报告以帮助修复应用问题。不会记录用户身份。",
+  "crashReportingDialogMessage": "出现问题时通过分享匿名崩溃报告帮助我们改进 Ember Audio。不会记录个人数据。",
+  "decline": "拒绝",
+  "accept": "接受",
+  "cropPositionProfilePicture": "调整头像位置",
+  "cropPositionImage": "调整图片位置",
+  "cropPositionContainerBackground": "调整背景位置",
+  "customTag": "自定义标签",
+  "removeTag": "移除标签",
+  "playlistDescription": "描述",
+  "statusRunning": "运行中",
+  "statusQueued": "已排队",
+  "statusFailed": "失败",
+  "statusCompleted": "已完成",
+  "serverTypeSftp": "SFTP",
+  "serverTypeSubsonic": "Subsonic / Navidrome",
+  "serverTypePlex": "Plex Media Server",
+  "plexTokenHint": "X-Plex-Token",
+  "colorMode": "色彩模式",
+  "layoutMode": "布局模式",
+  "layoutList": "列表布局",
+  "layoutTile": "平铺布局",
+  "density": "显示密度",
+  "densitySpacious": "宽松",
+  "densitySpaciousSubtitle": "元素间距较大。适合大屏幕。",
+  "densityNormal": "标准",
+  "densityNormalSubtitle": "标准间距，清晰易读。适合中等屏幕。",
+  "densityCompact": "紧凑",
+  "densityCompactSubtitle": "元素间距极小，列表中不显示封面。适合小屏幕。",
+  "privacyAndDiagnostics": "隐私与诊断",
+  "welcomeBack": "欢迎回来。",
+  "splashWarmingUp": "正在加载，请稍候...",
+  "highQualityAudio": "高质量音频",
+  "errorUnexpected": "意外错误",
+  "errorDatabase": "数据库错误",
+  "errorFile": "文件错误",
+  "errorNetwork": "网络错误",
+  "errorRemote": "遠端錯誤",
+  "errorPlayback": "播放错误",
+  "errorValidation": "验证错误",
+  "errorNotFound": "未找到",
+  "sort": "排序",
+  "failedToRecognizeFileFormat": "無法識別檔案格式",
+  "privacyPolicyTitle": "隱私權政策與資料權利",
+  "privacyPolicySubtitle": "檢視 GDPR、CCPA 說明及離線資料權利",
+  "privacyPolicyOfflineTitle": "您的隱私與離線優先設計",
+  "privacyPolicyOfflineBody": "Ember Audio 是一款離線優先的音樂播放器。您的媒體庫、播放次數、播放清單和設定均儲存在本機裝置的加密 SQLite 資料庫中。",
+  "privacyPolicyGdprTitle": "GDPR 與 CCPA 合規性",
+  "privacyPolicyGdprBody": "• 資料所有權：我們不會出售、出租或變現任何使用者資料。\n• 遙測與崩潰日誌：透過 Firebase Crashlytics 傳送崩潰報告完全遵循自願原則。您可隨時在「設定 > 隱私權與診斷」中變更此選項。\n• 刪除權：清除本機應用程式資料會立即從您的裝置中刪除儲存的媒體檔案和快取資料，而在設定中使用「清除下載快取」會從資料庫刪除已下載的檔案紀錄。",
+  "privacyPolicySafeHarborTitle": "著作權安全港與遠端同步條款",
+  "privacyPolicySafeHarborBody": "Ember Audio 是一款用戶端媒體播放器工具。遠端連線功能（SFTP、Subsonic、Plex）專為串流和管理您的個人家庭伺服器（NAS）及合法取得的媒體庫而設計。Ember Audio 不託管、索引或分發受著作權保護的內容。",
+  "privacyPolicyThirdPartyTitle": "第三方服務與中繼資料",
+  "privacyPolicyThirdPartyBody": "演出者和專輯中繼資料查詢透過授權的公開 REST API（MusicBrainz 和 Cover Art Archive）處理。MetaBrainz Foundation 商標和開放中繼資料均在 CC0 / Creative Commons 授權條款下予以署名。",
+  "aboutAndLegalTitle": "關於 Ember 與商標",
+  "aboutAndLegalSubtitle": "資料來源署名、商標聲明及開源授權條款",
+  "aboutMetadataCreditsTitle": "音樂中繼資料與資料來源",
+  "aboutMetadataCreditsBody": "演出者、專輯和曲目中繼資料由 MusicBrainz / MetaBrainz Foundation 根據 Creative Commons CC0 授權條款提供。",
+  "aboutTrademarkNoticesTitle": "商標聲明",
+  "aboutTrademarkNoticesBody": "• Apple CarPlay 是 Apple Inc. 在美國和其他國家/地區註冊的商標。\n• Android Auto 是 Google LLC 的商標。\n• MusicBrainz 和 MetaBrainz 是 MetaBrainz Foundation Inc. 的註冊商標。\n• FFmpeg 是 FFmpeg 專案創始人 Fabrice Bellard 的商標。",
+  "openSourceLicenses": "開源授權條款",
+  "remoteServerNotice": "注意：遠端連線（SFTP、Subsonic、Plex）僅適用於從您的個人家庭伺服器（NAS）及授權媒體庫串流播放。",
+  "importTracksPromptTitle": "將曲目匯入資料庫？",
+  "importTracksPromptBody": "是否將在此遠端伺服器上找到的所有曲目匯入到您的資料庫中？",
+  "importTracksButton": "匯入曲目",
+  "importTracksNotNow": "暫不",
+  "importFoundTracks": "匯入找到的曲目",
+  "tracksImportedSuccess": "已成功匯入 {count} 首曲目",
+  "@tracksImportedSuccess": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "remoteImports": "匯入",
+  "noImports": "暫無匯入紀錄",
+  "clearImportHistory": "清除已完成的匯入",
+  "importProgress": "已匯入 {processed} / {total} 首曲目",
+  "@importProgress": {
+    "placeholders": {
+      "processed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "importingServer": "正在建立伺服器索引...",
+  "importErrors": "{count} 個錯誤",
+  "@importErrors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "viewImportProgress": "檢視進度",
+  "importStarted": "已開始匯入 {serverName}",
+  "@importStarted": {
+    "placeholders": {
+      "serverName": {
+        "type": "String"
+      }
+    }
+  },
+  "resumeImport": "復原匯入",
+  "importCancelled": "匯入已取消",
+  "skippingExistingTracks": "正在跳過已匯入的曲目...",
+  "unsubscribePodcast": "取消訂閱播客",
+  "confirmUnsubscribePodcast": "確定要取消訂閱「{title}」嗎？",
+  "unsubscribe": "取消訂閱",
+  "deleteDownload": "刪除下載",
+  "markAsPlayed": "標記為已播放",
+  "unhide": "取消隱藏",
+  "unsubscribeRssFeed": "取消訂閱RSS來源",
+  "sortEpisodes": "排序劇集",
+  "sortNewestFirst": "最新優先",
+  "sortOldestFirst": "最早優先",
+  "noEpisodesInFeed": "在此RSS來源中未找到任何劇集。",
+  "addRssPodcastFeed": "新增RSS播客來源",
+  "enterRssFeedUrlDescription": "輸入RSS來源URL以訂閱播客頻道：",
+  "feedUrl": "來源URL",
+  "orPickPopularFeed": "或選取熱門來源：",
+  "subscribe": "訂閱",
+  "playLatestEpisode": "播放最新單集",
+  "addRssFeed": "新增RSS來源",
+  "noRssFeedsSubscribed": "未訂閱任何RSS來源",
+  "subscribeRssFeedsDescription": "訂閱播客RSS來源以直接在Ember Audio中串流播放劇集。",
+  "subscribedPodcasts": "已訂閱播客",
+  "subscribedPodcastsCount": "已訂閱播客 ({count})",
+  "refreshAllFeeds": "重新整理所有來源",
+  "podcast": "播客",
+  "episodeCount": "{count} 集",
+  "episodes": "劇集",
+  "rssCheckNewEpisodes": "在背景檢查新劇集",
+  "rssCheckNewEpisodesDesc": "在背景定期檢查已訂閱來源的新劇集",
+  "rssCheckFrequency": "檢查頻率",
+  "rssCheckFrequencyDesc": "在背景檢查新單集的頻率",
+  "rssInterval15Min": "15分鐘",
+  "rssInterval30Min": "30分鐘",
+  "rssInterval1Hour": "1小時",
+  "rssInterval4Hours": "4小時",
+  "rssInterval6Hours": "6小時",
+  "rssInterval12Hours": "12小時",
+  "rssIntervalOncePerDay": "每天一次",
+  "rssShowNotification": "顯示新劇集通知",
+  "rssShowNotificationDesc": "在已訂閱來源發布新劇集時發送通知",
+  "rssAutoDownload": "自動下載新劇集",
+  "rssAutoDownloadDesc": "在已訂閱來源發現新劇集時下載音訊檔案",
+  "deleteCompletedPodcastDownloads": "刪除已播放完畢的播客劇集",
+  "deleteCompletedPodcastDownloadsSubtitle": "播放完畢後從裝置中刪除本機音訊檔案；劇集仍保留在來源中以供串流播放。",
+  "lyrics": "歌詞",
+  "lyricsSynced": "同步",
+  "lyricsUnsynced": "未同步",
+  "noLyricsFound": "未找到歌詞",
+  "selectLrcFile": "選取 .lrc 檔案",
+  "backToPlayer": "返回播放器",
+  "setLyricsManually": "手動設定歌詞",
+  "setLyricsFile": "設定歌詞檔案（同步/未同步 *.lrc）",
+  "lyricsFileLoadedSuccess": "歌詞檔案載入成功",
+  "failedToLoadLyrics": "載入歌詞失敗：{error}",
+  "assignLyricsToTrack": "為曲目分配歌詞",
+  "searchTracksHint": "搜尋曲目...",
+  "lyricsAssignedToTrack": "歌詞已分配至「{title}」",
+  "failedToAssignLyrics": "分配歌詞失敗：{error}",
+  "failedToLoadTracks": "載入曲目失敗：{error}",
+  "unexpectedErrorOccurred": "發生非預期錯誤",
+  "lyricsSavedSuccess": "歌詞儲存成功",
+  "failedToSaveLyrics": "儲存歌詞失敗：{error}",
+  "editLyricsTitle": "編輯歌詞 - {title}",
+  "addLyricLine": "新增歌詞行",
+  "saveLyrics": "儲存歌詞",
+  "setCurrentScrubberTime": "設定目前播放進度時間",
+  "lyricLineTextHint": "歌詞行文字...",
+  "deleteLine": "刪除行",
+  "notAvailableOffline": "離線無法使用",
+  "trackCount": "{count} 首曲目",
+  "selectTrackToAssignLyrics": "選取要分配此歌詞的曲目",
+  "justNow": "剛剛",
+  "minutesAgo": "{count}分鐘前",
+  "hoursAgo": "{count}小時前",
+  "yesterday": "昨天",
+  "offloadUnusedDownloads": "卸載未使用的下載內容",
+  "offloadUnusedDownloadsSubtitle": "若長時間未收聽，自動卸載已下載的曲目和播客",
+  "offloadNever": "從不",
+  "offload1Week": "1 週",
+  "offload1Month": "1 個月",
+  "offload6Months": "6 個月",
+  "offload1Year": "1 年以上",
+  "viewTrash": "查看垃圾桶",
+  "viewTrashSubtitle": "查看並管理已標記刪除的曲目",
+  "restore": "復原",
+  "restoreTracks": "復原曲目",
+  "restoredTracks": "已復原 {count} 首曲目",
+  "deletePermanently": "永久刪除",
+  "trashEmpty": "垃圾桶是空的",
+  "trashEmptySubtitle": "移至垃圾桶的曲目將在此保留7天，之後將被永久刪除",
+  "trashDaysRemaining": "剩餘 {count} 天後永久刪除",
+  "trashHoursRemaining": "剩餘 {count} 小時後永久刪除",
+  "trashMinutesRemaining": "剩餘 {count} 分鐘後永久刪除",
+  "trashDeletingSoon": "即將刪除",
+  "showcaseSkip": "略過",
+  "showcaseNext": "下一步",
+  "showcaseLibraryTabsDesc": "在曲目、專輯、演出者和曲風檢視之間切換。",
+  "showcaseFilterDesc": "依專輯名稱、演出者或標籤篩選音樂庫。",
+  "showcaseImportMediaDesc": "掃描裝置資料夾或遠端伺服器以新增音訊曲目。",
+  "showcaseSearchDesc": "在整個音樂收藏中搜尋曲目、專輯和演出者。",
+  "showcaseArtistHeaderDesc": "播放演出者的所有歌曲、隨機播放音樂作品或編輯演出者詳細資訊。",
+  "showcaseArtistAlbumsFilterDesc": "快速篩選該演出者的專輯清單。",
+  "showcaseAlbumHeaderDesc": "播放專輯內所有曲目、隨機播放或編輯詮釋資料標籤。",
+  "showcaseAlbumTracksFilterDesc": "快速篩選此專輯內的曲目。",
+  "showcaseTrashDesc": "選取垃圾桶中的曲目以復原回音樂庫或永久刪除。",
+  "showcasePlaylistsAddDesc": "建立標準播放清單或由 AI 產生的心情智慧播放清單。",
+  "showcasePlaylistHeaderDesc": "播放、隨機播放、重新命名或匯出播放清單。",
+  "showcasePlaylistFilterDesc": "在此播放清單中搜尋曲目並調整播放順序。",
+  "showcaseNowPlayingScrubberDesc": "拖曳進度列以調整播放位置並檢視時間進度。",
+  "showcaseNowPlayingControlsDesc": "控制播放、暫停、切換曲目及切換隨機或重複播放模式。",
+  "showcaseNowPlayingQueueDesc": "開啟播放佇列以檢視、調整及管理待播曲目。",
+  "showcaseLrcTrackPickerDesc": "搜尋音樂庫曲目以連結此 LRC 歌詞檔案。",
+  "showcaseLyricsSaveDesc": "將同步的 LRC 時間戳記儲存至音訊標籤或檔案。",
+  "showcaseLyricsWaveformDesc": "滑動音訊波形以精確微調時間戳記位置。",
+  "showcaseLyricsLinesDesc": "輕觸歌詞行即可隨音訊即時同步歌詞。",
+  "showcaseRemoteAddServerDesc": "新增 WebDAV、Subsonic 或 Plex 遠端串流伺服器。",
+  "showcaseRemoteServersDesc": "瀏覽遠端音樂庫、線上串流音訊或下載曲目以供離線收聽。",
+  "showcaseRemoteServerTypeDesc": "選取伺服器通訊協定：用於 SSH 直接檔案存取的 SFTP、Subsonic 或 Plex。",
+  "showcaseRemoteBrowsePathDesc": "目前遠端目錄路徑與伺服器名稱。",
+  "showcaseRemoteBrowseActionsDesc": "將遠端音訊檔案匯入音樂庫或檢視進行中的下載。",
+  "showcaseRemoteDownloadsDesc": "監控進行中、排隊中、失敗及已完成的下載任務。",
+  "showcaseRemoteImportsDesc": "追蹤背景音樂庫同步、詮釋資料擷取與遠端曲目索引進度。",
+  "showcaseRssFeedHeaderDesc": "檢視 Podcast 詳細資訊、播放最新單集或重新整理訂閱摘要。",
+  "showcaseRssFeedSearchDesc": "搜尋單集標題並依發布日期排序。",
+  "showcaseAppearanceThemeDesc": "在跟隨系統、淺色模式與深色模式之間選擇。",
+  "showcaseAppearanceLayoutDesc": "在精簡清單檢視與豐富媒體圖塊網格之間切換。",
+  "showcaseColorSchemeDesc": "選取 Ember Audio 全域按鈕、滑桿與強調醒目的主題色調。",
+  "showcaseVisualizerStyleDesc": "選取音訊視覺效果樣式：長條圖、波形圖、環形頻譜或封面圖條。",
+  "showcasePlaybackQualityDesc": "設定遠端串流播放的預設音訊位元速率與品質。",
+  "showcasePlaybackBehaviorDesc": "啟用接續播放與曲目間淡入淡出無縫切換效果。",
+  "showcaseDownloadsQualityDesc": "選取用於離線儲存的音訊格式與下載音質。",
+  "showcaseDownloadsConcurrencyDesc": "限制同時下載任務數以平衡網路頻寬與電池消耗。",
+  "showcaseRssAutoCheckDesc": "在背景自動檢查已訂閱 Podcast 頻道的最新單集。",
+  "showcaseRssAutoDownloadDesc": "新單集發布時自動下載至本機儲存空間。",
+  "showcaseOffloadDownloadsDesc": "自動卸載長期未收聽的下載內容以釋放本機儲存空間。",
+  "showcaseTrashBinDesc": "管理已刪除曲目、復原歌曲或永久清空垃圾桶。",
+  "showcaseCrashReportingDesc": "開啟或關閉匿名錯誤遙測與當機診斷報告。",
+  "resetFeatureTours": "重設功能導覽",
+  "resetFeatureToursSubtitle": "在所有頁面重新啟用功能導覽引導",
+  "featureToursResetSuccess": "功能導覽已重設，將會在各頁面重新顯示。",
+  "pauseEpisode": "暫停單集",
+  "noEpisodesMatching": "找不到符合 \"{query}\" 的單集",
+  "podcastEpisodeCount": "{count} 個單集",
+  "pullDownToRefreshFeed": "下拉重新整理訂閱源",
+  "suggestedPhotos": "推薦相片",
+  "episodeDescription": "劇集簡介",
+  "noDescriptionAvailable": "此劇集暫無簡介。",
+  "enableNotifications": "開啟通知",
+  "disableNotifications": "關閉通知",
+  "enableAutoDownload": "開啟自動下載",
+  "disableAutoDownload": "關閉自動下載",
+  "viewDescription": "查看描述",
+  "viewDownloaded": "查看已下載",
+  "viewAll": "查看全部",
+  "downloaded": "已下載",
+  "noDownloadedEpisodes": "沒有已下載的單集",
+  "proUnlockedTitle": "🔥 歡迎使用 Ember Pro！Cloud Mixtapes 已解鎖。",
+  "emberPro": "EMBER PRO",
+  "emberProActivated": "所有高級功能現已解鎖。透過雲中繼與好友一起即興合奏吧！",
+  "proPaywallHeadline": "隨時隨地\n發起 Cloud Mixtapes",
+  "proPaywallSubheadline": "跨 Wi-Fi 與行動網絡與好友一起聽歌，零設定秒連。",
+  "proFeatureCrossNetworkRelayTitle": "跨網絡中繼",
+  "proFeatureCrossNetworkRelayDesc": "訪客只需輸入 6 位房間代碼，即可從任何網絡快速加入。",
+  "proFeatureSyncPlaybackTitle": "低於 50ms 極速同步播放",
+  "proFeatureSyncPlaybackDesc": "由 Cloudflare Durable Objects 驅動，點歌排隊與投票零延遲。",
+  "proFeatureArtworkStreamingTitle": "實時專輯封面串流",
+  "proFeatureArtworkStreamingDesc": "自動編碼並向訪客高速分發高解析度專輯縮圖。",
+  "proFeatureUnlimitedFriendsTitle": "不限好友人數",
+  "proFeatureUnlimitedFriendsDesc": "只需房主開通 Pro，所有受邀好友均可免費加入。",
+  "proPlanAnnual": "按年訂閱",
+  "proPlanAnnualBadge": "超值推薦 • 立省 68%",
+  "proPlanMonthly": "按月訂閱",
+  "proPlanMonthlyBadge": "立省 30%",
+  "proPlanWeekly": "按週訂閱",
+  "proPlanWeeklySubtitle": "隨時取消，靈活自由",
+  "proConnectingToStore": "正在連接應用商店... (請在 App Store Connect 中設定 StoreKit IAP)",
+  "proContinueButton": "開通 Ember Pro",
+  "restorePurchases": "恢復購買",
+  "notNow": "暫不需要",
+  "proSubscriptionDisclaimer": "訂閱將自動續訂。您可以隨時在 Apple App Store 或 Google Play 設定中取消。",
+  "termsOfUseEula": "使用條款 (EULA)",
+  "cloudRelayServer": "雲端中繼伺服器",
+  "cloudRelayServerNotice": "官方中繼伺服器 (api.emberaud.io) 需要 Ember Pro 訂閱。如果您複製了代碼庫並在 Cloudflare 或 VPS 上自建了服務，可在此填寫您的自建域名免費使用。",
+  "customServerDomain": "自訂伺服器域名",
+  "customServerDomainHint": "例如 mixtape.yourdomain.com",
+  "resetToDefault": "恢復預設",
+  "mixtapeSessions": "Mixtape 派對",
+  "collaborativeListening": "協作共享聽歌",
+  "collaborativeListeningSubtitle": "無需註冊帳號，透過雲端或區域網絡 Wi-Fi 一起暢聽音樂。",
+  "startMixtape": "發起 Mixtape",
+  "startMixtapeSubtitle": "作為房主主持播放，讓好友一起點歌和點讚投票",
+  "hostDisplayName": "房主暱稱",
+  "hostDisplayNameHint": "例如 Alex",
+  "cloud": "雲端",
+  "selfHostedBadge": "自建伺服器",
+  "localWiFi": "區域網絡 Wi-Fi",
+  "startMixtapeButton": "開啟 Mixtape",
+  "joinMixtape": "加入 Mixtape",
+  "joinMixtapeSubtitle": "連接附近的派對或輸入 PIN 碼",
+  "findAndJoinSessions": "尋找並加入派對",
+  "addedToMixtapeTrack": "已添加到 Mixtape: {title}",
+  "typeAboveToSearchHost": "在上方輸入即可搜尋房主的音樂庫",
+  "noTracksFoundMatching": "未找到與 \"{query}\" 符合的歌曲",
+  "changeYourNickname": "修改暱稱",
+  "nickname": "暱稱",
+  "enterYourNickname": "輸入您的暱稱",
+  "mixtapeSession": "Mixtape 派對",
+  "notConnectedToMixtape": "尚未加入任何 Mixtape 派對",
+  "hostMixtapeTitle": "{nickname} 的 Mixtape",
+  "searchHostLibraryAndAdd": "搜尋房主曲庫並點歌",
+  "nowPlayingOnHost": "房主正在播放",
+  "noTrackPlaying": "暫無播放曲目",
+  "waitingForHostMusic": "等待房主播放音樂...",
+  "yourIdentity": "您的身分",
+  "nameLockedByHost": "暱稱已被房主鎖定",
+  "locked": "已鎖定",
+  "rename": "改名",
+  "lockedByHost": "已被房主鎖定",
+  "participantsHeaderCount": "參與者 ({count})",
+  "youBadge": "你",
+  "hostBadge": "房主",
+  "renameYourself": "修改自己的暱稱",
+  "leaveMixtape": "退出 Mixtape",
+  "manageGuest": "管理訪客",
+  "guestNickname": "訪客暱稱",
+  "enterNewNickname": "輸入新暱稱",
+  "lockName": "鎖定暱稱",
+  "preventGuestRenaming": "禁止該訪客自行修改暱稱",
+  "mixtapeHost": "Mixtape 房主",
+  "noActiveHostSession": "暫無活躍的房主派對",
+  "cloudHostingBadge": "雲端託管",
+  "hostingBadge": "正在主持",
+  "roomCodeHeader": "房間代碼",
+  "roomPinHeader": "房間 PIN",
+  "copyCode": "複製代碼",
+  "copyPin": "複製 PIN",
+  "roomCodeCopied": "房間代碼已複製到剪貼簿",
+  "roomPinCopied": "房間 PIN 已複製到剪貼簿",
+  "scanToJoinCloud": "在任何地方掃描或打開連結加入",
+  "scanToJoinLocal": "使用 Ember Audio 掃描即可加入",
+  "directJoinLink": "直接加入連結",
+  "webCompanion": "網頁端伴侶",
+  "copyLink": "複製連結",
+  "joinLinkCopied": "加入連結已複製",
+  "sessionPermissions": "派對權限",
+  "guestPlaybackControls": "訪客播放控制",
+  "allowGuestsToControlPlayback": "允許訪客暫停、播放與切歌",
+  "queueReordering": "播放佇列重排",
+  "allowGuestsToReorderQueue": "允許訪客調整待播順序",
+  "guestTrackSubmissions": "訪客點歌提交",
+  "allowGuestsToSubmitTracks": "允許訪客搜尋曲庫並點歌",
+  "nameLocked": "暱稱已鎖定",
+  "unlockGuestName": "解鎖訪客暱稱",
+  "lockGuestName": "鎖定訪客暱稱",
+  "renameGuest": "重新命名訪客",
+  "removeParticipant": "移出參與者",
+  "endMixtapeSession": "結束 Mixtape 派對",
+  "invalidMixtapeQrCode": "無效的 Mixtape 二維碼",
+  "cloudCodeTab": "雲端代碼",
+  "nearbyWifiTab": "附近 Wi-Fi",
+  "manualIpTab": "手動 IP",
+  "yourNicknameOptional": "您的暱稱 (選填)",
+  "nicknameNatoHint": "預設使用北約字母 (如 Alfa)",
+  "scanQrCodeToJoin": "掃描二維碼加入",
+  "cloudRoomCodeHeader": "雲端房間代碼",
+  "enterRoomCodePrompt": "輸入房主提供的 6 位房間代碼。",
+  "sixLetterRoomCode": "6 位房間代碼",
+  "pleaseEnterValidRoomCode": "請輸入有效的 6 位房間代碼",
+  "joinCloudMixtape": "加入雲端 Mixtape",
+  "scanningLocalWifiForMixtapes": "正在掃描區域網絡 Wi-Fi 中的 Mixtape...",
+  "foundSessionsHeader": "發現的派對",
+  "directWifiHeader": "區域網絡 Wi-Fi 直連",
+  "hostIpAddress": "房主 IP 地址",
+  "hostIpHint": "例如 192.168.1.45",
+  "fourDigitRoomPin": "4 位房間 PIN 碼",
+  "roomPinHint": "例如 7842",
+  "pleaseEnterHostIpAndPin": "請輸入房主 IP 地址與 PIN 碼",
+  "connectToSession": "連接派對",
+  "mixtapeLive": "Mixtape 現場",
+  "mixtapeActive": "Mixtape 活躍中",
+  "mixtape": "Mixtape",
+  "addedByParticipant": "由 {nickname} 添加",
+  "replay10s": "倒退 10 秒",
+  "forward10s": "快轉 10 秒",
+  "noTracksInLibrary": "曲庫中暫無歌曲",
+  "importSomeMusicFirst": "請先匯入音樂",
+  "noTracksMatchingQuery": "沒有找到符合 \"{query}\" 的歌曲",
+  "cannotPlayWithoutInternet": "未連接互聯網，無法播放 \"{title}\"。",
+  "viewTracks": "查看曲目",
+  "inLibrary": "已在曲庫",
+  "statusPlayed": "已播放",
+  "versionWithBuild": "版本 {version} ({build})",
+  "versionWithoutBuild": "版本 {version}",
+  "madeWithLove": "由人類用心 ❤️ 製作。",
+  "searchSongsArtistsAlbumsHint": "搜尋歌曲、藝人、專輯...",
+  "join": "加入",
+  "privacyPolicy": "隱私政策",
+  "mixtapeConnectedSelfHostedRelay": "已連線到您位於 {host} 的自託管中繼。",
+  "mixtapeCloudGuestsInfo": "訪客可以使用 6 位房間代碼透過行動網路或任何 Wi-Fi 加入。",
+  "mixtapeLocalWifiGuestsInfo": "訪客必須在相同的區域 Wi-Fi 網路中。",
+  "mixtapeCustomRelayStatus": "中繼：{host}（自訂免費）",
+  "mixtapeOfficialRelayStatus": "中繼：api.emberaud.io（官方）",
+  "sleepTimer": "睡眠定時器",
+  "sleepTimerTurnOff": "關閉定時器",
+  "sleepTimerEndOfTrack": "目前曲目播放結束時",
+  "sleepTimerEndOfEpisode": "目前單集播放結束時",
+  "sleepTimerFadeOut": "音訊淡出",
+  "sleepTimerFadeOutDesc": "在最後30秒內逐漸降低音量",
+  "sleepTimerCustom": "自訂時間",
+  "sleepTimerAdd5Min": "+5分鐘",
+  "sleepTimerAdd15Min": "+15分鐘",
+  "sleepTimerCancelled": "睡眠定時器已關閉",
+  "sleepTimerSetFor": "已設定睡眠定時器：{time}",
+  "sleepTimerActive": "睡眠定時器：{time}",
+  "sleepTimerMinutes": "{count, plural, other{{count}分鐘}}",
+  "equalizer": "等化器",
+  "equalizerEnable": "啟用等化器",
+  "equalizerDescription": "調整10段頻率響應與音調控制",
+  "equalizerPresets": "預設",
+  "equalizerPreset": "預設",
+  "equalizerReset": "重設",
+  "equalizerSavePreset": "儲存預設",
+  "equalizerPresetName": "預設名稱",
+  "equalizerDeletePreset": "刪除預設",
+  "equalizerCustom": "自訂",
+  "equalizerBassBoost": "重低音強化",
+  "equalizerTrebleBoost": "高音",
+  "equalizerPresetFlat": "平直",
+  "equalizerPresetAcoustic": "原聲",
+  "equalizerPresetBassBooster": "低音增強器",
+  "equalizerPresetBassReducer": "低音減弱",
+  "equalizerPresetClassical": "古典",
+  "equalizerPresetElectronic": "電子",
+  "equalizerPresetHipHop": "嘻哈",
+  "equalizerPresetPop": "流行",
+  "equalizerPresetRock": "搖滾",
+  "equalizerPresetVocalBoost": "人聲增強",
+  "equalizerPresetSaved": "預設「{name}」已儲存",
+  "equalizerPresetDeleted": "預設「{name}」已刪除",
+  "favorites": "我的最愛",
+  "favorite": "我的最愛",
+  "addToFavorites": "加入我的最愛",
+  "removeFromFavorites": "從我的最愛中移除",
+  "addedToFavorites": "已加入我的最愛",
+  "removedFromFavorites": "已從我的最愛中移除",
+  "favoritesDescription": "你喜愛的曲目",
+  "noFavoritesYet": "尚無我的最愛內容",
+  "noFavoritesYetDesc": "點選歌曲上的愛心圖示即可將其加入我的最愛",
+  "audioOutput": "音訊輸出",
+  "wirelessAudio": "無線音訊",
+  "standardAudioOutput": "內建 / 有線輸出",
+  "speaker": "揚聲器",
+  "headphones": "耳機",
+  "bluetooth": "藍牙",
+  "airPlay": "AirPlay",
+  "castAudio": "投放 / 無線音訊",
+  "connectedTo": "已連接至 {device}",
+  "airPlayOrBluetooth": "AirPlay 與藍牙",
+  "switchAudioDevice": "切換音訊裝置",
+  "activeRoute": "使用中",
+  "offlineOnlyWhenNoWifi": "無 Wi-Fi / 飛航模式時僅播放已下載內容",
+  "offlineOnlyWhenNoWifiDesc": "在飛航模式或未連線至 Wi-Fi 時防止串流遠端檔案。",
+  "trackNotDownloadedForOfflinePlayback": "此曲目尚未下載，無法離線播放。",
+  "scrobbling": "記錄聆聽歷程 (Scrobble)",
+  "enableLastFm": "啟用 Last.fm",
+  "enableListenBrainz": "啟用 ListenBrainz",
+  "lastFm": "Last.fm",
+  "lastFmAccount": "Last.fm 帳號",
+  "lastFmCredentialsNotice": "您的憑證僅與 Last.fm 分享，絕不會與任何其他人分享。",
+  "listenBrainz": "ListenBrainz",
+  "listenBrainzAccount": "ListenBrainz 帳號",
+  "listenBrainzCredentialsNotice": "您的權杖僅與 ListenBrainz 分享，絕不會與任何其他人分享。",
+  "logInToScrobble": "登入以同步您的音樂播放歷程",
+  "enterUserToken": "輸入 ListenBrainz 個人檔案中的使用者權杖",
+  "authenticatedAs": "已連線為 {username}",
+  "notConnected": "未連線",
+  "connect": "連線",
+  "userToken": "使用者權杖",
+  "scrobblePodcasts": "記錄 Podcast 歷程",
+  "scrobblePodcastsDesc": "提交 Podcast 單集的播放歷程",
+  "scrobbleWifiOnly": "僅在 Wi-Fi 下記錄",
+  "scrobbleWifiOnlyDesc": "在行動網路下將記錄排入佇列，連線至 Wi-Fi 時再提交",
+  "pendingScrobbles": "待提交記錄",
+  "pendingScrobblesCount": "{count, plural, other{{count} 筆待提交記錄}}",
+  "offlineQueueSyncDesc": "重新連線後將自動同步離線記錄",
+  "flushScrobblesNow": "立即同步",
+  "scrobblesFlushed": "{count, plural, other{已同步 {count} 筆記錄}}",
+  "exportDiagnosticReport": "匯出診斷報告",
+  "exportDiagnosticReportSubtitle": "產生並分享用於問題排查的匿名化報告",
+  "termsOfUseSubtitle": "Apple 標準 EULA（App Store 發佈；原始碼採用 AGPL-3.0）",
+  "viewOnline": "線上查看",
+  "offload": "卸載",
+  "trackOffloaded": "已卸載「{title}」",
+  "offloadedTracksCount": "已卸載 {count} 首曲目",
+  "offloadingTracksCount": "正在卸載 {count} 首曲目...",
+  "downloadNotifications": "下載通知",
+  "downloadNotificationsDesc": "在應用程式外顯示下載進度",
+  "downloadNotificationStyle": "下載進度顯示方式",
+  "downloadNotificationStyleDesc": "選擇在應用程式外顯示下載進度的方式",
+  "downloadNotificationStyleNotifications": "通知",
+  "downloadNotificationStyleLiveActivities": "即時動態",
+  "libraryGrouping": "音樂庫分組",
+  "libraryGroupingSubtitle": "在音樂庫中按曲目演出者或專輯演出者對演出者進行分組",
+  "libraryGroupArtist": "演出者",
+  "libraryGroupAlbumArtist": "專輯演出者",
+  "tracksRemainingSubtitle": "剩餘 {count} 首（剩餘 {duration}）",
+  "showcaseLibraryMixtapeDesc": "發起或加入共同音樂帶工作階段，與朋友同步播放音樂。",
+  "showcaseNowPlayingLyricsDesc": "切換歌曲同步歌詞檢視或查看 Podcast 單集說明。",
+  "showcaseNowPlayingSleepTimerDesc": "設定睡眠定時器，在指定時間後或曲目結束時暫停播放。",
+  "showcaseMixtapeHostDesc": "主持共同收聽工作階段，向好友廣播音樂並即時同步播放。",
+  "showcaseMixtapeJoinDesc": "透過6位數 PIN 碼或掃描 QR 碼加入音樂帶工作階段，即時一起收聽。",
+  "showcaseEqualizerEnableDesc": "啟用或停用自訂等化器與 DSP 音效處理。",
+  "showcaseEqualizerPresetsDesc": "從低音強化、人聲或搖滾等調音預設中選擇，或儲存自訂預設。",
+  "showcaseEqualizerBandsDesc": "微調各頻段滑桿，打造符合個人喜好的絕佳音質。",
+  "showcaseScrobblingLastFmDesc": "連結你的 Last.fm 帳戶，自動記錄收聽曲目並同步歷史紀錄。",
+  "showcaseScrobblingListenBrainzDesc": "輸入 ListenBrainz 使用者權杖，發布公開收聽資料並發掘音樂洞察。",
+  "showcaseNowPlayingSpeedDesc": "在 0.5 倍至 2.0 倍之間自訂音訊播放速度。",
+  "showcaseAppearanceDensityDesc": "設定清單與控制項的資訊密度與視覺間距。",
+  "showcasePlaybackCrossfadeDesc": "啟用順暢的淡入淡出疊播，讓歌曲銜接更自然。",
+  "showcasePlaybackNormalizeDesc": "自動平衡音量大小，防止不同專輯之間音量落差過大。",
+  "showcasePlaybackMoodPlaylistDesc": "隨著聆聽喜好的改變，自動重新產生動態心情播放清單。",
+  "showcasePlaybackOfflineOnlyDesc": "未連線至 Wi-Fi 時，限制僅播放本機已下載的曲目。",
+  "showcasePlaybackEqualizerDesc": "開啟圖形等化器，設定頻率、聲音預設與重低音強化。",
+  "showcaseDownloadsWifiOnlyDesc": "僅允許在 Wi-Fi 連線下進行下載與更新檢查，節省行動數據流量。",
+  "showcaseDownloadsNotificationsDesc": "透過系統通知或即時動態掌握下載進度。",
+  "showcaseDownloadsIncompatibleDesc": "瀏覽伺服器時自動隱藏播放器不支援的媒體檔案。",
+  "showcaseDownloadsDeleteCompletedDesc": "Podcast 單集播放完畢後自動刪除已下載的音訊檔案。",
+  "showcaseDownloadsClearCacheDesc": "清除快取與已完成的音訊下載，釋放裝置儲存空間。",
+  "showcaseRssFrequencyDesc": "選擇應用程式檢查 Podcast 摘要新單集的頻率。",
+  "showcaseRssNotificationDesc": "在新 Podcast 單集發布時接收系統推播通知。",
+  "showcaseLibraryGroupingDesc": "選擇主要依曲目演出者還是專輯演出者對音樂庫進行分組。",
+  "showcaseRegenerateThumbnailsDesc": "重新產生所有快取的專輯封面縮圖，提升音樂庫載入效能。",
+  "showcasePrivacyPolicyDesc": "查閱透明的隱私權政策與資料安全保護說明。",
+  "showcaseTermsOfUseDesc": "檢視 Apple 標準使用者授權合約（EULA）及法律條款。",
+  "showcaseAboutLegalDesc": "檢視應用程式版本詳情、開放原始碼授權及法律聲明。",
+  "showcaseExportDiagnosticsDesc": "產生並匯出診斷記錄與裝置狀態，協助進行疑難排解。",
+  "showcaseResetToursDesc": "重設所有新手導覽教學，隨時重新體驗功能導覽。",
+  "showcaseScrobblePrefsDesc": "管理 Podcast 記錄偏好設定，並限制僅在 Wi-Fi 連線時同步記錄。",
+  "showcaseScrobbleQueueDesc": "檢視等待同步的離線記錄佇列，並立即手動傳送至伺服器。",
+  "equalizerToneControls": "音調控制",
+  "showcaseEqualizerToneDesc": "使用專屬滑桿強化低音或提升高音清晰度。",
+  "playbackSpeed": "播放速度",
+  "showcaseMiniPlayerFavoriteDesc": "點按愛心圖示，快速將此曲目加入我的最愛或從中移除。",
+  "showcaseAlbumFavoriteDesc": "點按愛心圖示，快速將此專輯加入我的最愛或從中移除。",
+  "libraryGroupAlbum": "專輯",
+  "offlineOnlyDuration": "保持開啟時長",
+  "offlineOnlyDurationUntilTurnedOff": "直到手動關閉",
+  "offlineOnlyDurationUntilTurnedOffDesc": "將一直保持開啟，直到您手動關閉此設定。",
+  "offlineOnlyDuration30Min": "30 分鐘",
+  "offlineOnlyDuration1Hour": "1 小時",
+  "offlineOnlyDuration2Hours": "2 小時",
+  "offlineOnlyDuration4Hours": "4 小時",
+  "offlineOnlyDuration8Hours": "8 小時",
+  "offlineOnlyDuration12Hours": "12 小時",
+  "offlineOnlyDuration24Hours": "24 小時",
+  "offlineOnlyTurnsOffAt": "將在 {time} 自動關閉。",
+  "offlineOnlyTurnsOffTomorrowAt": "將在明天 {time} 自動關閉。",
+  "downloadAllTracks": "下載所有曲目",
+  "mixtapeQueueDialogTitle": "Mixtape 播放佇列",
+  "mixtapeQueueDialogMessage": "目前佇列中有 {count, plural, other{{count} 首待播曲目}}。您想為此次 Mixtape 工作階段建立新佇列，還是繼續使用目前佇列？",
+  "startNewQueue": "建立新佇列",
+  "useCurrentQueue": "使用目前佇列",
+  "enterRoomPinPrompt": "請輸入主機裝置上顯示的 4 位數 PIN 碼以加入 {sessionName}。",
+  "confirmExternalHostTitle": "連線到主機？",
+  "confirmExternalHostMessage": "此 QR 碼指向 {host}。請僅加入您信任的人所主持的 Mixtape 工作階段。",
+  "hideFromMixtapeSearch": "在 Mixtape 搜尋中隱藏",
+  "unhideFromMixtapeSearch": "在 Mixtape 搜尋中取消隱藏",
+  "hiddenFromMixtapeSearch": "已從 Mixtape 搜尋中隱藏",
+  "unhiddenFromMixtapeSearch": "已在 Mixtape 搜尋中顯示",
+  "mixtapeLocalIdleKeepOpenHint": "請保持 Ember 開啟或開始播放曲目，以便 Wi-Fi 上的訪客保持連線並搜尋曲庫。",
+  "keepScreenOn": "保持螢幕常亮",
+  "keepScreenOnWhileHostingSubtitle": "在此 Mixtape 工作階段期間防止螢幕自動鎖定",
+  "keepScreenOnDefaultSubtitle": "主持 Mixtape 時自動保持螢幕常亮",
+  "mixtapeSectionGuestSearch": "訪客搜尋與內容",
+  "mixtapeSectionHostingDefaults": "預設主持設定",
+  "mixtapeSectionDefaultPermissions": "預設工作階段權限",
+  "mixtapeSectionSessionLimits": "工作階段限制",
+  "mixtapeSectionNetworkRelay": "網路與中繼",
+  "mixtapeHiddenItemsTitle": "已從 Mixtape 搜尋隱藏",
+  "mixtapeHiddenItemsCount": "已隱藏 {count} 項",
+  "mixtapeHiddenItemsNone": "無",
+  "mixtapeHiddenItemsEmpty": "沒有從 Mixtape 訪客搜尋中隱藏的曲目、專輯或藝人。",
+  "mixtapeUnhideAll": "全部取消隱藏",
+  "mixtapeUnhideAllConfirm": "要讓所有已隱藏的曲目、專輯和藝人重新在訪客 Mixtape 搜尋中顯示嗎？",
+  "mixtapeHideExplicit": "隱藏限制級曲目",
+  "mixtapeHideExplicitSubtitle": "在訪客 Mixtape 搜尋與點歌請求中排除 Explicit 曲目",
+  "mixtapeDefaultHostNickname": "預設主持人暱稱",
+  "mixtapeDefaultHostingMode": "預設主持模式",
+  "mixtapeQueueStartBehavior": "啟動時的佇列行為",
+  "mixtapeQueueBehaviorAsk": "每次詢問",
+  "mixtapeQueueBehaviorStartNew": "始終開始新佇列",
+  "mixtapeQueueBehaviorUseCurrent": "始終使用目前佇列",
+  "guestTrackRemoval": "訪客移除曲目",
+  "allowGuestsToRemoveTracks": "允許訪客從佇列中移除任意曲目",
+  "lockGuestNicknamesByDefault": "預設鎖定訪客暱稱",
+  "lockGuestNicknamesByDefaultSubtitle": "除非主持人解鎖，否則保持分配的訪客暱稱鎖定",
+  "mixtapeMaxGuests": "最大訪客數",
+  "mixtapeMaxQueueLength": "最大佇列長度",
+  "mixtapeLocalServerPort": "本機 Wi-Fi 伺服器連接埠",
+  "mixtapeLocalServerPortHint": "1024 – 65535（預設 8080）",
+  "mixtapeInvalidPortRange": "請輸入 1024 到 65535 之間的連接埠。",
+  "screenOrientation": "螢幕方向",
+  "orientationSystem": "自動",
+  "orientationSystemSubtitle": "跟隨裝置旋轉。",
+  "orientationPortrait": "直向",
+  "orientationPortraitSubtitle": "將應用程式鎖定為直向模式。",
+  "orientationLandscape": "橫向",
+  "orientationLandscapeSubtitle": "將應用程式鎖定為橫向模式。",
+  "showcaseAppearanceOrientationDesc": "選擇應用程式自動旋轉，或鎖定在直向或橫向模式。",
+  "sourceCodeAndLicenseTitle": "原始碼與授權條款 (AGPL-3.0)",
+  "sourceCodeAndLicenseSubtitle": "GNU AGPL-3.0 自由軟體 · 在 GitHub 檢視原始碼",
+  "showcaseSourceCodeDesc": "檢視 Ember Audio 的公開原始碼儲存庫與 GNU AGPL-3.0 授權條款。",
+  "aboutLicenseTitle": "授權條款與原始碼",
+  "aboutLicenseBody": "Copyright © 2026 Morning Light Development LLC。\nEmber Audio 是依據 GNU Affero General Public License v3.0 或更新版本 (AGPL-3.0-or-later) 授權的自由軟體，並包含針對應用程式商店發佈與平台 SDK 的第 7 條附加權限。您可依 AGPL-3.0 條款散佈或修改本軟體。本程式不提供任何形式之擔保。",
+  "aboutMediaEngineCreditsBody": "音訊播放透過 media_kit_libs_audio 動態連結 FFmpeg (GNU LGPL-3.0+) 與 libmpv (GNU LGPL-2.1+)。請點擊下方「開源授權條款」檢視完整的 AGPL-3.0、LGPL-3.0、LGPL-2.1 及第三方聲明。",
+  "sourceCodeGithub": "原始碼 (GitHub)",
+  "licenseAgplLabel": "授權條款 (AGPL-3.0)",
+  "downloadStorageLimit": "下載儲存空間上限",
+  "downloadStorageLimitDesc": "已下載音訊的最大儲存空間。裝置始終至少保留 500 MB 可用空間。",
+  "downloadStorageLimitUnlimited": "無限制",
+  "downloadStorageLimitGb": "{gb} GB",
+  "downloadStorageUsage": "已使用 {used}",
+  "downloadStorageUsageOfLimit": "已使用 {used} / {limit}",
+  "showcaseDownloadsStorageLimitDesc": "限制已下載曲目和 Podcast 可佔用的本機儲存空間。裝置始終至少保留 500 MB 可用空間。",
+  "collapsePlayer": "收合播放器",
+  "buffering": "緩衝中",
+  "playbackPosition": "播放進度",
+  "clear": "清除",
+  "done": "完成",
+  "edit": "編輯",
+  "zoomIn": "放大",
+  "zoomOut": "縮小",
+  "switchToVisualizer": "切換至視覺化效果",
+  "switchToArtwork": "切換至專輯封面",
+  "shuffleOn": "隨機播放：開",
+  "shuffleOff": "隨機播放：關",
+  "repeatOff": "重複播放：關",
+  "repeatAll": "重複播放：全部",
+  "repeatOne": "重複播放：單曲",
+  "playbackStatusPlaying": "正在播放",
+  "playbackStatusPaused": "已暫停",
+  "serverName": "伺服器名稱",
+  "fieldRequired": "必須填寫{field}",
+  "invalidPortRange": "請輸入有效連接埠 (1–65535)",
+  "invalidServerUrlScheme": "URL 必須以 http:// 或 https:// 開頭",
+  "showPassword": "顯示密碼",
+  "hidePassword": "隱藏密碼",
+  "showFrontCover": "顯示正面封面",
+  "showBackCover": "顯示背面封面",
+  "importProcessingFilesProgress": "正在處理第 {current}/{total} 個檔案 ({percent}%)",
+  "importProcessingLibraryFiles": "正在處理媒體庫檔案...",
+  "getStarted": "開始使用",
+  "proPlansLoadFailed": "無法從商店載入訂閱方案，請再試一次。",
+  "proRateWeekly": "週 {price}",
+  "proRateMonthly": "月 {price}",
+  "proRateAnnual": "年 {price}",
+  "proAutoRenewalTermsApple": "確認購買後，費用將從您的 App Store 帳戶扣除。除非您在目前訂閱期結束前至少 24 小時在 App Store 帳戶設定中取消，否則訂閱將按每{rate}自動續訂。您可以隨時在 Apple ID 帳戶設定中管理或取消訂閱。點選繼續即表示您同意此自動續訂、我們的使用條款 (EULA) 與隱私權政策。",
+  "proAutoRenewalTermsGoogle": "確認購買後，費用將從您的 Google Play 帳戶扣除。除非您在目前訂閱期結束前在 Google Play 訂閱中取消，否則訂閱將按每{rate}自動續訂。Ember Audio 原始碼採用 GNU AGPL-3.0 授權條款；您的訂閱可解鎖託管雲端 Mixtape 中繼服務。",
+  "loading": "載入中",
+  "rssPreferSkipRewindControls": "優先使用快轉/倒退 10 秒控制",
+  "rssPreferSkipRewindControlsDesc": "在鎖定畫面和媒體中心顯示快轉和倒退 10 秒按鈕，而非上一首和下一首按鈕",
+  "showcaseRssPreferSkipRewindDesc": "播放 Podcast 單集時，在鎖定畫面和媒體中心顯示倒退和快轉 10 秒控制按鈕，取代上一首和下一首。"
+}

@@ -1,0 +1,30 @@
+{
+    "flutter": {
+        "platforms": {
+            "android": {
+                "default": {
+                    "projectId": "ember-dce40",
+                    "appId": "1:555207895544:android:8a2467768749c033d08e0d",
+                    "fileOutput": "android/app/google-services.json"
+                }
+            },
+            "ios": {
+                "default": {
+                    "projectId": "ember-dce40",
+                    "appId": "1:555207895544:ios:360942dfc56980e4d08e0d",
+                    "uploadDebugSymbols": true,
+                    "fileOutput": "ios/Runner/GoogleService-Info.plist"
+                }
+            },
+            "dart": {
+                "lib/firebase_options.dart": {
+                    "projectId": "ember-dce40",
+                    "configurations": {
+                        "android": "1:555207895544:android:8a2467768749c033d08e0d",
+                        "ios": "1:555207895544:ios:360942dfc56980e4d08e0d"
+                    }
+                }
+            }
+        }
+    }
+}

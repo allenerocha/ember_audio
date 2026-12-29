@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "555207895544",
+    "project_id": "ember-dce40",
+    "storage_bucket": "ember-dce40.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:555207895544:android:8a2467768749c033d08e0d",
+        "android_client_info": {
+          "package_name": "dev.morninglight.ember_audio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQRnSqVBzyHeQo-mVg_FXU9Vw8EuEXiVg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

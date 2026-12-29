@@ -1,0 +1,85 @@
+# Configuration for locale_sweep testing
+locales:
+  - en
+  - de
+  - es
+  - fr
+  - ja
+  - ko
+  - ru
+  - zh
+
+text_scales:
+  - 1.0
+  - 1.5
+  - 2.0
+
+viewports:
+  - name: phone
+    width: 393
+    height: 852
+  - name: tablet
+    width: 768
+    height: 1024
+
+dark_mode: true
+arb_dir: lib/l10n
+base_locale: en
+
+untranslated_allowlist:
+  - appTitle
+  - emberPro
+  - mixtape
+  - mixtapeLive
+  - lastFm
+  - listenBrainz
+  - musicBrainzInfo
+  - serverTypeSftp
+  - serverTypeSubsonic
+  - serverTypePlex
+  - plexTokenHint
+  - bluetooth
+  - airPlay
+  - airPlayOrBluetooth
+  - visualizer
+  - visualizerCircular
+  - album
+  - albums
+  - libraryGroupAlbum
+  - genre
+  - genres
+  - podcast
+  - cloud
+  - pause
+  - token
+  - host
+  - port
+  - options
+  - votes
+  - playlistDescription
+  - densityCompact
+  - participantsHeaderCount
+  - sleepTimerMinutes
+  - downloads
+  - themeSystem
+  - densityNormal
+  - volumeLevelNormal
+  - highQualityAudio
+  - navPlaylists
+  - navRemote
+  - selfHostedBadge
+  - hostBadge
+  - hostingBadge
+  - versionWithBuild
+  - versionWithoutBuild
+  - equalizer
+  - equalizerPresetHipHop
+  - equalizerPresetPop
+  - equalizerPresetRock
+  - rssInterval15Min
+  - rssInterval30Min
+  - sleepTimerAdd5Min
+  - sleepTimerAdd15Min
+  - scrobbling
+  - orientationPortrait
+  - downloadStorageLimitGb

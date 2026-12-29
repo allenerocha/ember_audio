@@ -1,0 +1,7 @@
+arb-dir: lib/l10n
+template-arb-file: app_en.arb
+output-localization-file: app_localizations.dart
+output-class: AppLocalizations
+nullable-getter: false
+preferred-supported-locales: [en, en_US, en_CA, es, es_US, es_MX, fr, fr_CA, de, de_DE, ja, ja_JP, ru, zh, zh_CN, zh_TW, zh_HK, ko]
+untranslated-messages-file: l10n_untranslated.json

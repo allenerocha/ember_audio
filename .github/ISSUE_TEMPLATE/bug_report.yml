@@ -1,0 +1,61 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in Ember Audio
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report an issue!
+        If you are reporting a **security vulnerability**, please do **not** open a public issue—see `SECURITY.md` for private reporting instructions.
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Clear and concise description of what happened.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Steps to reproduce the behavior.
+      placeholder: |
+        1. Open '...'
+        2. Tap '...'
+        3. Observe error
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What you expected to happen.
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - iOS
+        - Android
+        - Apple Watch
+        - Wear OS
+        - CarPlay
+        - Android Auto
+    validations:
+      required: true
+  - type: input
+    id: app_version
+    attributes:
+      label: App Version & OS Version
+      placeholder: "e.g., Ember 0.23.0+27 on iOS 18.4"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Diagnostic Report / Logs (Optional)
+      description: Paste sanitized output from Settings > Privacy & Diagnostics > Export Diagnostic Report. Double-check that no personal credentials or private URLs are included.
+      render: text
