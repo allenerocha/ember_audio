@@ -1,5 +1,8 @@
 # Ember Audio 🎵
 
+
+> **Repository Archived & Moved**: This repository (`https://github.com/allenerocha/ember_audio`) has been archived and is no longer actively maintained here. Active development, issues, pull requests, and releases have moved to the official Morning Light Development LLC organization repository: **[https://github.com/Morning-Light-Development-LLC/ember_audio](https://github.com/Morning-Light-Development-LLC/ember_audio)**.
+
 An offline-first, high-performance music and podcast player built with Flutter for iOS, Android, Apple Watch, and Wear OS. Ember combines local playback, remote server integrations (SFTP, Navidrome/Subsonic, Plex), podcast RSS feed subscriptions, Last.fm and ListenBrainz scrobbling, peer-to-peer collaborative playlists (Mixtape), mood-based playlists, a 10-band graphic equalizer, custom dynamic themes (Material 3 & Apple Liquid Glass), home screen widgets and iOS Live Activities, synchronized lyrics editing, native Apple CarPlay / Android Auto support, and ITU-R BS.1770 loudness normalization into a unified, privacy-focused experience.
 
 ---
